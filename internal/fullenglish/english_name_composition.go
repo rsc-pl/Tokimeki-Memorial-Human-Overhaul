@@ -133,6 +133,7 @@ type imageCompositionReport struct {
 	CorpusDialogue     int                            `json:"corpus_dialogue"`
 	DeferredLongNames  int                            `json:"n10_deferred_long_names"`
 	NameEntryLabels    string                         `json:"name_entry_labels"`
+	AlignmentPads      int                            `json:"alignment_pads,omitempty"`
 	RendererInstalled  bool                           `json:"renderer_installed"`
 	SourceFallbackUsed bool                           `json:"n10_source_fallback_used"`
 	EditorialWarning   string                         `json:"editorial_warning"`
@@ -185,6 +186,11 @@ func composeFullEnglishPlan(root, cuePath string, w io.Writer, selected *map[str
 		return out()
 	}
 	source := fullISOReader{file, sectors, iso}
+	return composeFullEnglishSource(root, source, paths, digest, report, w, selected)
+}
+
+func composeFullEnglishSource(root string, source fullISOReader, paths []string, digest string, report imageCompositionReport, w io.Writer, selected *map[string][]byte) error {
+	out := func() error { return json.NewEncoder(w).Encode(report) }
 	marker, err := source.ReadFile("SYSTEM.CNF")
 	if err != nil || !bytes.Contains(marker, []byte("cdrom:SLPM_86.053")) {
 		report.Status = "DISC_BLOCKED"
@@ -239,6 +245,12 @@ func composeFullEnglishPlan(root, cuePath string, w io.Writer, selected *map[str
 	deferredNames = append(deferredNames, dialogueNames...)
 	report.DeferredLongNames = len(deferredNames)
 	engReport, english, err := patchplan.PlanBytes(source, nameBatch)
+	if err != nil {
+		report.Status = "CORPUS_BLOCKED"
+		report.RuntimeBlocker = err.Error()
+		return out()
+	}
+	report.AlignmentPads, err = composeDialogueAlignment(source, nameBatch, english)
 	if err != nil {
 		report.Status = "CORPUS_BLOCKED"
 		report.RuntimeBlocker = err.Error()
@@ -515,6 +527,12 @@ func composeFullEnglishPlan(root, cuePath string, w io.Writer, selected *map[str
 		for name, data := range contextLabels {
 			physical["CDROM/EXEDIR/"+name] = data
 		}
+		endingPath := "CDROM/EXEDIR/ENDING.EXN"
+		if physical[endingPath], e = n.PlanEndingSubtitles(overlays["ENDING.EXN"], physical[endingPath]); e != nil {
+			item.Blocker = "ending subtitle visibility integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
 		if e = composeDialogueNickname(overlays, physical); e != nil {
 			item.Blocker = "dialogue nickname integration: " + e.Error()
 			results = append(results, item)
@@ -535,6 +553,18 @@ func composeFullEnglishPlan(root, cuePath string, w io.Writer, selected *map[str
 		answeringPath := "CDROM/EXEDIR/TEL.EXN"
 		if physical[answeringPath], e = n.PlanAnsweringMachineSurname(overlays["TEL.EXN"], physical[answeringPath]); e != nil {
 			item.Blocker = "answering machine surname integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		schoolPath := "CDROM/EXEDIR/ETC.EXN"
+		if physical[schoolPath], e = n.PlanYearThreeSurname(overlays["ETC.EXN"], physical[schoolPath]); e != nil {
+			item.Blocker = "school narrator surname integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		entryPath := "CDROM/EXEDIR/NAME_ENT.EXN"
+		if physical[entryPath], e = n.PlanNameEntrySummary(overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
+			item.Blocker = "name confirmation integration: " + e.Error()
 			results = append(results, item)
 			continue
 		}
@@ -573,6 +603,44 @@ func composeFullEnglishPlan(root, cuePath string, w io.Writer, selected *map[str
 		// applying the same binary patch a second time.
 		if e = verifyTELNPCInlineLayout(exe, overlays, physical); e != nil {
 			item.Blocker = "telephone final dialogue integrity: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if e = composeParkSuffix(exe, overlays, physical); e != nil {
+			item.Blocker = "park name suffix integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if report.AlignmentPads > 0 {
+			physical["SLPM_86.053"], e = n.PlanDialogueAlignment(exe, physical["SLPM_86.053"])
+			if e != nil {
+				item.Blocker = e.Error()
+				results = append(results, item)
+				continue
+			}
+		}
+		if physical[entryPath], e = n.PlanProloguePresentation(exe, physical["SLPM_86.053"], overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
+			item.Blocker = "prologue presentation integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if physical[entryPath], e = n.PlanFixedNameSummary(exe, physical["SLPM_86.053"], overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
+			item.Blocker = "fixed confirmation integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if physical[entryPath], e = n.PlanTypedNamePreview(exe, overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
+			item.Blocker = "typed name preview integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if physical[entryPath], e = n.PlanNameEntrySummaryBlank(overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
+			item.Blocker = "nickname confirmation integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if physical[entryPath], e = n.PlanPrologueScrollPresentation(exe, physical["SLPM_86.053"], overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
+			item.Blocker = "prologue scroll presentation integration: " + e.Error()
 			results = append(results, item)
 			continue
 		}
@@ -625,3 +693,29 @@ func composeFullEnglishPlan(root, cuePath string, w io.Writer, selected *map[str
 }
 
 // The plan does not write a disc image or establish runtime safety.
+
+// Run after all executable and overlay composition stages.
+func composeParkSuffix(retail []byte, originals, physical map[string][]byte) error {
+	overlays := make(map[string][]byte, len(n.OverlaySHA))
+	for name := range n.OverlaySHA {
+		original, present := originals[name]
+		data, ok := physical["CDROM/EXEDIR/"+name]
+		// The merged map contains only files that differ from the source.
+		if !ok {
+			if fullHash(original) != n.OverlaySHA[name] {
+				return fmt.Errorf("park name suffix: original overlay identity %s", name)
+			}
+			data = original
+		}
+		if !present || len(original) == 0 || len(data) != len(original) {
+			return fmt.Errorf("park name suffix: overlay size or coverage %s", name)
+		}
+		overlays[name] = data
+	}
+	out, err := n.PlanParkSuffixJoin(retail, physical["SLPM_86.053"], overlays)
+	if err != nil {
+		return err
+	}
+	physical["SLPM_86.053"] = out
+	return nil
+}

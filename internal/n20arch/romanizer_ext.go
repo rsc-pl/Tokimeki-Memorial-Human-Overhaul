@@ -384,6 +384,12 @@ func n20RType(rs, rt, rd, shamt, funct uint32) uint32 {
 // including NUL, a3=(selector<<8)|maxKana. v0=bytes including NUL on success,
 // 0 on failure with the destination untouched.
 func BuildN20PackedRomanizer(origin uint32) (N20PackedCore, error) {
+	return buildN20PackedRomanizer(origin, false)
+}
+
+// The confirmation converter can opt into a blank cell with bit 7 of a3.
+// The default build retains the original argument format and binary.
+func buildN20PackedRomanizer(origin uint32, allowBlank bool) (N20PackedCore, error) {
 	var r N20PackedCore
 	table, err := N20BuildLocalTable()
 	if err != nil {
@@ -412,7 +418,11 @@ func BuildN20PackedRomanizer(origin uint32) (N20PackedCore, error) {
 	e(n20IType(9, 4, 16, 0)) // s0=source
 	e(n20IType(9, 5, 17, 0)) // s1=output
 	e(n20IType(9, 6, 18, 0)) // s2=capacity
-	e(n20IType(12, 7, 19, 0xff))
+	maxMask := int16(0xff)
+	if allowBlank {
+		maxMask = 0x7f
+	}
+	e(n20IType(12, 7, 19, maxMask))
 	e(n20RType(0, 7, 8, 8, 2))
 	e(n20IType(43, 29, 8, 0x4c))
 	e(n20IType(9, 29, 21, 0x20))
@@ -450,9 +460,21 @@ func BuildN20PackedRomanizer(origin uint32) (N20PackedCore, error) {
 	// '～' CP932 8160: emit one ASCII '~' and consume one CP932 codepoint.
 	e(n20IType(9, 0, 10, 0x81))
 	bne(8, 10, "lookup_digraph_start")
+	if allowBlank {
+		e(n20IType(9, 0, 10, 0x40))
+		bne(9, 10, "check_tilde")
+		e(n20IType(12, 7, 10, 0x80))
+		b.branch(4, 10, 0, "lookup_digraph_start")
+		e(n20IType(9, 0, 10, 0x20))
+		jump("emit_single")
+		b.label("check_tilde")
+	}
 	e(n20IType(9, 0, 10, 0x60))
 	bne(9, 10, "lookup_digraph_start")
 	e(n20IType(9, 0, 10, 0x7e))
+	if allowBlank {
+		b.label("emit_single")
+	}
 	e(n20IType(40, 29, 10, 0x40))
 	e(n20IType(9, 29, 14, 0x40))
 	e(n20IType(9, 0, 13, 1)) // t5 = ASCII length
@@ -600,6 +622,11 @@ func BuildN20PackedRomanizer(origin uint32) (N20PackedCore, error) {
 	e(n20IType(9, 21, 10, -1))
 	b.label("vowel_scan")
 	e(n20IType(36, 10, 11, 0))
+	if allowBlank {
+		// A long vowel must not borrow a vowel across a blank cell.
+		e(n20IType(9, 0, 12, 0x20))
+		beq(11, 12, "fail")
+	}
 	for _, v := range []int16{'a', 'e', 'i', 'o', 'u'} {
 		e(n20IType(9, 0, 12, v))
 		beq(11, 12, "long_append")
@@ -735,8 +762,12 @@ func BuildN20PackedRomanizer(origin uint32) (N20PackedCore, error) {
 	r.WaveDashInCode = true
 	r.KatakanaNormal = true
 	r.TableSHA = sha(table.Bytes)
-	if r.CodeBytes != N20PackedCodeBytes || r.TableBytes != N20PackedTableBytes ||
-		r.ProgramBytes != N20PackedProgramBytes ||
+	extra := 0
+	if allowBlank {
+		extra = 44
+	}
+	if r.CodeBytes != N20PackedCodeBytes+extra || r.TableBytes != N20PackedTableBytes ||
+		r.ProgramBytes != N20PackedProgramBytes+extra ||
 		r.SimpleEntries != N20PackedSimpleEntries || r.DigraphEntries != N20PackedDigraphEntries ||
 		r.SecondsEntries != N20PackedSecondsEntries || r.AlphabetEntries != N20PackedAlphabetCount ||
 		r.TableSHA != N20PackedTableSHA {

@@ -166,6 +166,38 @@ func shouFamilyExtendFieldPrepModule(m OverlayFieldPrepModule) (OverlayFieldPrep
 	return extendSavedFamilyFieldPrepModule(m, true)
 }
 
+// Build the compact field preparation module within the existing local extent.
+func buildChristmasFieldPrepModule(base OverlayFieldPrepModule) (OverlayFieldPrepModule, error) {
+	if base.BodyLen != 3584 || base.ShimBytes != 1068 || base.VerifierBytes != 184 {
+		return base, fmt.Errorf("Christmas field preparation geometry")
+	}
+	shim, err := buildFieldPrepShimVariant(OLBodyBase, base.ShimBodyRAM, base.FamilyDst, base.GivenDst, base.SlotBytes, true, true)
+	if err != nil {
+		return base, err
+	}
+	if len(shim) != 1044 {
+		return base, fmt.Errorf("Christmas compact shim geometry")
+	}
+	m := base
+	m.Body = append(bytes.Clone(base.Body[:base.ShimBodyRAM-OLBodyBase]), shim...)
+	for len(m.Body)%16 != 0 {
+		m.Body = append(m.Body, 0)
+	}
+	m.Guard = bytes.Clone(base.Guard)
+	m.ShimBytes = len(shim)
+	if err := refreshNicknameVerifier(&m); err != nil {
+		return m, err
+	}
+	m, err = shouFamilyExtendFieldPrepModule(m)
+	if err != nil {
+		return m, err
+	}
+	if len(m.Body) != 4032 {
+		return m, fmt.Errorf("Christmas compact body geometry")
+	}
+	return m, nil
+}
+
 func extendSavedFamilyFieldPrepModule(m OverlayFieldPrepModule, mirror bool) (OverlayFieldPrepModule, error) {
 	if m.FamilyDst != N20RelocFamilyAddr || m.GivenDst != N20RelocGivenAddr || m.SlotBytes != N20RelocSlotBytes || m.VerifierBytes != 184 {
 		return m, fmt.Errorf("ChristmasFamily incompatible N20 fieldprep module")

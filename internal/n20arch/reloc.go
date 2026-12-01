@@ -493,15 +493,18 @@ func PlanN20Relocation(exe []byte, overlays map[string][]byte,
 	if err != nil {
 		return p, err
 	}
-	// SHOUGATU retains its original extended module; GEKO independently
-	// receives three guarded saved-family copy retargets. Other overlays are unchanged.
-	shouModule, err := shouFamilyExtendFieldPrepModule(m)
+	// SHOUGATU uses the compact local field preparation module; GEKO
+	// independently receives its guarded saved-family copy retargets.
+	shouModule, err := buildChristmasFieldPrepModule(m)
 	if err != nil {
 		return p, err
 	}
 	shou := fp.Patched["SHOUGATU.EXN"]
 	if shou == nil {
 		return p, fmt.Errorf("ChristmasFamily SHOUGATU not a verified N6-FP carrier")
+	}
+	if !bytes.Equal(shou[OLPayloadFileOff:OLGuardFileEnd], m.Guard) || !bytes.Equal(shou[OLBodyFileOff:OLBodyFileOff+len(m.Body)], m.Body) || !allZero(shou[OLBodyFileOff+len(m.Body):OLPayloadEndOff]) {
+		return p, fmt.Errorf("Christmas field preparation preimage")
 	}
 	copy(shou[OLPayloadFileOff:OLGuardFileEnd], shouModule.Guard)
 	copy(shou[OLBodyFileOff:OLBodyFileOff+len(shouModule.Body)], shouModule.Body)

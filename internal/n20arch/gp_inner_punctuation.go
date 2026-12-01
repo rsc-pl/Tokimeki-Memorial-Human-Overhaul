@@ -70,7 +70,7 @@ func gpInnerWords() *miniAsm {
 	w(olADDIU(12, 0, 0xa0))
 	a.b(4, 9, 12, "ret") // two trailing spaces are not a single alignment pad
 	w(olLBU(10, 2, -1))
-	const mask uint32 = 1<<1 | 1<<7 | 1<<12 | 1<<14 | 1<<31 // ! ' , . ?
+	const mask uint32 = 1<<1 | 1<<7 | 1<<12 | 1<<13 | 1<<14 | 1<<31 // ! ' , - . ?
 	w(olLUI(13, mask))
 	a.b(5, 10, 12, "ret")
 	w(olLBU(10, 2, 0))

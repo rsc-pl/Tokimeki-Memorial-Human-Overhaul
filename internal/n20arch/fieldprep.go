@@ -276,6 +276,10 @@ func buildFieldPrepShimAt(romanizer, shimRAM, famDst, givDst uint32, slotBytes i
 }
 
 func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32, slotBytes int, enabled bool) ([]byte, error) {
+	return buildFieldPrepShimVariant(romanizer, shimRAM, famDst, givDst, slotBytes, enabled, false)
+}
+
+func buildFieldPrepShimVariant(romanizer, shimRAM, famDst, givDst uint32, slotBytes int, enabled, compact bool) ([]byte, error) {
 	if slotBytes < 2 || slotBytes > 0x7FFF {
 		return nil, fmt.Errorf("fieldprep slot bytes %d", slotBytes)
 	}
@@ -297,7 +301,12 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 	sw(31, 29, OLFieldPrepRAOff) // save caller return
 
 	// 1. Run retail first with the caller's untouched a0-a3.
-	jal(OLFieldPrepOriginal)
+	if compact {
+		w(jalWord(OLFieldPrepOriginal))
+		sw(4, 29, 0x34)
+	} else {
+		jal(OLFieldPrepOriginal)
+	}
 	sw(2, 29, OLFieldPrepV0Off) // retail v0, restored on every path
 	sw(3, 29, OLFieldPrepV1Off)
 
@@ -305,7 +314,14 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 	// does not prove that the returned C string consists of complete Latin
 	// glyph pairs: NUL-only, an odd payload, a missing terminator or a byte
 	// outside the high-bit pair-font alphabet must retain both retail fields.
-	// This check reads only the bounded, stack-owned 16-byte staging area.
+	// This check reads only the bounded, stack-local 16-byte staging area.
+	localCalls := []int{}
+	localCall := func(label string, delay uint32) {
+		localCalls = append(localCalls, len(a.words))
+		a.j(label)
+		w(delay)
+	}
+
 	validatePacked := func(scratchOff int16, label string) {
 		addiu(8, 2, -1) // t0: encoded payload bytes, excluding NUL
 		w(olSLTIU(9, 8, 2))
@@ -314,7 +330,9 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 		w(olIType(0x0c, 8, 9, 1))
 		a.b(5, 9, 0, "retail") // payload must have even length
 		w(0)
-		addiu(10, 29, scratchOff)
+		if !compact {
+			addiu(10, 29, scratchOff)
+		}
 		w(olAddu(11, 10, 8))
 		w(olLBU(11, 11, 0))
 		w(0)                    // R3000A load delay
@@ -348,7 +366,11 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 	w(olSLTIU(1, 2, int16(slotBytes)))
 	a.b(4, 1, 0, "retail")
 	w(0)
-	validatePacked(OLFieldPrepFamilyOff, "family")
+	if compact {
+		localCall("packed_validation", olADDIU(10, 29, OLFieldPrepFamilyOff))
+	} else {
+		validatePacked(OLFieldPrepFamilyOff, "family")
+	}
 	sw(2, 29, OLFieldPrepFamilyLenOff)
 
 	// 3. Romanize saved given into owned scratch.
@@ -362,11 +384,22 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 	w(olSLTIU(1, 2, int16(slotBytes)))
 	a.b(4, 1, 0, "retail")
 	w(0)
-	validatePacked(OLFieldPrepGivenOff, "given")
+	if compact {
+		localCall("packed_validation", olADDIU(10, 29, OLFieldPrepGivenOff))
+	} else {
+		validatePacked(OLFieldPrepGivenOff, "given")
+	}
 	sw(2, 29, OLFieldPrepGivenLenOff)
 
 	// 4. Both fit: copy both outputs (including NUL) into the working slots.
 	copyBytes := func(lenOff int16, scratchOff int16, dst uint32, label string) {
+		if compact {
+			lw(8, 29, lenOff)
+			addiu(9, 29, scratchOff)
+			w(olLUI(10, dst))
+			localCall("copy_working", olORI(10, 10, dst&0xffff))
+			return
+		}
 		lw(8, 29, lenOff) // t0 = bytes incl NUL
 		mov(9, 29)        // t1 = src
 		addiu(9, 9, scratchOff)
@@ -442,12 +475,25 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 		addiu(12, 0, 0x82)
 		a.b(5, 11, 12, "p_next_source")
 		w(0)
-		for i, expected := range []int16{0xb3, 0x82, 0xf1, 0} {
-			w(olLBU(11, 10, int16(i+1)))
+		if compact {
+			for i, expected := range []uint16{0xb382, 0xf182} {
+				w(olIType(0x25, 10, 11, uint16(i*2)))
+				w(olORI(12, 0, uint32(expected))) // load delay independent
+				a.b(5, 11, 12, "p_next_source")
+				w(0)
+			}
+			w(olLBU(11, 10, 4))
 			w(0)
-			addiu(12, 0, expected)
-			a.b(5, 11, 12, "p_next_source")
+			a.b(5, 11, 0, "p_next_source")
 			w(0)
+		} else {
+			for i, expected := range []int16{0xb3, 0x82, 0xf1, 0} {
+				w(olLBU(11, 10, int16(i+1)))
+				w(0)
+				addiu(12, 0, expected)
+				a.b(5, 11, 12, "p_next_source")
+				w(0)
+			}
 		}
 		addiu(14, 0, 1)
 		a.j("p_suffix_matched")
@@ -457,18 +503,33 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 		a.j("p_suffix_matched")
 		w(0)
 		a.label("p_check_kun")
-		for i, expected := range []int16{0x4e, 0} {
-			w(olLBU(11, 10, int16(i+1)))
-			w(0)
-			addiu(12, 0, expected)
+		if compact {
+			w(olIType(0x25, 10, 11, 0))
+			w(olORI(12, 0, 0x4e8c))
 			a.b(5, 11, 12, "p_next_source")
 			w(0)
+			w(olLBU(11, 10, 2))
+			w(0)
+			a.b(5, 11, 0, "p_next_source")
+			w(0)
+		} else {
+			for i, expected := range []int16{0x4e, 0} {
+				w(olLBU(11, 10, int16(i+1)))
+				w(0)
+				addiu(12, 0, expected)
+				a.b(5, 11, 12, "p_next_source")
+				w(0)
+			}
 		}
 		addiu(14, 0, 0)
 		a.j("p_suffix_matched")
 		w(0)
 		a.label("p_next_source")
-		a.b(5, 15, 0, "retail")
+		if compact {
+			a.b(5, 15, 0, "nickname")
+		} else {
+			a.b(5, 15, 0, "retail")
+		}
 		w(0)
 		addiu(15, 0, 1)
 		a.j("p_try_source")
@@ -542,6 +603,43 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 		w(olSB(0, 10, 0))
 	}
 
+	if compact {
+		// Existing P success returns without entering nickname fallback.
+		a.j("retail")
+		w(0)
+		a.label("nickname")
+		w(olLBU(8, 29, 0x34))
+		w(olADDIU(9, 0, 0x149)) // bitset selectors 0,3,6,8
+		w(olSLTIU(10, 8, 9))
+		a.b(4, 10, 0, "retail")
+		w(0)
+		w(olRType(8, 9, 9, 6)) // srlv t1,t1,t0
+		w(olIType(12, 9, 9, 1))
+		a.b(4, 9, 0, "retail")
+		w(0)
+		luiAddr(4, 0x800e6364)
+		luiAddr(5, givenKunExtended)
+		mov(8, 4)
+		mov(9, 5)
+		addiu(10, 0, 11)
+		a.label("nickname_compare")
+		w(olLBU(11, 8, 0))
+		w(olLBU(12, 9, 0))
+		addiu(8, 8, 1)
+		a.b(5, 11, 12, "retail")
+		addiu(9, 9, 1)
+		a.b(4, 11, 0, "nickname_convert")
+		addiu(10, 10, -1)
+		a.b(5, 10, 0, "nickname_compare")
+		w(0)
+		a.j("retail")
+		w(0)
+		a.label("nickname_convert")
+		addiu(6, 0, 16)
+		w(jalWord(romanizer))
+		addiu(7, 0, 5)
+
+	}
 	// 5. Restore retail v0/v1, ra, sp. Nothing else was modified.
 	a.label("retail")
 	lw(2, 29, OLFieldPrepV0Off)
@@ -550,8 +648,30 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 	w(0) // load delay before jr
 	w(olJR(31))
 	addiu(29, 29, OLFieldPrepFrame)
+	if compact {
+		a.label("packed_validation")
+		validatePacked(0, "packed")
+		w(olJR(31))
+		w(0)
+		a.label("copy_working")
+		a.b(4, 8, 0, "copy_return")
+		w(0)
+		w(olLBU(11, 9, 0))
+		addiu(9, 9, 1)
+		w(olSB(11, 10, 0))
+		addiu(8, 8, -1)
+		a.j("copy_working")
+		addiu(10, 10, 1)
+		a.label("copy_return")
+		w(olJR(31))
+		w(0)
+
+	}
 	a.resolve()
 	a.resolveJLabels(shimRAM)
+	for _, i := range localCalls {
+		a.words[i] |= 1 << 26
+	}
 	return words(a.words...), nil
 }
 
