@@ -1,5 +1,5 @@
 {
-  "description": "ENDING.EXN's in-place words: the graduation-day banners and labels, the career words {M} inserts into the epilogue, the bad-ending song's title. The song's lyrics (ENDING.EXN 0xAC48+, TARA_OBJ/KARAKASI.BIN) stay Japanese (AGENTS.md rule 9). Verified in DuckStation with tools/emu/force_ending.py (every value of the waiting girl 0-10, 12, 13; hidden emulator; docs/testing.md 'The ending'): banners Hall/Class, 'a low company', 'a top college', the song title 『Ballad of Wimpy Men』.",
+  "description": "ENDING.EXN's in-place words: the graduation-day banners and labels, the career words {M} inserts into the epilogue, the bad-ending song's title. The 12 bad-ending lyric lines in ENDING.EXN 0xAC48..0xAD5B are translated as fixed 25-byte, pairs-encoded strings (N183R138; original source verified against H343 and H367). The blank thirteenth record at 0xAD74 is unchanged. The separate karaoke data in TARA_OBJ/KARAKASI.BIN are NOT modified. Runtime verification of the new lyrics remains outstanding. Verified in DuckStation with tools/emu/force_ending.py (every value of the waiting girl 0-10, 12, 13; hidden emulator; docs/testing.md 'The ending'): banners Hall/Class, 'a low company', 'a top college', the song title 『Ballad of Wimpy Men』.",
   "strings": [
     {
       "file": "CDROM/EXEDIR/ENDING.EXN",
@@ -144,6 +144,102 @@
       "offset": "0xA260",
       "original": "『女々しい野郎どもの詩』",
       "text": "『Ballad of Wimpy Men』"
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xAC48",
+      "original": "窓に映る景色は",
+      "text": "What my window reflects",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xAC61",
+      "original": "いつわりに溢れて",
+      "text": "overflows with lies.",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xAC7A",
+      "original": "僕の胸を冷たい",
+      "text": "A cold darkness",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xAC93",
+      "original": "暗闇が閉ざすよ",
+      "text": "shuts my heart away.",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xACAC",
+      "original": "Ａｈ君がいるならば",
+      "text": "Ah, if you were here,",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xACC5",
+      "original": "抱きしめたいのに",
+      "text": "I'd hold you close...",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xACDE",
+      "original": "Ａｈ時を戻せるならば",
+      "text": "Ah, if I could rewind",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xACF7",
+      "original": "帰りたい今すぐ",
+      "text": "I'd go back right now.",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xAD10",
+      "original": "Ａｈ夢で会えるなら",
+      "text": "Ah, if we met in dreams,",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xAD29",
+      "original": "それだけでもいい",
+      "text": "that would be enough.",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xAD42",
+      "original": "Ａｈいつも見つめていたい",
+      "text": "Ah, to watch you always",
+      "encoding": "pairs",
+      "slot": 25
+    },
+    {
+      "file": "CDROM/EXEDIR/ENDING.EXN",
+      "offset": "0xAD5B",
+      "original": "女々しいと知っても",
+      "text": "even if it's pathetic.",
+      "encoding": "pairs",
+      "slot": 25
     }
   ]
 }

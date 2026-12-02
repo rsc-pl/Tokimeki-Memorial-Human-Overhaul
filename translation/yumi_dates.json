@@ -179,7 +179,7 @@
         {
           "offset": "0xb98",
           "original": "フォームを直すといいかな。{q}{G}には絶対無理だね。{q}どうしたらいいかな…？",
-          "text": "Work on your form a bit.{q}You can't, {G}.{q}Hmm, what would help...?"
+          "text": "Work on your form a bit.{q}You? No way, {G}.{q}Hmm, what would help...?"
         },
         {
           "offset": "0xbe8",
@@ -979,7 +979,7 @@
         {
           "offset": "0x4370",
           "original": "絵は嫌いじゃないけど、\n美術館は大嫌い。\nということを聞き出した。",
-          "text": "Found out she's okay\nwith pictures, but\nhates art museums."
+          "text": "Found out she doesn't\nmind paintings, but\nhates art museums."
         },
         {
           "offset": "0x43b4",
@@ -1149,7 +1149,7 @@
         {
           "offset": "0x50a0",
           "original": "優美の、ひいひいひいひい\nひいひいひいおじいさんの\nころかなぁ。{q}お空の穴から\n光がもれてるだけとは\n思えないんだけどなぁ。{q}そうだよねー。",
-          "text": "Back when Yumi's great-\ngreat-great-great-great-\ngrandpa was around?{q}Yumi can't believe it's\njust light leaking\nfrom holes in the sky.{q}Yeah, right?"
+          "text": "Yumi's great-great-great-\ngreat-great-great-great-\ngrandpa's time?{q}Yumi can't believe\nlight leaks through\nholes in the sky.{q}Yeah."
         },
         {
           "offset": "0x512c",
@@ -1159,7 +1159,7 @@
         {
           "offset": "0x517c",
           "original": "優美の、ひいひいひいひい\nひいひいひいおじいさんの\nころかなぁ。{q}お空の穴から\n光がもれてるだけとは\n思えないんだけどなぁ。{q}そうだよねー。",
-          "text": "Back when Yumi's great-\ngreat-great-great-great-\ngrandpa was around?{q}Yumi can't believe it's\njust light leaking\nfrom holes in the sky.{q}Yeah, right?"
+          "text": "Yumi's great-great-great-\ngreat-great-great-great-\ngrandpa's time?{q}Yumi can't believe\nlight leaks through\nholes in the sky.{q}Yeah."
         },
         {
           "offset": "0x5208",
@@ -1374,7 +1374,7 @@
         {
           "offset": "0x617c",
           "original": "うん、ありがとう。\nさあ、はりきって見るぞ。{q}えーっ、ひっどいなーあ。\n優美泣いちゃうよ。{q}ううん。\nいいの。\n優美、男の子の服も\n結構、好きだったから。",
-          "text": "Yeah, thanks!\nOkay, time to look hard!{q}Whaaa? That's so mean!\nYumi's gonna cry!{q}Nuh-uh.\nIt's okay.\nYumi kinda liked\nboys' clothes too."
+          "text": "Yeah, thanks!\nLet's look around!{q}Whaaa? That's so mean!\nYumi's gonna cry!{q}Nuh-uh.\nIt's okay.\nYumi kinda liked\nboys' clothes too."
         },
         {
           "offset": "0x6214",
@@ -1479,7 +1479,7 @@
         {
           "offset": "0x6ac4",
           "original": "ヘヘーン。\n氷の上ではこの優美様には\nかなわないでしょ。{q}絶対、\n優美の方が無敵だもん。{q}優美の授業料は、\nちょっと高いですよ。",
-          "text": "Heh heh.\nOn ice, nobody beats\nYumi-sama!{q}No way!\nYumi's way more invincible!{q}Yumi's lessons\nare kinda pricey."
+          "text": "Heh heh.\nOn ice, nobody beats\nYumi-sama!{q}No way!\nYumi's unbeatable!{q}Yumi's lessons\nare kinda pricey."
         },
         {
           "offset": "0x6b44",
@@ -2259,7 +2259,7 @@
         {
           "offset": "0x9944",
           "original": "グルグルって、\n観覧車のことか…。",
-          "text": "So the \"Spinny\" means\nthe Ferris wheel..."
+          "text": "So 'Spinny' is the\nFerris wheel..."
         },
         {
           "offset": "0xa734",

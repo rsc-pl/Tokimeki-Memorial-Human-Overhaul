@@ -121,25 +121,27 @@ type imageCompositionPolicyResult struct {
 }
 
 type imageCompositionReport struct {
-	Schema             int                            `json:"schema"`
-	Status             string                         `json:"status"`
-	SafeToPatch        bool                           `json:"safe_to_patch"`
-	RuntimePass        bool                           `json:"runtime_pass"`
-	ImageBuilt         bool                           `json:"image_built"`
-	SourceCUE          string                         `json:"source_cue"`
-	CorpusJSONs        int                            `json:"corpus_jsons"`
-	CorpusSHA256       string                         `json:"corpus_sha256"`
-	CorpusStrings      int                            `json:"corpus_strings"`
-	CorpusDialogue     int                            `json:"corpus_dialogue"`
-	DeferredLongNames  int                            `json:"n10_deferred_long_names"`
-	NameEntryLabels    string                         `json:"name_entry_labels"`
-	AlignmentPads      int                            `json:"alignment_pads,omitempty"`
-	RendererInstalled  bool                           `json:"renderer_installed"`
-	SourceFallbackUsed bool                           `json:"n10_source_fallback_used"`
-	EditorialWarning   string                         `json:"editorial_warning"`
-	GekoDecision       string                         `json:"geko_policy_decision"`
-	RuntimeBlocker     string                         `json:"runtime_blocker"`
-	Policies           []imageCompositionPolicyResult `json:"policies"`
+	Schema              int                            `json:"schema"`
+	Status              string                         `json:"status"`
+	SafeToPatch         bool                           `json:"safe_to_patch"`
+	RuntimePass         bool                           `json:"runtime_pass"`
+	ImageBuilt          bool                           `json:"image_built"`
+	SourceCUE           string                         `json:"source_cue"`
+	CorpusJSONs         int                            `json:"corpus_jsons"`
+	CorpusSHA256        string                         `json:"corpus_sha256"`
+	CorpusStrings       int                            `json:"corpus_strings"`
+	CorpusDialogue      int                            `json:"corpus_dialogue"`
+	DeferredLongNames   int                            `json:"n10_deferred_long_names"`
+	EndingShadowOffset  int                            `json:"ending_shadow_offset_px,omitempty"`
+	EndingShadowOffsets [][2]int                       `json:"ending_shadow_offsets"`
+	NameEntryLabels     string                         `json:"name_entry_labels"`
+	AlignmentPads       int                            `json:"alignment_pads,omitempty"`
+	RendererInstalled   bool                           `json:"renderer_installed"`
+	SourceFallbackUsed  bool                           `json:"n10_source_fallback_used"`
+	EditorialWarning    string                         `json:"editorial_warning"`
+	GekoDecision        string                         `json:"geko_policy_decision"`
+	RuntimeBlocker      string                         `json:"runtime_blocker"`
+	Policies            []imageCompositionPolicyResult `json:"policies"`
 }
 
 // composeFullEnglishPlan validates both name-layout policies and provides the
@@ -191,6 +193,16 @@ func composeFullEnglishPlan(root, cuePath string, w io.Writer, selected *map[str
 
 func composeFullEnglishSource(root string, source fullISOReader, paths []string, digest string, report imageCompositionReport, w io.Writer, selected *map[string][]byte) error {
 	out := func() error { return json.NewEncoder(w).Encode(report) }
+	shadowOffsets, err := endingShadowOffsets(root)
+	if err != nil {
+		report.Status = "STYLE_CONFIG_BLOCKED"
+		report.RuntimeBlocker = err.Error()
+		return out()
+	}
+	report.EndingShadowOffsets = shadowOffsets
+	if len(shadowOffsets) == 1 && shadowOffsets[0][0] == shadowOffsets[0][1] {
+		report.EndingShadowOffset = shadowOffsets[0][0]
+	}
 	marker, err := source.ReadFile("SYSTEM.CNF")
 	if err != nil || !bytes.Contains(marker, []byte("cdrom:SLPM_86.053")) {
 		report.Status = "DISC_BLOCKED"
@@ -641,6 +653,11 @@ func composeFullEnglishSource(root string, source fullISOReader, paths []string,
 		}
 		if physical[entryPath], e = n.PlanPrologueScrollPresentation(exe, physical["SLPM_86.053"], overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
 			item.Blocker = "prologue scroll presentation integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if physical["SLPM_86.053"], e = n.PlanEndingShadowLayers(exe, physical["SLPM_86.053"], shadowOffsets); e != nil {
+			item.Blocker = "ending shadow integration: " + e.Error()
 			results = append(results, item)
 			continue
 		}

@@ -119,7 +119,7 @@
         {
           "offset": "0x4c4",
           "original": "卒業したら、どっか旅行に行こうよ。",
-          "text": "Let's go after graduation!"
+          "text": "How about a graduation trip?"
         },
         {
           "offset": "0x4e8",
@@ -204,7 +204,7 @@
         {
           "offset": "0xad8",
           "original": "一人の女の子として、\n私だけを見つめてほしいから、\n勇気を出して言います。",
-          "text": "I want you to see me\nas a girl, only me,\nso I'll be brave and say it."
+          "text": "I want you to see me\nas a girl, and only me.\nSo I'll be brave and say it."
         },
         {
           "offset": "0xb24",
@@ -214,7 +214,7 @@
         {
           "offset": "0xb58",
           "original": "実を言うと…。\n俺も詩織の事が…。",
-          "text": "To tell the truth...\nI love you too, Shiori..."
+          "text": "Actually...\nMe too, Shiori..."
         },
         {
           "offset": "0xb7c",
@@ -274,7 +274,7 @@
         {
           "offset": "0x1048",
           "original": "そう、変わるの。",
-          "text": "Yes, change."
+          "text": "Yes. I'll change."
         },
         {
           "offset": "0x105c",
@@ -494,7 +494,7 @@
         {
           "offset": "0x1bf0",
           "original": "バレンタインのときだって、あなたに…。",
-          "text": "On Valentine's, I wanted..."
+          "text": "Even on Valentine's, I..."
         },
         {
           "offset": "0x1c18",
@@ -744,7 +744,7 @@
         {
           "offset": "0x2df8",
           "original": "もっともてる女になって、\n男の子達を見返してやろうと思ったの。",
-          "text": "I'd become a girl men adore\nand show those boys."
+          "text": "I'd become popular with boys\nand make them regret it."
         },
         {
           "offset": "0x2e38",
@@ -774,7 +774,7 @@
         {
           "offset": "0x2f3c",
           "original": "当たり前よね。\n自分に嘘をついて生きてきて、\n心が満たされるはずが無いもの。",
-          "text": "Of course not.\nLiving a lie to myself,\nhow could my heart be full?"
+          "text": "Of course not.\nI was lying to myself.\nHow could I be happy?"
         },
         {
           "offset": "0x2f88",
@@ -809,7 +809,7 @@
         {
           "offset": "0x30d4",
           "original": "何十人の男性よりも、\nただ、貴方だけそばにいて欲しい。",
-          "text": "More than dozens of men,\nI want only you by my side."
+          "text": "I don't need dozens of men.\nI just want you beside me."
         },
         {
           "offset": "0x310c",
@@ -884,7 +884,7 @@
         {
           "offset": "0x377c",
           "original": "趣味は本を読むことぐらいしか\nありません。",
-          "text": "and reading books is about\nmy only hobby."
+          "text": "and reading is\nmy only real hobby."
         },
         {
           "offset": "0x37a8",
@@ -944,7 +944,7 @@
         {
           "offset": "0x39e8",
           "original": "実を言うと…。\n俺も{G}の事が…。",
-          "text": "To tell the truth...\nI love you too, {G}"
+          "text": "Actually...\nMe too, {G}..."
         },
         {
           "offset": "0x3a08",
@@ -1024,7 +1024,7 @@
         {
           "offset": "0x3cf4",
           "original": "趣味は本を読むことぐらいしか\nありません。",
-          "text": "and reading books is about\nmy only hobby."
+          "text": "and reading is\nmy only real hobby."
         },
         {
           "offset": "0x3d20",
@@ -1084,7 +1084,7 @@
         {
           "offset": "0x3f64",
           "original": "実を言うと…。\n俺も{G}の事が…。",
-          "text": "To tell the truth...\nI love you too, {G}"
+          "text": "Actually...\nMe too, {G}..."
         },
         {
           "offset": "0x3f84",
@@ -1279,7 +1279,7 @@
         {
           "offset": "0x51fc",
           "original": "これでも駄目なら、水泳も捨てるわ。\n髪の毛だって、\nあなたが望むなら、いくらだって伸ばすわ。",
-          "text": "If that's not enough, I'll\nquit swimming. My hair, too,\nI'll grow as you like."
+          "text": "If that's not enough, I'll\nquit swimming, and even\ngrow my hair as you wish."
         },
         {
           "offset": "0x5258",
@@ -1684,7 +1684,7 @@
         {
           "offset": "0x6bf8",
           "original": "あなたが好きです。\nずっとあなただけを応援していきたい…。",
-          "text": "I love you.\nI'll cheer for only you..."
+          "text": "I love you.\nI'll always cheer for you..."
         },
         {
           "offset": "0x6c34",
@@ -1699,7 +1699,7 @@
         {
           "offset": "0x6c90",
           "original": "そ、そうだ。\n明日…、二人きりで、\n卒業記念のパーティーを開きたいな…。",
-          "text": "Oh, r-right.\nTomorrow... just us two,\nlet's have a party..."
+          "text": "Oh, r-right.\nLet's have a graduation\nparty tomorrow, just us two."
         },
         {
           "offset": "0x6cd8",
@@ -1769,12 +1769,12 @@
         {
           "offset": "0x72b4",
           "original": "でも、子供っぽいのが嫌なら、\nもっと大人っぽくなるよう努力します。\nわがままも治します。",
-          "text": "But if you hate childish,\nI'll try to grow up more.\nAnd I'll stop being selfish."
+          "text": "If my childish side bothers\nyou, I'll try to grow up.\nI'll stop being selfish."
         },
         {
           "offset": "0x730c",
           "original": "だから、\nお兄ちゃんの妹としてじゃなくて、\n一人の女の子として付き合って下さい。",
-          "text": "So please, not as\nYoshio's younger sister,\nbut as a girl, date me."
+          "text": "Please go out with me,\nnot as Yoshio's sister,\nbut as a girl."
         },
         {
           "offset": "0x735c",
@@ -1809,7 +1809,7 @@
         {
           "offset": "0x7434",
           "original": "ワーイ。\nこれをお守りにして、\nあと一年頑張ります。",
-          "text": "Yaaay!\nWith this as my charm,\nI'll make it one more year."
+          "text": "Yay!\nA charm for one more year!\nI'll do my best!"
         },
         {
           "offset": "0x7468",
@@ -1984,7 +1984,7 @@
         {
           "offset": "0x7ed8",
           "original": "実は俺も{G}が、\n気になってたんだ。",
-          "text": "Actually, {G},\nI liked you too."
+          "text": "Actually, {G},\nI noticed you too."
         },
         {
           "offset": "0x7efc",
@@ -1994,7 +1994,7 @@
         {
           "offset": "0x7f20",
           "original": "お互いの事は、\nこれから知っていきましょう。",
-          "text": "Let's get to know\neach other from now on."
+          "text": "We can get to know\neach other from now on."
         },
         {
           "offset": "0x7f4c",

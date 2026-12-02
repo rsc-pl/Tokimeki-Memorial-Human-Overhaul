@@ -159,7 +159,7 @@
         {
           "offset": "0x9bc",
           "original": "{G}なら取れるって。{q}{G}には絶対取れないね。{q}何とかなるんじゃない。",
-          "text": "You can get it, {G}{q}You can't, {G}{q}You'll manage somehow."
+          "text": "You can get it, {G}{q}You? No chance, {G}.{q}You'll manage somehow."
         },
         {
           "offset": "0xa04",

@@ -10129,7 +10129,7 @@
         {
           "offset": "0x424",
           "original": "ウェルカム。\nいらっしゃい。",
-          "text": "Welcome.\nCome on in."
+          "text": "Welcome!\nIrasshai!"
         },
         {
           "offset": "0x444",
@@ -10229,7 +10229,7 @@
         {
           "offset": "0x7bc",
           "original": "ウェルカム。\nいらっしゃい。",
-          "text": "Welcome.\nCome on in."
+          "text": "Welcome!\nIrasshai!"
         },
         {
           "offset": "0x7dc",
@@ -10354,7 +10354,7 @@
         {
           "offset": "0xc48",
           "original": "ウェルカム、\nいらっしゃい。",
-          "text": "Welcome,\ncome on in."
+          "text": "Welcome!\nIrasshai!"
         },
         {
           "offset": "0xc6c",
@@ -10364,7 +10364,7 @@
         {
           "offset": "0xc90",
           "original": "ウェルカム、\nいらっしゃい。",
-          "text": "Welcome,\ncome on in."
+          "text": "Welcome!\nIrasshai!"
         },
         {
           "offset": "0xcb4",
@@ -10419,7 +10419,7 @@
         {
           "offset": "0xe54",
           "original": "グッド、良かった。\nそれじゃあ、\nグッバイ、さよなら。",
-          "text": "Good, that's a relief.\nWell then,\ngoodbye, sayonara."
+          "text": "Good! Yokatta.\nWell then,\ngoodbye, sayonara."
         },
         {
           "offset": "0xea8",
@@ -10614,7 +10614,7 @@
         {
           "offset": "0x1508",
           "original": "あっ、ウェルカム、\nいらっしゃい。",
-          "text": "Oh, welcome,\ncome on in."
+          "text": "Oh, welcome!\nIrasshai!"
         },
         {
           "offset": "0x1530",

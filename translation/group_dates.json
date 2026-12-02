@@ -639,7 +639,7 @@
         {
           "offset": "0x2548",
           "original": "ハーイ。\nこんにちは。\n{P}。",
-          "text": "Hi!\nHello,\n{P}"
+          "text": "Hi!\nKonnichiwa,\n{P}"
         },
         {
           "offset": "0x2568",

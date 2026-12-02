@@ -174,7 +174,7 @@
         {
           "offset": "0xb60",
           "original": "フォームを直すといいかな。{q}{G}には絶対無理だね。{q}どうしたらいいかな…？",
-          "text": "Work on your form a bit.{q}{G}, it's hopeless.{q}Hmm, what would help...?"
+          "text": "Work on your form a bit.{q}You? No way, {G}.{q}Hmm, what would help...?"
         },
         {
           "offset": "0xbb0",

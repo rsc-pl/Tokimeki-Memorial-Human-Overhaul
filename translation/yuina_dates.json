@@ -174,7 +174,7 @@
         {
           "offset": "0xb0c",
           "original": "{G}なら取れるって。{q}{G}には絶対取れないね。{q}何とかなるんじゃない。",
-          "text": "You can get it, {G}{q}You can't, {G}{q}You'll manage somehow."
+          "text": "You can get it, {G}{q}You? No chance, {G}.{q}You'll manage somehow."
         },
         {
           "offset": "0xb54",
@@ -1004,7 +1004,7 @@
         {
           "offset": "0x4494",
           "original": "危険な実験をしている\nようだが、詳しいことは\n聞き出せなかった。",
-          "text": "She seems to be doing\ndangerous experiments,\nbut gave no details."
+          "text": "She seems to do\ndangerous experiments.\nCouldn't get details."
         },
         {
           "offset": "0x4698",
@@ -1799,7 +1799,7 @@
         {
           "offset": "0x7dfc",
           "original": "そうね。\n子供だましもいいとこね。{q}どういう神経してるの？{q}あなたには、\nちょうどいいわね。",
-          "text": "Yes.\nChild's play, at best.{q}That really scared you?{q}It's just right\nfor you, then."
+          "text": "Yes.\nChild's play, at best.{q}What's wrong with you?{q}It's just right\nfor you, then."
         },
         {
           "offset": "0x7e5c",
