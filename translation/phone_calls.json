@@ -2337,7 +2337,7 @@
         {
           "offset": "0xc464",
           "original": "もしもし、",
-          "text": "Hi, it's"
+          "text": "Hey, it's "
         },
         {
           "offset": "0xc470",
@@ -2357,22 +2357,22 @@
         {
           "offset": "0xc48c",
           "original": "良くかけて来てくれたな。",
-          "text": "Good of you to call."
+          "text": "Glad you called!"
         },
         {
           "offset": "0xc4a8",
           "original": "女の子の事なら",
-          "text": "You told me to"
+          "text": "About girls,"
         },
         {
           "offset": "0xc4b8",
           "original": "任せておけって、",
-          "text": "ask you anything"
+          "text": "you said I could"
         },
         {
           "offset": "0xc4cc",
           "original": "言ってたよな…。",
-          "text": "about girls..."
+          "text": "count on you..."
         },
         {
           "offset": "0xc4e0",
@@ -2402,7 +2402,7 @@
         {
           "offset": "0xc540",
           "original": "あっ、お兄ちゃんですね。",
-          "text": "Oh, for my brother?"
+          "text": "Oh, you mean my brother?"
         },
         {
           "offset": "0xc55c",
@@ -2422,12 +2422,12 @@
         {
           "offset": "0xc5a8",
           "original": "もしもし",
-          "text": "Hey, it's"
+          "text": "Hey, it's "
         },
         {
           "offset": "0xc5b4",
           "original": "ですけど。",
-          "text": "here."
+          "text": "."
         },
         {
           "offset": "0xc5c0",
@@ -2517,7 +2517,7 @@
         {
           "offset": "0xc700",
           "original": "もしもし、",
-          "text": "Hi, it's"
+          "text": "Hey, it's "
         },
         {
           "offset": "0xc70c",
@@ -3027,7 +3027,7 @@
         {
           "offset": "0xce60",
           "original": "の前で\n待ち合わせということで。",
-          "text": "\nentrance. See you!"
+          "text": ".\nWe'll meet out front."
         },
         {
           "offset": "0xce80",
@@ -3157,12 +3157,12 @@
         {
           "offset": "0xd9f0",
           "original": "しまった！！今日は、\n",
-          "text": "Oh no!! Today\n"
+          "text": "Oh no! My date with\n"
         },
         {
           "offset": "0xda08",
           "original": "と\nデートの約束があったんだ。）",
-          "text": " and I had\na date planned!)"
+          "text": " was today!\nI missed it!)"
         },
         {
           "offset": "0xda28",

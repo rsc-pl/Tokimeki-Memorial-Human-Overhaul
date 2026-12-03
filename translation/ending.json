@@ -104,7 +104,7 @@
         {
           "offset": "0x444",
           "original": "実は、俺も\n{G}の事が…。",
-          "text": "Actually, I...\nfeel the same, {G}."
+          "text": "Actually…\nMe too, {G}…"
         },
         {
           "offset": "0x45c",
@@ -354,7 +354,7 @@
         {
           "offset": "0x1358",
           "original": "実を言うと…。\n俺も紐緒さんの事が…。",
-          "text": "To tell the truth...\nI love you, Himoo-san..."
+          "text": "Honestly...\nMe too, Himoo-san..."
         },
         {
           "offset": "0x1380",
@@ -499,7 +499,7 @@
         {
           "offset": "0x1c18",
           "original": "明日からはそうなれるけど、\n卒業する前に、\n本当の私を見て欲しかったから…。",
-          "text": "Tomorrow I can be myself,\nbut before graduation,\nI wanted you to know me."
+          "text": "Tomorrow I can be myself,\nbut before graduation,\nI wanted you to see me."
         },
         {
           "offset": "0x1c64",
@@ -524,7 +524,7 @@
         {
           "offset": "0x1d4c",
           "original": "そこまで想ってくれて、\n断れる訳無いじゃないか。",
-          "text": "How could I\nturn you down?"
+          "text": "You care that much for me.\nHow could I say no?"
         },
         {
           "offset": "0x1d7c",
@@ -1184,7 +1184,7 @@
         {
           "offset": "0x4b54",
           "original": "実は、俺も\n{G}の事が…。",
-          "text": "Truth is, I...\n{G} I love you too."
+          "text": "Actually…\nMe too, {G}…"
         },
         {
           "offset": "0x4b6c",
@@ -1319,7 +1319,7 @@
         {
           "offset": "0x53a4",
           "original": "引き止めないで。\n引き止められたら、\n期待しちゃうじゃない。\n慰めの言葉なんてかけられたら、\n惨めじゃない。",
-          "text": "Don't stop me.\nIf you stop me,\nI'll get my hopes up.\nIf you try to comfort me,\nI'll just feel worse."
+          "text": "Don't stop me.\nIf you stop me,\nI'll get my hopes up.\nIf you console me,\nI'll feel pathetic."
         },
         {
           "offset": "0x5410",
@@ -1339,7 +1339,7 @@
         {
           "offset": "0x5460",
           "original": "ホ、ホントに？\nこんな、水泳しかとりえの無い、私で…。",
-          "text": "R-really?\nMe, only good at swimming?"
+          "text": "R-really?\nI'm only good at swimming..."
         },
         {
           "offset": "0x5498",
@@ -1349,7 +1349,7 @@
         {
           "offset": "0x54a8",
           "original": "だ、駄目。\nもう、涙が止まらない…。",
-          "text": "N-no good.\nI can't stop crying..."
+          "text": "I-I can't.\nI can't stop crying..."
         },
         {
           "offset": "0x54cc",
@@ -1404,7 +1404,7 @@
         {
           "offset": "0x56fc",
           "original": "いつごろからかな、もう覚えてないけど…。\nあなたの存在が、気になってきて、",
-          "text": "I can't say when it began,\nbut I began to notice you,"
+          "text": "I don't know when it began,\nbut you caught my eye,"
         },
         {
           "offset": "0x5748",
@@ -1434,7 +1434,7 @@
         {
           "offset": "0x58e8",
           "original": "ただ、こんな気持ちで、卒業したくないから\nわたしの気持ちだけ、聞いて。",
-          "text": "I won't graduate like this,\nso just hear how I feel."
+          "text": "I don't want to graduate\nlike this. Just hear me out."
         },
         {
           "offset": "0x5930",
@@ -1469,7 +1469,7 @@
         {
           "offset": "0x5a24",
           "original": "慰めの言葉なんてかけられたら、\n惨めじゃない。",
-          "text": "If you try to comfort me,\nI'll just feel worse."
+          "text": "If you console me,\nI'll only feel pathetic."
         },
         {
           "offset": "0x5a54",
@@ -1489,7 +1489,7 @@
         {
           "offset": "0x5aa4",
           "original": "ホ、ホントに？\nこんな、水泳しかとりえの無い、私で…。",
-          "text": "R-really?\nMe, only good at swimming?"
+          "text": "R-really?\nI'm only good at swimming..."
         },
         {
           "offset": "0x5adc",
@@ -1499,7 +1499,7 @@
         {
           "offset": "0x5aec",
           "original": "だ、駄目。\nもう、涙が止まらない…。",
-          "text": "N-no good.\nI can't stop crying..."
+          "text": "I-I can't.\nI can't stop crying..."
         },
         {
           "offset": "0x5b10",
@@ -1599,7 +1599,7 @@
         {
           "offset": "0x6580",
           "original": "は、はい…。\nでも。嘘でも良かったんです。",
-          "text": "Y-yes...\nEven if it wasn't true."
+          "text": "Y-yes...\nEven if it were a lie."
         },
         {
           "offset": "0x65ac",
@@ -1639,7 +1639,7 @@
         {
           "offset": "0x69b0",
           "original": "手紙で、全てを伝えてもよかったけど、\nこの想いだけは、直接言いたかったから…。",
-          "text": "I could have written it all,\nbut I wanted to say this."
+          "text": "I could've written it all,\nbut had to tell you myself."
         },
         {
           "offset": "0x6a00",
@@ -1689,7 +1689,7 @@
         {
           "offset": "0x6c34",
           "original": "実はね、\n俺も、虹野さんが…。",
-          "text": "Actually...\nI like you, Nijino-san..."
+          "text": "Actually…\nMe too, Nijino-san…"
         },
         {
           "offset": "0x6c54",
@@ -1714,7 +1714,7 @@
         {
           "offset": "0x6cfc",
           "original": "それじゃ、あなたの好きな料理教えてね。\n明日、たくさん作って待ってるから。",
-          "text": "Tell me your favorite foods.\nI'll make lots for you."
+          "text": "Tell me your favorite foods.\nI'll make lots tomorrow."
         },
         {
           "offset": "0x700c",
@@ -1759,7 +1759,7 @@
         {
           "offset": "0x7208",
           "original": "どうして、お兄ちゃんの生まれるときに\n優美が生まれなかったのかなって…。\n何度も、泣いちゃった。",
-          "text": "Why wasn't Yumi born\nwhen my brother was...?\nI cried about it so often."
+          "text": "Why wasn't Yumi born\nwhen my brother was born?\nI cried about it so much."
         },
         {
           "offset": "0x7268",
@@ -1779,12 +1779,12 @@
         {
           "offset": "0x735c",
           "original": "だって、先輩が世界中の誰より大好きで、\n大好きでしかたがないから…。",
-          "text": "'Cause I love you, Senpai,\nI just can't help it..."
+          "text": "I love you, Senpai, more\nthan anyone in the world!"
         },
         {
           "offset": "0x73a0",
           "original": "実はね。\n俺も、{G}が…。",
-          "text": "Actually...\nI love you too, {G}"
+          "text": "Actually…\nMe too, {G}…"
         },
         {
           "offset": "0x73b8",

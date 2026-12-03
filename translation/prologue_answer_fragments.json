@@ -1,0 +1,26 @@
+{
+  "description": "Generated prologue birthday and blood type answer fragments",
+  "strings": [
+    {
+      "file": "CDROM/EXEDIR/NAME_ENT.EXN",
+      "offset": "0x1a92c",
+      "original": "月",
+      "text": "/",
+      "encoding": "fullwidth"
+    },
+    {
+      "file": "CDROM/EXEDIR/NAME_ENT.EXN",
+      "offset": "0x1a930",
+      "original": "日。",
+      "text": ".",
+      "encoding": "fullwidth"
+    },
+    {
+      "file": "CDROM/EXEDIR/NAME_ENT.EXN",
+      "offset": "0x1a938",
+      "original": "型。",
+      "text": ".",
+      "encoding": "fullwidth"
+    }
+  ]
+}
