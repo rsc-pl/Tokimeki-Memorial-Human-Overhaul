@@ -8,7 +8,9 @@ Run `./tokimemo` from the project checkout to open the terminal interface (TUI).
 
 The default original-disc search location is `.local/rom/`. The build accepts an explicit CUE path as well. The supported Japanese disc uses a separate MODE2/2352 data BIN and audio BIN. The input files are read-only to the normal builder.
 
-The translation files under `translation/` supply the original and translated strings, dialogue blocks and graphic replacements. The public display configuration is stored in `config/ending_subtitles.json`. The executable does not need external reverse-engineering reports to compile or build the game.
+The translation files under `translation/` supply the original and translated strings, dialogue blocks and indexed graphic replacements. Optional editable composite graphics (such as `graphics/title_logo.png`) are converted natively to the game's PlayStation CLUT during composition. The public display configuration is stored in `config/ending_subtitles.json`. The executable does not need external reverse-engineering reports to compile or build the game.
+
+In addition to building images, the launcher and TUI include `tokimemo export-graphics` and `tokimemo preview-graphics` for exporting and previewing composite PlayStation graphics, and `tokimemo export-readme` for generating raw-link Markdown and forum BBCode copies of the project README.
 
 ## Composition
 
@@ -62,6 +64,7 @@ See [Technical validation](VALIDATION.md) for the distinction between file-level
 - [`tokimemo`](../../tokimemo): launcher, compilation cache and concurrent-launch lock.
 - [`cmd/tokimemo/integratedbuild.go`](../../cmd/tokimemo/integratedbuild.go): integrated image build and verification.
 - [`cmd/tokimemo/bpsbundle.go`](../../cmd/tokimemo/bpsbundle.go) and [`internal/bps/bps.go`](../../internal/bps/bps.go): BPS1 patch creation and ZIP packaging.
+- [`cmd/tokimemo/customgraphics.go`](../../cmd/tokimemo/customgraphics.go) and [`cmd/tokimemo/exportreadme.go`](../../cmd/tokimemo/exportreadme.go): composite graphic export/preview and README export commands.
 - [`internal/fullenglish/public_compose.go`](../../internal/fullenglish/public_compose.go): normal composition entry point.
 - [`internal/patchplan/loader.go`](../../internal/patchplan/loader.go): translation input loading.
 - [`internal/ps1/write.go`](../../internal/ps1/write.go): verified data-track writing.

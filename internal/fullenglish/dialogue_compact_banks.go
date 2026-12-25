@@ -235,21 +235,104 @@ func prepareReportedDialogueWithMode2(source fullISOReader, batch patchplan.Batc
 			if e != nil {
 				return batch, nil, nil, 0, e
 			}
-			probe := bytes.Clone(original)
-			stats, err := script.ApplyDialogue(original, probe, b, nil)
-			if err == nil || !dialogueCapacityFailure(stats) {
-				result.Dialogue = append(result.Dialogue, b)
-				continue
+			max := b.MaxCells
+			if max == 0 {
+				max = script.MaxCells
 			}
-			last := err
+			auxSpec, hasAuxModes := lookupAuxModeSpec(b.File)
+			potential := false
+			if hasAuxModes {
+				for _, l := range b.Lines {
+					if _, ok := planAuxDialogueRecord(b.File, l.Original, l.Text, max, true); ok || compactAuxRecord(b.File, l.Original, l.Text, max, true) {
+						potential = true
+						break
+					}
+				}
+			}
+			var last error
+			if !potential {
+				probe := bytes.Clone(original)
+				stats, err := script.ApplyDialogue(original, probe, b, nil)
+				if err == nil || !dialogueCapacityFailure(stats) {
+					result.Dialogue = append(result.Dialogue, b)
+					continue
+				}
+				last = err
+			}
 			idx := script.NewWordIndex(original)
-			auxLiteral := auxRecoverableOffsets(original, idx, b)
+			n, extras, named := 0, 0, 0
+			ordinary := map[int]bool{}
+			if hasAuxModes {
+				ovData, ok := bunkaOverlays[auxSpec.overlay]
+				if !ok {
+					ovData, e = source.ReadFile(auxSpec.overlay)
+					if e != nil {
+						return batch, nil, nil, 0, e
+					}
+					bunkaOverlays[auxSpec.overlay] = ovData
+				}
+				modes, e := auxOrdinarySlots(original, ovData, auxSpec)
+				if e != nil {
+					return batch, nil, nil, 0, fmt.Errorf("%s: %w", b.File, e)
+				}
+				for _, l := range b.Lines {
+					candidate, extra := planAuxDialogueRecord(b.File, l.Original, l.Text, max, true)
+					fixedCompact := compactAuxRecord(b.File, l.Original, l.Text, max, true)
+					if !extra && !fixedCompact {
+						continue
+					}
+					ordinary[l.Offset] = auxOrdinaryOffset(original, aux.base, idx, modes, l.Offset)
+					if !ordinary[l.Offset] {
+						return batch, nil, nil, 0, fmt.Errorf("%s: %s @ %#x: additional rows or compact glyphs require ordinary dialogue pointers (mode 0/1) without direct code references", b.Source, b.File, l.Offset)
+					}
+					if extra {
+						extras++
+						if candidate.named {
+							named++
+						}
+						if candidate.compact {
+							n++
+						}
+					} else if compactAuxRecord(b.File, l.Original, l.Text, max, ordinary[l.Offset]) {
+						n++
+					}
+				}
+				if n > 0 || extras > 0 {
+					stockData := bytes.Clone(original)
+					var stockLayouts []DialogueLayout
+					stats, err := applyDialogueBankFull(original, stockData, b, nil, true, ordinary, nil, nil, nil, &stockLayouts)
+					if err == nil {
+						commit(b.File, true, aux.count, n, extras, named, 0, 0, 0, &dialogueBankCandidate{
+							data:    stockData,
+							sectors: aux.count,
+							layouts: stockLayouts,
+						})
+						continue
+					}
+					if !dialogueCapacityFailure(stats) {
+						return batch, nil, nil, 0, err
+					}
+					last = err
+				}
+				for _, l := range b.Lines {
+					if auxOrdinaryOffset(original, aux.base, idx, modes, l.Offset) {
+						ordinary[l.Offset] = true
+					}
+				}
+				if n == 0 && extras == 0 {
+					for off := range auxRecoverableOffsets(original, idx, b) {
+						ordinary[off] = true
+					}
+				}
+			} else {
+				ordinary = auxRecoverableOffsets(original, idx, b)
+			}
 
 			losslessData := bytes.Clone(original)
 			var losslessLayouts []DialogueLayout
 			losslessRec := dialogueStorageRecovery{LosslessOnly: true}
-			if _, err := applyDialogueBankFull(original, losslessData, b, nil, true, auxLiteral, nil, nil, &losslessRec, &losslessLayouts); err == nil {
-				commit(b.File, true, aux.count, 0, 0, 0, 0, 0, 0, &dialogueBankCandidate{
+			if _, err := applyDialogueBankFull(original, losslessData, b, nil, true, ordinary, nil, nil, &losslessRec, &losslessLayouts); err == nil {
+				commit(b.File, true, aux.count, n, extras, named, 0, 0, 0, &dialogueBankCandidate{
 					data:      losslessData,
 					sectors:   aux.count,
 					recovered: true,
@@ -264,15 +347,24 @@ func prepareReportedDialogueWithMode2(source fullISOReader, batch patchplan.Batc
 				file:         b.File,
 				event:        true,
 				stockSectors: aux.count,
+				n:            n,
+				extras:       extras,
+				named:        named,
 			}
 			for sectors := aux.count + 1; sectors <= aux.maxSectors; sectors++ {
 				data, err := expandedDialogueInput(original, sectors)
 				if err != nil {
 					return batch, nil, nil, 0, err
 				}
-				stats, err = applyExpandedDialogue(original, data, b, nil)
+				var candLayouts []DialogueLayout
+				var stats script.PlanStats
+				if n > 0 || extras > 0 {
+					stats, err = applyDialogueBankFull(original, data, b, nil, true, ordinary, nil, nil, nil, &candLayouts)
+				} else {
+					stats, err = applyExpandedDialogue(original, data, b, nil)
+				}
 				if err == nil {
-					pb.grownClean = &dialogueBankCandidate{data: data, sectors: sectors}
+					pb.grownClean = &dialogueBankCandidate{data: data, sectors: sectors, layouts: candLayouts}
 					break
 				}
 				if !dialogueCapacityFailure(stats) {
@@ -283,7 +375,7 @@ func prepareReportedDialogueWithMode2(source fullISOReader, batch patchplan.Batc
 			stockRecData := bytes.Clone(original)
 			var stockRecLayouts []DialogueLayout
 			var stockRec dialogueStorageRecovery
-			if _, err := applyDialogueBankFull(original, stockRecData, b, nil, true, auxLiteral, nil, nil, &stockRec, &stockRecLayouts); err == nil {
+			if _, err := applyDialogueBankFull(original, stockRecData, b, nil, true, ordinary, nil, nil, &stockRec, &stockRecLayouts); err == nil {
 				pb.stockRec = &dialogueBankCandidate{
 					data:      stockRecData,
 					sectors:   aux.count,
@@ -302,7 +394,7 @@ func prepareReportedDialogueWithMode2(source fullISOReader, batch patchplan.Batc
 					}
 					var candLayouts []DialogueLayout
 					var rec dialogueStorageRecovery
-					_, err = applyDialogueBankFull(original, data, b, nil, true, auxLiteral, nil, nil, &rec, &candLayouts)
+					_, err = applyDialogueBankFull(original, data, b, nil, true, ordinary, nil, nil, &rec, &candLayouts)
 					if err == nil {
 						pb.grownRec = &dialogueBankCandidate{
 							data:      data,

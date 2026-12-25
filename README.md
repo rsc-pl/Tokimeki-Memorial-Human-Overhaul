@@ -47,7 +47,7 @@ The Japanese script is the basis for the translation. A great deal of the earlie
 
 Tokimeki Memorial is particularly dependent on the way people address one another. A surname, a given name and a nickname can have quite different implications. The game itself selects different forms according to the character and the relationship, and the English text retains those distinctions. Yumi, for example, has her own familiar way of addressing her older brother.
 
-English dialogue still has tight screen limits to work with. An ordinary line fits about 28 Latin characters, including spaces, punctuation and room for names inserted by the game at runtime. Although the patch adds extra lines and storage room for many event, date and festival scenes, a long name can still take up almost half a line, which is why some English lines stay deliberately concise.
+English dialogue still has tight screen limits to work with. An ordinary line fits about 28 Latin characters, including spaces, punctuation and room for names inserted by the game at runtime. Although the patch adds extra lines and storage room for many event, date, festival, holiday, school-trip and club scenes, a long name can still take up almost half a line, which is why some English lines stay deliberately concise.
 
 A few examples from the earlier English patch show the kinds of changes made during the review:
 
@@ -89,9 +89,9 @@ The name system now has dedicated handling for the player's surname, given name 
 |![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-006.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-007.jpg)|
 |![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-005.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-001.jpg)|
 
-### Dialogue and screen layout
+### Dialogue, graphics and screen layout
 
-Longer speaker names and English letter pairs created problems in a number of places that needed their own fixes. These include the scrolling introduction of Fujisaki Shiori, ordinary speaker labels, phone calls, the school trip, double dates, cultural festival dialogue and selected holiday scenes. There are separate corrections for spaces that appeared before a name's honorific or punctuation and for line breaks that were not recognized after a name was inserted.
+Longer speaker names and English letter pairs created problems in a number of places that needed their own fixes. These include the scrolling introduction of Fujisaki Shiori, ordinary speaker labels, phone calls, the school trip, double dates, cultural festival dialogue and selected holiday scenes. There are separate corrections for spaces that appeared before a name's honorific or punctuation and for line breaks that were not recognized after a name was inserted. The main title screen logo has also been redrawn in English (*Tokimeki Memorial*) and converted natively to the game's original PlayStation palette during the build.
 
 ### Ending subtitles and song lyrics
 

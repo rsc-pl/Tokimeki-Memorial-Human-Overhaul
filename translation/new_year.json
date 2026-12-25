@@ -673,12 +673,12 @@
         {
           "offset": "0x12dc",
           "original": "あっ、ほら、\nおみくじがあるよ。\n行かなきゃ。",
-          "text": "Oh, look,\nfortunes!\nWe've gotta go."
+          "text": "Oh,\nlook, fortunes!\nWe've gotta go."
         },
         {
           "offset": "0x1318",
           "original": "あっ、ほら、\nおみくじがあるよ。\nほら、行こ行こ。",
-          "text": "Oh, look,\nfortunes!\nCome on, let's go."
+          "text": "Oh, look, fortunes!\nCome on,\nlet's go."
         },
         {
           "offset": "0x1350",
@@ -1328,7 +1328,7 @@
         {
           "offset": "0x3524",
           "original": "{G}はどうだったの？",
-          "text": "How about you, {G}?"
+          "text": "How about you,\n{G}?"
         },
         {
           "offset": "0x3538",
@@ -3053,7 +3053,7 @@
         {
           "offset": "0x97cc",
           "original": "おかしな、{G}。\nそれじゃ、帰ろうか？",
-          "text": "That's odd, {G}.\nLet's head home."
+          "text": "That's odd.\nShall we head home,\n{G}?"
         },
         {
           "offset": "0x97f0",
@@ -3583,7 +3583,7 @@
         {
           "offset": "0xb6d0",
           "original": "{G}て、正直だね…。",
-          "text": "You're honest, {G}."
+          "text": "You're really honest,\n{G}..."
         },
         {
           "offset": "0xb6fc",
@@ -3648,7 +3648,7 @@
         {
           "offset": "0xb8b4",
           "original": "変な、{G}。\nそれじゃあ、帰ろうか？",
-          "text": "That's odd, {G}.\nLet's head home."
+          "text": "That's odd.\nShall we head home,\n{G}?"
         },
         {
           "offset": "0xb8d8",
@@ -4793,7 +4793,7 @@
         {
           "offset": "0xfa88",
           "original": "何だよ。\n{G}らしくないよ。",
-          "text": "Huh?\nNot like you, {G}."
+          "text": "Huh?\nThat's not like you,\n{G}."
         },
         {
           "offset": "0xfaa4",
@@ -5388,7 +5388,7 @@
         {
           "offset": "0x11b3c",
           "original": "何だよ。\n{G}らしくないよ。",
-          "text": "Huh?\nNot like you, {G}."
+          "text": "Huh?\nThat's not like you,\n{G}."
         },
         {
           "offset": "0x11b58",
@@ -6723,7 +6723,7 @@
         {
           "offset": "0x17490",
           "original": "これから初詣に\n行きませんか？",
-          "text": "Want to go to\nthe shrine now?"
+          "text": "Would you like to go\nto the shrine now?"
         },
         {
           "offset": "0x174b0",
@@ -6903,7 +6903,7 @@
         {
           "offset": "0x179cc",
           "original": "いや、{G}は\n今、暇かな？",
-          "text": "No, {G}, are\nyou free right now?"
+          "text": "No, are you free\nright now,\n{G}?"
         },
         {
           "offset": "0x179e4",

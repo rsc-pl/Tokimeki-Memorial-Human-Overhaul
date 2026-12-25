@@ -104,7 +104,7 @@
         {
           "offset": "0x34c",
           "original": "ありがとう。\nあっ、\nそろそろ行かないと…。",
-          "text": "Thank you.\nOh,\nI have to go soon..."
+          "text": "Thank you.\nOh, I have to\ngo soon..."
         },
         {
           "offset": "0x394",
@@ -159,7 +159,7 @@
         {
           "offset": "0x514",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x558",
@@ -194,12 +194,12 @@
         {
           "offset": "0x64c",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x690",
           "original": "ありがとう。\nあっ、\nそろそろ行かないと…。",
-          "text": "Thank you.\nOh,\nI have to go soon..."
+          "text": "Thank you.\nOh, I have to\ngo soon..."
         },
         {
           "offset": "0x6d8",
@@ -219,7 +219,7 @@
         {
           "offset": "0x728",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x76c",
@@ -264,7 +264,7 @@
         {
           "offset": "0x89c",
           "original": "自分の信念を\n持ってるなんて、\n見直しちゃったな。",
-          "text": "You have real\nconvictions.\nI'm impressed."
+          "text": "You have\nreal convictions.\nI'm impressed."
         },
         {
           "offset": "0x8d0",
@@ -539,7 +539,7 @@
         {
           "offset": "0x10ec",
           "original": "もう、あんな事しないでね。\nあっ、\nそろそろ行かないと…。",
-          "text": "Don't do that again, okay?\nOh,\nI have to go soon..."
+          "text": "Don't do that again, okay?\nOh, I have to\ngo soon..."
         },
         {
           "offset": "0x113c",
@@ -564,7 +564,7 @@
         {
           "offset": "0x11c4",
           "original": "反省したならいいの。\nあっ、\nそろそろ行かないと…。",
-          "text": "As long as you're sorry.\nOh,\nI have to go soon..."
+          "text": "As long as you're sorry.\nOh, I have to\ngo soon..."
         },
         {
           "offset": "0x120c",
@@ -609,7 +609,7 @@
         {
           "offset": "0x1314",
           "original": "いいのかなぁ…。\nあっ、\nそろそろ行かないと…。",
-          "text": "I wonder...\nOh,\nI have to go soon..."
+          "text": "I wonder...\nOh, I have to\ngo soon..."
         },
         {
           "offset": "0x1350",
@@ -624,7 +624,7 @@
         {
           "offset": "0x138c",
           "original": "いいのかなぁ…。\nあっ、\nそろそろ行かないと…。",
-          "text": "I wonder...\nOh,\nI have to go soon..."
+          "text": "I wonder...\nOh, I have to\ngo soon..."
         },
         {
           "offset": "0x13c8",
@@ -1199,7 +1199,7 @@
         {
           "offset": "0x24ec",
           "original": "ゲームなんだ…。\nあっ、\nそろそろ行かないと…。",
-          "text": "From a game...\nOh,\nI have to go soon..."
+          "text": "From a game...\nOh, I have to\ngo soon..."
         },
         {
           "offset": "0x253c",
@@ -2888,7 +2888,7 @@
         {
           "offset": "0x2b5c",
           "original": "ゲームの音楽なんだ。\nすごーい、\nよく知ってるね。",
-          "text": "Game music?\nWow,\nyou know a lot."
+          "text": "Game music?\nWow, you know\na lot."
         },
         {
           "offset": "0x2b90",
@@ -2933,7 +2933,7 @@
         {
           "offset": "0x2ce4",
           "original": "ゲームの音楽なんだ。\nすごーい、\nよく知ってるね。",
-          "text": "Game music?\nWow,\nyou know a lot."
+          "text": "Game music?\nWow, you know\na lot."
         },
         {
           "offset": "0x2d18",

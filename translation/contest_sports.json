@@ -249,7 +249,7 @@
         {
           "offset": "0x8a4",
           "original": "{G}の応援のおかげだよ。\nありがとう。",
-          "text": "Your cheers, {G},\nmeant a lot. Thanks."
+          "text": "Your cheering really\nhelped me. Thanks,\n{G}."
         },
         {
           "offset": "0x8c8",
@@ -669,7 +669,7 @@
         {
           "offset": "0x13c4",
           "original": "{G}も、優勝だよ。",
-          "text": "Your win too, {G}."
+          "text": "You won too,\n{G}!"
         },
         {
           "offset": "0x13d4",
@@ -904,7 +904,7 @@
         {
           "offset": "0x1a24",
           "original": "{G}のおかげだよ。",
-          "text": "Thanks to you, {G}."
+          "text": "It's all thanks to you,\n{G}."
         },
         {
           "offset": "0x1a3c",
@@ -914,7 +914,7 @@
         {
           "offset": "0x1a58",
           "original": "{G}が応援して\nくれたから勝てたんだよ。",
-          "text": "Your cheers, {G},\nhelped me win."
+          "text": "I won because you\ncheered me on,\n{G}."
         },
         {
           "offset": "0x1a80",
@@ -1019,7 +1019,7 @@
         {
           "offset": "0x1cf8",
           "original": "大丈夫だよ、{G}が\n応援してくれてたから。",
-          "text": "I was fine, {G},\nthanks to your cheers."
+          "text": "I was fine because\nyou were cheering,\n{G}."
         },
         {
           "offset": "0x1d20",
@@ -1119,7 +1119,7 @@
         {
           "offset": "0x1f94",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "Your cheers, {G},\nhelped me win."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0x1fac",

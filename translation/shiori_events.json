@@ -568,12 +568,12 @@
         {
           "offset": "0x209c",
           "original": "あっ、私、\n藤崎と\n申しますが…。",
-          "text": "Oh, um, this is\nFujisaki\nspeaking..."
+          "text": "Oh, um,\nthis is Fujisaki\nspeaking..."
         },
         {
           "offset": "0x20c0",
           "original": "あ、{G}？どうかしたの？",
-          "text": "Oh, {G}? What's up?"
+          "text": "Oh, {G}?\nWhat's wrong?"
         },
         {
           "offset": "0x20d8",

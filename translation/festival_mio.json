@@ -179,7 +179,7 @@
         {
           "offset": "0x5a0",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでくれよ。",
-          "text": "Here, our club's\nanthology.\nRead it if you like."
+          "text": "Here,\nour club's anthology.\nRead it if you like."
         },
         {
           "offset": "0x5e4",
@@ -199,7 +199,7 @@
         {
           "offset": "0x68c",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでくれよ。",
-          "text": "Here, our club's\nanthology.\nRead it if you like."
+          "text": "Here,\nour club's anthology.\nRead it if you like."
         },
         {
           "offset": "0x6d0",
@@ -219,7 +219,7 @@
         {
           "offset": "0x774",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでくれよ。",
-          "text": "Here, our club's\nanthology.\nRead it if you like."
+          "text": "Here,\nour club's anthology.\nRead it if you like."
         },
         {
           "offset": "0x7b8",
@@ -689,7 +689,7 @@
         {
           "offset": "0x1854",
           "original": "私が演劇部に入ってるの\n知らないんですね。",
-          "text": "You don't know\nI'm in Drama."
+          "text": "You didn't know I'm\nin the Drama Club."
         },
         {
           "offset": "0x1880",
@@ -4201,7 +4201,7 @@
         {
           "offset": "0x39e4",
           "original": "気に入ってくれた？\n実は、\nこれゲームの曲なんだ。",
-          "text": "You liked it?\nActually,\nit's from a game."
+          "text": "You liked it?\nActually, it's\nfrom a game."
         },
         {
           "offset": "0x3a18",
@@ -4401,7 +4401,7 @@
         {
           "offset": "0x4144",
           "original": "よろしかったら、\n見ていってくださいね。",
-          "text": "If you like,\nplease watch."
+          "text": "If you'd like,\nplease stay and watch."
         },
         {
           "offset": "0x4174",

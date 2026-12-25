@@ -149,6 +149,11 @@ func applyDialogueBankFull(original, data []byte, block script.DialogueBlock, pa
 				if extra {
 					line.Text = extension.text
 				}
+			} else if isAuxRowGrowthBank(block.File) {
+				extension, extra = planAuxDialogueRecord(block.File, line.Original, line.Text, maxCells, ordinary)
+				if extra {
+					line.Text = extension.text
+				}
 			}
 		}
 		encoded, widths, err := script.EncodeEnglish(line.Text, pairs)
@@ -172,7 +177,7 @@ func applyDialogueBankFull(original, data []byte, block script.DialogueBlock, pa
 			if extension.compact {
 				pairs.Used = true
 			}
-		} else if !hasMode2 && compact && (compactBankRecord(block.File, line.Original, line.Text, maxCells, ordinary) || compactBunkaRecord(block.File, line.Original, line.Text, maxCells, ordinary)) {
+		} else if !hasMode2 && compact && (compactBankRecord(block.File, line.Original, line.Text, maxCells, ordinary) || compactBunkaRecord(block.File, line.Original, line.Text, maxCells, ordinary) || compactAuxRecord(block.File, line.Original, line.Text, maxCells, ordinary)) {
 			if raw, ww, _, ok := compactBankWire(line.Original, line.Text, maxCells); ok {
 				fixedCompact = true
 				encoded, widths = raw, ww

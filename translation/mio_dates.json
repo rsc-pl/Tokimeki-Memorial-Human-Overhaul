@@ -644,7 +644,7 @@
         {
           "offset": "0x2af0",
           "original": "はい、{G}にあげるよ。",
-          "text": "Here, for you, {G}."
+          "text": "Here, this is for you,\n{G}."
         },
         {
           "offset": "0x2b08",
@@ -1164,7 +1164,7 @@
         {
           "offset": "0x4f10",
           "original": "今、シェークスピアに\n凝っているということを\n聞き出した。",
-          "text": "Found out she's into\nShakespeare\nright now."
+          "text": "Found out she's\ninto Shakespeare\nright now."
         },
         {
           "offset": "0x4f4c",

@@ -89,7 +89,7 @@
         {
           "offset": "0xac",
           "original": "{G}も来てたんだ。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0xbc",
@@ -279,7 +279,7 @@
         {
           "offset": "0xb48",
           "original": "{G}もいたのか。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0xb58",
@@ -304,7 +304,7 @@
         {
           "offset": "0xbd8",
           "original": "{G}もいたのか。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0xbe8",
@@ -374,7 +374,7 @@
         {
           "offset": "0xdec",
           "original": "{G}か…。\n何だか怖い娘だな…。",
-          "text": "So that's {G}...\nShe's kinda scary..."
+          "text": "That's {G}...\nShe's kinda scary..."
         },
         {
           "offset": "0x10f4",
@@ -384,7 +384,7 @@
         {
           "offset": "0x1124",
           "original": "{G}もいたのか。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0x1134",
@@ -409,7 +409,7 @@
         {
           "offset": "0x11e0",
           "original": "{G}もいたのか。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0x11f0",
@@ -509,7 +509,7 @@
         {
           "offset": "0x179c",
           "original": "{G}も来てたんだ。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0x17ac",
@@ -604,7 +604,7 @@
         {
           "offset": "0x1d20",
           "original": "{G}も来てたのか。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0x1d30",
@@ -804,7 +804,7 @@
         {
           "offset": "0x2a14",
           "original": "{G}もいたのか。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0x2a24",
@@ -829,7 +829,7 @@
         {
           "offset": "0x2aac",
           "original": "{G}もいたのか。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0x2abc",
@@ -1054,7 +1054,7 @@
         {
           "offset": "0x3574",
           "original": "えっ、私にですか…。\nあ、ありがとう\nございます…。",
-          "text": "Oh, for me...?\nTh-thank\nyou so much..."
+          "text": "Oh, for me...?\nTh-thank you\nso much..."
         },
         {
           "offset": "0x35a8",
@@ -1089,7 +1089,7 @@
         {
           "offset": "0x3a5c",
           "original": "{G}も、来てたのか。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0x3a70",
@@ -1114,7 +1114,7 @@
         {
           "offset": "0x3b10",
           "original": "{G}も来てたのか。",
-          "text": "You came too, {G}."
+          "text": "You came too,\n{G}."
         },
         {
           "offset": "0x3b20",
@@ -1699,7 +1699,7 @@
         {
           "offset": "0x6098",
           "original": "そ、そんなことは、\n知ってるよ。\nだったら何なんだよ。",
-          "text": "I-I know that\nalready.\nSo what is it?"
+          "text": "I-I know\nthat already.\nSo what is it?"
         },
         {
           "offset": "0x60d0",

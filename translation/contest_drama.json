@@ -54,7 +54,7 @@
         {
           "offset": "0x150",
           "original": "良かったね、\n演劇グランプリが取れて。",
-          "text": "Congrats on winning\nthe Drama Grand Prix."
+          "text": "I'm glad you won\nthe Drama Grand Prix."
         },
         {
           "offset": "0x178",
@@ -184,7 +184,7 @@
         {
           "offset": "0x450",
           "original": "演劇グランプリ、おめでとう。\n見てたよ。",
-          "text": "Congrats on the Grand Prix.\nI was watching."
+          "text": "Congratulations on the\nDrama Grand Prix.\nI was watching."
         },
         {
           "offset": "0x478",
@@ -239,7 +239,7 @@
         {
           "offset": "0x5c8",
           "original": "演劇グランプリ、\nおめでとう。",
-          "text": "Congrats on the\nGrand Prix."
+          "text": "Congratulations on\nthe Drama Grand Prix."
         },
         {
           "offset": "0x5e8",
@@ -264,7 +264,7 @@
         {
           "offset": "0x658",
           "original": "演劇グランプリ、\nおめでとう。",
-          "text": "Congrats on the\nGrand Prix."
+          "text": "Congratulations on\nthe Drama Grand Prix."
         },
         {
           "offset": "0x678",
@@ -289,7 +289,7 @@
         {
           "offset": "0x6ec",
           "original": "演劇グランプリ、\nおめでとう。",
-          "text": "Congrats on the\nGrand Prix."
+          "text": "Congratulations on\nthe Drama Grand Prix."
         },
         {
           "offset": "0x70c",

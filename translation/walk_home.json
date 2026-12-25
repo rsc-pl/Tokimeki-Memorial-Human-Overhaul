@@ -174,7 +174,7 @@
         {
           "offset": "0x40c",
           "original": "そう言えば、\nもうすぐ文化祭だね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x430",
@@ -194,7 +194,7 @@
         {
           "offset": "0x484",
           "original": "そう言えば、\nもうすぐ文化祭だね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x4a8",
@@ -319,7 +319,7 @@
         {
           "offset": "0x800",
           "original": "{G}予定は？",
-          "text": "Got plans, {G}?"
+          "text": "Do you have any plans,\n{G}?"
         },
         {
           "offset": "0x80c",
@@ -339,7 +339,7 @@
         {
           "offset": "0x8cc",
           "original": "{G}予定は？",
-          "text": "Got plans, {G}?"
+          "text": "Do you have any plans,\n{G}?"
         },
         {
           "offset": "0x8d8",
@@ -634,7 +634,7 @@
         {
           "offset": "0x1ec8",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x1ee8",
@@ -654,7 +654,7 @@
         {
           "offset": "0x1f3c",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x1f5c",
@@ -674,7 +674,7 @@
         {
           "offset": "0x1fb4",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x1fd4",
@@ -694,7 +694,7 @@
         {
           "offset": "0x2028",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x2048",
@@ -939,7 +939,7 @@
         {
           "offset": "0x3478",
           "original": "{G}、どうしたの？",
-          "text": "What's up, {G}?"
+          "text": "What's up,\n{G}?"
         },
         {
           "offset": "0x3488",
@@ -1094,7 +1094,7 @@
         {
           "offset": "0x3888",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x38a8",
@@ -1114,7 +1114,7 @@
         {
           "offset": "0x38fc",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x391c",
@@ -1134,7 +1134,7 @@
         {
           "offset": "0x3984",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x39a4",
@@ -1384,7 +1384,7 @@
         {
           "offset": "0x4dd0",
           "original": "{G}、どうしたの？",
-          "text": "What's up, {G}?"
+          "text": "What's up,\n{G}?"
         },
         {
           "offset": "0x4de0",
@@ -1549,7 +1549,7 @@
         {
           "offset": "0x5224",
           "original": "そういえば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x5244",
@@ -1569,7 +1569,7 @@
         {
           "offset": "0x5294",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x52b4",
@@ -1589,7 +1589,7 @@
         {
           "offset": "0x532c",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x534c",
@@ -1994,7 +1994,7 @@
         {
           "offset": "0x6bd0",
           "original": "そういえば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x6bf0",
@@ -2014,7 +2014,7 @@
         {
           "offset": "0x6c58",
           "original": "そういえば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x6c78",
@@ -2209,7 +2209,7 @@
         {
           "offset": "0x71cc",
           "original": "そ、そうだね。\n{G}もてるから。",
-          "text": "Y-yeah.\nYou're popular, {G}."
+          "text": "Y-yeah.\nYou're popular,\n{G}."
         },
         {
           "offset": "0x71ec",
@@ -2229,7 +2229,7 @@
         {
           "offset": "0x7274",
           "original": "そ、そうだね。\n{G}もてるから。",
-          "text": "Y-yeah.\nYou're popular, {G}."
+          "text": "Y-yeah.\nYou're popular,\n{G}."
         },
         {
           "offset": "0x7294",
@@ -2279,7 +2279,7 @@
         {
           "offset": "0x827c",
           "original": "{G}、どうしたの？",
-          "text": "What's up, {G}?"
+          "text": "What's up,\n{G}?"
         },
         {
           "offset": "0x828c",
@@ -2439,7 +2439,7 @@
         {
           "offset": "0x86dc",
           "original": "そう言えば、\nもうすぐ文化祭ですね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x8700",
@@ -2459,7 +2459,7 @@
         {
           "offset": "0x8754",
           "original": "そう言えば、\nもうすぐ文化祭ですね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x8778",
@@ -2479,7 +2479,7 @@
         {
           "offset": "0x87e0",
           "original": "そう言えば、\nもうすぐ文化祭ですね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x8804",
@@ -2724,7 +2724,7 @@
         {
           "offset": "0x9d28",
           "original": "あれ？\n{G}、どうしたの？",
-          "text": "Huh?\nWhat's wrong, {G}?"
+          "text": "Huh?\nWhat's wrong,\n{G}?"
         },
         {
           "offset": "0x9d40",
@@ -2884,7 +2884,7 @@
         {
           "offset": "0xa1c4",
           "original": "そう言えば、\nもうすぐ文化祭ですね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xa1e8",
@@ -2904,7 +2904,7 @@
         {
           "offset": "0xa248",
           "original": "そう言えば、\nもうすぐ文化祭ですね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xa26c",
@@ -2924,7 +2924,7 @@
         {
           "offset": "0xa2cc",
           "original": "そう言えば、\nもうすぐ文化祭ですね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xa2f0",
@@ -3134,7 +3134,7 @@
         {
           "offset": "0xb5a4",
           "original": "{G}、どうしたの？",
-          "text": "What's up, {G}?"
+          "text": "What's up,\n{G}?"
         },
         {
           "offset": "0xb5b4",
@@ -3144,12 +3144,12 @@
         {
           "offset": "0xb5fc",
           "original": "なんだろう？\n変な{G}。",
-          "text": "What?\n{G}'s acting odd."
+          "text": "What was that?\nHow odd of\n{G}."
         },
         {
           "offset": "0xb61c",
           "original": "なんだろう？\n変な{G}。",
-          "text": "What?\n{G}'s acting odd."
+          "text": "What was that?\nHow odd of\n{G}."
         },
         {
           "offset": "0xb63c",
@@ -3274,7 +3274,7 @@
         {
           "offset": "0xb914",
           "original": "そういえば、\nもうすぐ文化祭だね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xb938",
@@ -3304,7 +3304,7 @@
         {
           "offset": "0xb9d8",
           "original": "そういえば、\nもうすぐ文化祭だね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xb9fc",
@@ -3544,7 +3544,7 @@
         {
           "offset": "0xcdb4",
           "original": "{G}、どうしたの？",
-          "text": "What's up, {G}?"
+          "text": "What's up,\n{G}?"
         },
         {
           "offset": "0xcdc4",
@@ -3709,7 +3709,7 @@
         {
           "offset": "0xd1f0",
           "original": "そう言えば、\nもうすぐ文化祭だね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xd214",
@@ -3729,7 +3729,7 @@
         {
           "offset": "0xd25c",
           "original": "そう言えば、\nもうすぐ文化祭だね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xd280",
@@ -3989,7 +3989,7 @@
         {
           "offset": "0xe724",
           "original": "{G}、どうしたの？",
-          "text": "What's up, {G}?"
+          "text": "What's up,\n{G}?"
         },
         {
           "offset": "0xe734",
@@ -4149,7 +4149,7 @@
         {
           "offset": "0xeb44",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xeb64",
@@ -4169,7 +4169,7 @@
         {
           "offset": "0xebc0",
           "original": "そう言えば、\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xebe0",
@@ -4189,7 +4189,7 @@
         {
           "offset": "0xec38",
           "original": "そう言えば\nもうすぐ文化祭ね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0xec58",
@@ -4489,12 +4489,12 @@
         {
           "offset": "0x1043c",
           "original": "{G}、どうしたの？",
-          "text": "{G}, what's up?"
+          "text": "What's up,\n{G}?"
         },
         {
           "offset": "0x1044c",
           "original": "優美と、一緒に帰りませんか？",
-          "text": "Wanna walk home with Yumi?"
+          "text": "Would you like to walk\nhome with Yumi?"
         },
         {
           "offset": "0x1046c",
@@ -4649,7 +4649,7 @@
         {
           "offset": "0x10890",
           "original": "そう言えば、\nもうすぐ文化祭ですね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x108b4",
@@ -4669,7 +4669,7 @@
         {
           "offset": "0x10908",
           "original": "そう言えば、\nもうすぐ文化祭ですね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x1092c",
@@ -4689,7 +4689,7 @@
         {
           "offset": "0x10980",
           "original": "そう言えば、\nもうすぐ文化祭ですね。",
-          "text": "By the way,\nthe culture fest is soon."
+          "text": "By the way,\nthe cultural festival\nis coming up soon."
         },
         {
           "offset": "0x109a4",

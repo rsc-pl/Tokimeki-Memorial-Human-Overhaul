@@ -1364,7 +1364,7 @@
         {
           "offset": "0x4198",
           "original": "ふふふふ…。\nいずれは、\nあの太陽までも…。",
-          "text": "Heh heh heh...\nSomeday,\neven that sun will..."
+          "text": "Heh heh heh...\nSomeday, even\nthat sun will..."
         },
         {
           "offset": "0x41d0",
@@ -1704,7 +1704,7 @@
         {
           "offset": "0x5c7c",
           "original": "どうしたの、{G}。",
-          "text": "What's up, {G}?"
+          "text": "What's up,\n{G}?"
         },
         {
           "offset": "0x5c8c",
@@ -1794,7 +1794,7 @@
         {
           "offset": "0x5f98",
           "original": "どうしたの、{G}。",
-          "text": "What's up, {G}?"
+          "text": "What's up,\n{G}?"
         },
         {
           "offset": "0x5fa8",
@@ -2314,7 +2314,7 @@
         {
           "offset": "0x7fec",
           "original": "大丈夫、怪我はなかった？",
-          "text": "Are you okay? Not hurt?"
+          "text": "Are you okay?\nYou're not hurt, are you?"
         },
         {
           "offset": "0x8008",
@@ -2529,7 +2529,7 @@
         {
           "offset": "0x949c",
           "original": "本当、素敵でしたね…。\nそれにしても、\n沖縄は暑い…。",
-          "text": "It really was lovely...\nStill,\nOkinawa is so hot..."
+          "text": "It really was lovely...\nStill, Okinawa\nis so hot..."
         },
         {
           "offset": "0x94d4",
@@ -3114,7 +3114,7 @@
         {
           "offset": "0xb678",
           "original": "はぁ、はぁ…。\n大丈夫だったみたいですね。",
-          "text": "Looks like\nwe're safe."
+          "text": "Huff, huff...\nLooks like we're safe."
         },
         {
           "offset": "0xb6ac",
@@ -4154,7 +4154,7 @@
         {
           "offset": "0xfff4",
           "original": "どうしたの、{G}。",
-          "text": "What is it, {G}?"
+          "text": "What is it,\n{G}?"
         },
         {
           "offset": "0x10004",
@@ -4269,7 +4269,7 @@
         {
           "offset": "0x10348",
           "original": "どうしたの、{G}。",
-          "text": "What is it, {G}?"
+          "text": "What is it,\n{G}?"
         },
         {
           "offset": "0x10358",
@@ -4729,7 +4729,7 @@
         {
           "offset": "0x12204",
           "original": "ああ、大丈夫。\n{G}こそ怪我はない？",
-          "text": "I'm fine.\nAre you hurt, {G}?"
+          "text": "Yeah, I'm fine.\nAre you hurt,\n{G}?"
         },
         {
           "offset": "0x12228",

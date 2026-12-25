@@ -459,7 +459,7 @@
         {
           "offset": "0x1c4c",
           "original": "それでも、\n読んでくれたんだ。\nありがとう。",
-          "text": "But you read it\nanyway.\nThanks."
+          "text": "But you\nread it anyway.\nThanks."
         },
         {
           "offset": "0x1c80",
@@ -469,7 +469,7 @@
         {
           "offset": "0x1cb4",
           "original": "それでも、\n読んでくれたんだ。\nありがとう。",
-          "text": "But you read it\nanyway.\nThanks."
+          "text": "But you\nread it anyway.\nThanks."
         },
         {
           "offset": "0x1ce8",
@@ -534,7 +534,7 @@
         {
           "offset": "0x23f4",
           "original": "はい、{G}にあげるよ。",
-          "text": "Here, for you, {G}."
+          "text": "Here, this is for you,\n{G}."
         },
         {
           "offset": "0x240c",
@@ -1879,7 +1879,7 @@
         {
           "offset": "0x8804",
           "original": "イッツソー\nビューティフル。\n素敵な立体映像だったわね。",
-          "text": "It's so\nbeautiful.\nThose 3D images were lovely."
+          "text": "It's so beautiful.\nThose 3D images\nwere lovely."
         },
         {
           "offset": "0x883c",
@@ -1999,7 +1999,7 @@
         {
           "offset": "0x8f4c",
           "original": "イッツソー\nビューティフル。\n素敵な立体映像だったわね。",
-          "text": "It's so\nbeautiful.\nThose 3D images were lovely."
+          "text": "It's so beautiful.\nThose 3D images\nwere lovely."
         },
         {
           "offset": "0x8f84",

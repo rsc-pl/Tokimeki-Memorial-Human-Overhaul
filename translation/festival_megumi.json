@@ -104,7 +104,7 @@
         {
           "offset": "0x2d0",
           "original": "あっ、真っ赤な顔して\n行っちゃった。\n（本当に見てたのかな？）",
-          "text": "Oh, she left\nblushing.\n(Did she even look?)"
+          "text": "Oh, she left blushing.\n(Did she\neven look?)"
         },
         {
           "offset": "0x314",
@@ -224,7 +224,7 @@
         {
           "offset": "0x678",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x6bc",
@@ -269,7 +269,7 @@
         {
           "offset": "0x7f0",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x834",

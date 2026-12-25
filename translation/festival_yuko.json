@@ -284,7 +284,7 @@
         {
           "offset": "0x948",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n試しに読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to give it a read?"
+          "text": "Our club made\nthis anthology.\nWant to give it a read?"
         },
         {
           "offset": "0x988",
@@ -369,7 +369,7 @@
         {
           "offset": "0xc1c",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n試しに読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to give it a read?"
+          "text": "Our club made\nthis anthology.\nWant to give it a read?"
         },
         {
           "offset": "0xc5c",
@@ -449,7 +449,7 @@
         {
           "offset": "0xec8",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n試しに読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to give it a read?"
+          "text": "Our club made\nthis anthology.\nWant to give it a read?"
         },
         {
           "offset": "0xf08",
@@ -489,7 +489,7 @@
         {
           "offset": "0x1054",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x1098",
@@ -1114,7 +1114,7 @@
         {
           "offset": "0x25cc",
           "original": "今から、\n時間、都合つかないよね。",
-          "text": "Busy right now,\naren't you?"
+          "text": "You're busy right now,\naren't you?"
         },
         {
           "offset": "0x25f0",
@@ -1214,7 +1214,7 @@
         {
           "offset": "0x2940",
           "original": "今から、\n時間都合つかないよね。",
-          "text": "Busy right now,\naren't you?"
+          "text": "You're busy right now,\naren't you?"
         },
         {
           "offset": "0x2960",
@@ -1884,7 +1884,7 @@
         {
           "offset": "0x3fec",
           "original": "ねぇ、ここで、\n似顔絵描いて\nくれるんでしょう？",
-          "text": "Hey, you draw\nportraits\nhere, right?"
+          "text": "Hey, you\ndraw portraits\nhere, right?"
         },
         {
           "offset": "0x401c",
@@ -2983,7 +2983,7 @@
         {
           "offset": "0x20c",
           "original": "‥‥‥‥。\nやっぱ、\n見るのよさない？",
-          "text": "......\nActually,\ncan we skip it?"
+          "text": "......\nActually, can we\nskip it?"
         },
         {
           "offset": "0x234",
@@ -3108,7 +3108,7 @@
         {
           "offset": "0x640",
           "original": "‥‥‥‥。\nやっぱ、\n見るのよさない？",
-          "text": "......\nActually,\ncan we skip it?"
+          "text": "......\nActually, can we\nskip it?"
         },
         {
           "offset": "0x668",
@@ -4553,7 +4553,7 @@
         {
           "offset": "0x346c",
           "original": "じゃあ、ソッコーで\n行こうよ。\nほら早く。",
-          "text": "Then let's go,\npronto.\nC'mon, hurry!"
+          "text": "Then let's\ngo, pronto.\nC'mon, hurry!"
         },
         {
           "offset": "0x34bc",
@@ -4603,7 +4603,7 @@
         {
           "offset": "0x3648",
           "original": "駄目ぇ？\nいいじゃん、\n他んとこ行こうよ。",
-          "text": "No good?\nC'mon,\nlet's go elsewhere."
+          "text": "No good?\nC'mon, let's\ngo elsewhere."
         },
         {
           "offset": "0x3674",
@@ -4713,7 +4713,7 @@
         {
           "offset": "0x3a68",
           "original": "‥‥‥‥。\nやっぱ、\n見るのよさない？",
-          "text": "......\nActually,\ncan we skip it?"
+          "text": "......\nActually, can we\nskip it?"
         },
         {
           "offset": "0x3a90",
@@ -4723,7 +4723,7 @@
         {
           "offset": "0x3abc",
           "original": "どっちかと言うと、\nイラストとか、漫画の方が\n好きって感じ。",
-          "text": "I'd rather see\nillustrations\nor manga."
+          "text": "I'd rather\nsee illustrations\nor manga."
         },
         {
           "offset": "0x3af8",

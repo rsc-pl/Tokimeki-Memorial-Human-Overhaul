@@ -69,7 +69,7 @@
         {
           "offset": "0x1ec",
           "original": "これから、\n何か予定あるの？",
-          "text": "Got any plans\nafter this?"
+          "text": "Do you have any plans\nafter this?"
         },
         {
           "offset": "0x208",
@@ -139,7 +139,7 @@
         {
           "offset": "0x464",
           "original": "嬉しい、ありがとう…。\nあっ、\nそろそろ行かないと…。",
-          "text": "Thank you...\nOh,\nI'd better go..."
+          "text": "Thank you...\nOh, I'd\nbetter go..."
         },
         {
           "offset": "0x4b8",
@@ -274,12 +274,12 @@
         {
           "offset": "0x8a0",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでくれよ。",
-          "text": "Here, our club's\nanthology.\nRead it if you like."
+          "text": "Here,\nour club's anthology.\nRead it if you like."
         },
         {
           "offset": "0x8e4",
           "original": "嬉しい、ありがとう…。\nあっ、\nそろそろ行かないと…。",
-          "text": "Thank you...\nOh,\nI'd better go..."
+          "text": "Thank you...\nOh, I'd\nbetter go..."
         },
         {
           "offset": "0x938",
@@ -309,7 +309,7 @@
         {
           "offset": "0x9c8",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでくれよ。",
-          "text": "Here, our club's\nanthology.\nRead it if you like."
+          "text": "Here,\nour club's anthology.\nRead it if you like."
         },
         {
           "offset": "0xa0c",
@@ -354,7 +354,7 @@
         {
           "offset": "0xb28",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでくれよ。",
-          "text": "Here, our club's\nanthology.\nRead it if you like."
+          "text": "Here,\nour club's anthology.\nRead it if you like."
         },
         {
           "offset": "0xb6c",
@@ -379,7 +379,7 @@
         {
           "offset": "0xc0c",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでくれよ。",
-          "text": "Here, our club's\nanthology.\nRead it if you like."
+          "text": "Here,\nour club's anthology.\nRead it if you like."
         },
         {
           "offset": "0xc50",
@@ -644,7 +644,7 @@
         {
           "offset": "0x14cc",
           "original": "そんなに、感動したんだ。\nありがとう、\nすごく嬉しいよ。",
-          "text": "It moved you that much?\nThanks,\nI'm so happy."
+          "text": "It moved you that much?\nThanks, I'm\nso happy."
         },
         {
           "offset": "0x1514",
@@ -1029,7 +1029,7 @@
         {
           "offset": "0x2130",
           "original": "それならいいんだけど…。\nあっ、\nそろそろ行かないと…。",
-          "text": "If you say so...\nOh,\nI'd better go..."
+          "text": "If you say so...\nOh, I'd\nbetter go..."
         },
         {
           "offset": "0x2174",
@@ -1044,7 +1044,7 @@
         {
           "offset": "0x21b4",
           "original": "それならいいんだけど…。\nあっ、\nそろそろ行くね。",
-          "text": "If you say so...\nOh,\nI'll get going."
+          "text": "If you say so...\nOh, I'll\nget going."
         },
         {
           "offset": "0x21f4",
@@ -1059,7 +1059,7 @@
         {
           "offset": "0x2234",
           "original": "本当かしら…。\nあっ、\nそろそろ、行かなくちゃ。",
-          "text": "I wonder...\nOh,\nI'd better go."
+          "text": "I wonder...\nOh, I'd\nbetter go."
         },
         {
           "offset": "0x2270",
@@ -1214,7 +1214,7 @@
         {
           "offset": "0x267c",
           "original": "幼馴染みだからね。\nあっ、\nそろそろ、行かなくちゃ。",
-          "text": "We grew up together.\nOh,\nI'd better go."
+          "text": "We grew up together.\nOh, I'd\nbetter go."
         },
         {
           "offset": "0x26bc",
@@ -1509,7 +1509,7 @@
         {
           "offset": "0x2f70",
           "original": "それならいいんだけど…。\nあっ、\nそろそろ行かないと…。",
-          "text": "If you say so...\nOh,\nI'd better go..."
+          "text": "If you say so...\nOh, I'd\nbetter go..."
         },
         {
           "offset": "0x2fb4",
@@ -1524,7 +1524,7 @@
         {
           "offset": "0x2ff4",
           "original": "それならいいんだけど…。\nあっ、\nそろそろ行くね。",
-          "text": "If you say so...\nOh,\nI'll get going."
+          "text": "If you say so...\nOh, I'll\nget going."
         },
         {
           "offset": "0x3034",
@@ -1539,7 +1539,7 @@
         {
           "offset": "0x3074",
           "original": "本当かしら…。\nあっ、\nそろそろ、行かなくちゃ。",
-          "text": "I wonder...\nOh,\nI'd better go."
+          "text": "I wonder...\nOh, I'd\nbetter go."
         },
         {
           "offset": "0x30b0",
@@ -1744,7 +1744,7 @@
         {
           "offset": "0x36b8",
           "original": "そう、それならいいの。\nあっ、\nそろそろ行かないと…。",
-          "text": "Oh, then fine.\nOh,\nI'd better go..."
+          "text": "Oh, then fine.\nOh, I'd\nbetter go..."
         },
         {
           "offset": "0x370c",
@@ -1769,7 +1769,7 @@
         {
           "offset": "0x3794",
           "original": "こんな事、初めてだよ。\n今日だけ特別なの。",
-          "text": "It's a first.\nJust today."
+          "text": "This is a first for me.\nToday's special."
         },
         {
           "offset": "0x37c0",
@@ -1834,7 +1834,7 @@
         {
           "offset": "0x39f8",
           "original": "本当かなぁ？\nあっ、\nそろそろ行かなくっちゃ。",
-          "text": "Really?\nOh,\nI'd better go."
+          "text": "Really?\nOh, I'd\nbetter go."
         },
         {
           "offset": "0x3a44",
@@ -2054,7 +2054,7 @@
         {
           "offset": "0x4004",
           "original": "そうなんだ。\nあっ、\nそろそろ行かなくっちゃ。",
-          "text": "I see.\nOh,\nI'd better go."
+          "text": "I see.\nOh, I'd\nbetter go."
         },
         {
           "offset": "0x4054",
@@ -2109,7 +2109,7 @@
         {
           "offset": "0x4238",
           "original": "ゲームだったんだ…。\nあっ、\nそろそろ行かないと…。",
-          "text": "A game...\nOh,\nI'd better go..."
+          "text": "A game...\nOh, I'd\nbetter go..."
         },
         {
           "offset": "0x4270",
@@ -2686,7 +2686,7 @@
         {
           "offset": "0xd88",
           "original": "うん、頑張ってみる。\nそれじゃあ、\n行ってくるね。",
-          "text": "Okay, I'll try.\nWell,\nhere I go."
+          "text": "Okay, I'll try.\nWell, here\nI go."
         },
         {
           "offset": "0xdd0",
@@ -2806,7 +2806,7 @@
         {
           "offset": "0x11d4",
           "original": "うん…。\nそれじゃあ\n行ってくるね。",
-          "text": "Okay...\nWell,\nhere I go."
+          "text": "Okay...\nWell, here\nI go."
         },
         {
           "offset": "0x120c",
@@ -3106,7 +3106,7 @@
         {
           "offset": "0x1c6c",
           "original": "ううん、何でもないの。\nあっ、\nもう、準備しなきゃ。",
-          "text": "No, nothing.\nOh,\nI need to get ready."
+          "text": "No, nothing.\nOh, I need\nto get ready."
         },
         {
           "offset": "0x1cbc",
@@ -4851,7 +4851,7 @@
         {
           "offset": "0x5588",
           "original": "だ、誰でもいいじゃない…。\nそれじゃ、\nお互いに頑張りましょう。",
-          "text": "N-never mind who...\nWell,\nlet's both do our best."
+          "text": "N-never mind who...\nWell, let's both\ndo our best."
         },
         {
           "offset": "0x55c8",
@@ -5865,7 +5865,7 @@
         {
           "offset": "0x328",
           "original": "ほ、本当だよ。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "R-really.\nWell,\nguess I'll go now."
+          "text": "R-really.\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x358",
@@ -6060,7 +6060,7 @@
         {
           "offset": "0x938",
           "original": "そうだよね。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "True.\nWell,\nguess I'll go now."
+          "text": "True.\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x964",
@@ -6425,7 +6425,7 @@
         {
           "offset": "0x15a0",
           "original": "満足そうね…。\nとりあえず、\n来てくれてありがとう。",
-          "text": "You look pleased...\nAnyway,\nthanks for coming."
+          "text": "You look pleased...\nAnyway, thanks\nfor coming."
         },
         {
           "offset": "0x15f4",
@@ -6680,7 +6680,7 @@
         {
           "offset": "0x1e14",
           "original": "そりゃ、まぁ…。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "Well, kind of...\nWell,\nguess I'll go now."
+          "text": "Well, kind of...\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x1e44",
@@ -7040,7 +7040,7 @@
         {
           "offset": "0x29a0",
           "original": "何だか危ないなぁ…。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "Sounds risky...\nWell,\nguess I'll go now."
+          "text": "Sounds risky...\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x29d4",
@@ -7085,7 +7085,7 @@
         {
           "offset": "0x2b30",
           "original": "自信作ねぇ…。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "Pride, huh...\nWell,\nguess I'll go now."
+          "text": "Pride, huh...\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x2b60",
@@ -7295,7 +7295,7 @@
         {
           "offset": "0x31ec",
           "original": "そうだね。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "True.\nWell,\nguess I'll go now."
+          "text": "True.\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x3218",
@@ -7645,7 +7645,7 @@
         {
           "offset": "0x3d08",
           "original": "何だか危ないなぁ…。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "Sounds risky...\nWell,\nguess I'll go now."
+          "text": "Sounds risky...\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x3d3c",
@@ -7670,7 +7670,7 @@
         {
           "offset": "0x3df8",
           "original": "何だかなぁ…。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "I don't know...\nWell,\nguess I'll go now."
+          "text": "I don't know...\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x3e28",
@@ -8330,7 +8330,7 @@
         {
           "offset": "0x54b0",
           "original": "ほ、本当だよ。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "R-really.\nWell,\nguess I'll go now."
+          "text": "R-really.\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x54e0",
@@ -9364,7 +9364,7 @@
         {
           "offset": "0xedc",
           "original": "やっぱりそうなんだ。\nそれじゃ、\nもう帰りましょうか？",
-          "text": "I knew it.\nWell,\nshall we go?"
+          "text": "I knew it.\nWell, shall\nwe go?"
         },
         {
           "offset": "0xf14",
@@ -10809,7 +10809,7 @@
         {
           "offset": "0x380c",
           "original": "そうだったの。\nそれじゃ、\nもう帰りましょう？",
-          "text": "I see.\nWell,\nshall we go?"
+          "text": "I see.\nWell, shall\nwe go?"
         },
         {
           "offset": "0x383c",

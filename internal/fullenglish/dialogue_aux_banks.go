@@ -82,6 +82,17 @@ var auxDialogueBanks = []auxDialogueBank{
 	{path: "CDROM/SERIFU/GASSH_FU.BIN", lba: 0xae9b, count: 45, maxSectors: 45, base: 0x801b4400},
 	{path: "CDROM/SERIFU/G_INVITE.BIN", lba: 0xaf23, count: 16, maxSectors: 16, base: 0x80197000},
 	{path: "CDROM/SERIFU/G_BIRTH.BIN", lba: 0xaf0d, count: 22, maxSectors: 22, base: 0x801b0000},
+	{path: "CDROM/SERIFU/GROUP_D.BIN", lba: 0xaeec, count: 17, maxSectors: 17, base: 0x80197000},
+	{path: "CDROM/MASTER/TAI_MAS.BIN", lba: 0xa9c5, count: 11, maxSectors: 11, base: 0x801e8000},
+	{path: "CDROM/MASTER/SUI_CON.BIN", lba: 0xa9c2, count: 3, maxSectors: 3, base: 0x801e8000},
+	{path: "CDROM/MASTER/NOBEL.BIN", lba: 0xa9bf, count: 3, maxSectors: 3, base: 0x801e8000},
+	{path: "CDROM/MASTER/UEKI.BIN", lba: 0xa9de, count: 3, maxSectors: 3, base: 0x801e8000},
+	{path: "CDROM/MASTER/G_CON.BIN", lba: 0xa9b7, count: 3, maxSectors: 3, base: 0x801e8000},
+	{path: "CDROM/MASTER/MOKUTEN.BIN", lba: 0xa9bc, count: 3, maxSectors: 3, base: 0x801e8000},
+	{path: "CDROM/MASTER/EN_GP.BIN", lba: 0xa9b4, count: 3, maxSectors: 3, base: 0x801e8000},
+	{path: "CDROM/MASTER/KOSIEN.BIN", lba: 0xa9ba, count: 2, maxSectors: 2, base: 0x801e8000},
+	{path: "CDROM/SHIAI/SIAI_TX.BIN", lba: 0xb037, count: 7, maxSectors: 7, base: 0x801e8000},
+	{path: "CDROM/TAIIKU/F_DANCE.BIN", lba: 0xb6dc, count: 2, maxSectors: 2, base: 0x801e8000},
 }
 
 func lookupAuxDialogueBank(path string) (*auxDialogueBank, bool) {

@@ -14,7 +14,7 @@
         {
           "offset": "0x78",
           "original": "よし、次は、{G}とだ。",
-          "text": "Okay, next it's {G}."
+          "text": "Okay, next up is\n{G}."
         },
         {
           "offset": "0x90",
@@ -134,7 +134,7 @@
         {
           "offset": "0x37c",
           "original": "あなたとの番を待ってたのよ。",
-          "text": "I've been waiting for you."
+          "text": "I've been waiting\nfor my turn with you."
         },
         {
           "offset": "0x3a0",
@@ -189,7 +189,7 @@
         {
           "offset": "0x518",
           "original": "あっ、優美、列間違えちゃった。",
-          "text": "Yumi's in the wrong row!"
+          "text": "Oh, Yumi got into\nthe wrong row!"
         },
         {
           "offset": "0x538",

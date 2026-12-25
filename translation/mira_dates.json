@@ -579,7 +579,7 @@
         {
           "offset": "0x2770",
           "original": "はい、{G}にあげるよ。",
-          "text": "Here, for you, {G}."
+          "text": "Here, this is for you,\n{G}."
         },
         {
           "offset": "0x2788",
@@ -1064,7 +1064,7 @@
         {
           "offset": "0x49a0",
           "original": "それにしても、\nやっと\n涼しくなってきたわね。",
-          "text": "It's finally\ngetting\ncooler, isn't it?"
+          "text": "It's finally\ngetting cooler,\nisn't it?"
         },
         {
           "offset": "0x49d0",
@@ -1074,7 +1074,7 @@
         {
           "offset": "0x49f4",
           "original": "それにしても、\nやっと\n涼しくなってきたわね。",
-          "text": "It's finally\ngetting\ncooler, isn't it?"
+          "text": "It's finally\ngetting cooler,\nisn't it?"
         },
         {
           "offset": "0x4a24",
@@ -1104,7 +1104,7 @@
         {
           "offset": "0x4c54",
           "original": "現代物のラブロマンスの\n映画が好み。\nということを聞き出した。",
-          "text": "Found out she likes\nmodern-day\nromance films."
+          "text": "Found out she\nlikes modern-day\nromance films."
         },
         {
           "offset": "0x4ca0",
@@ -1254,7 +1254,7 @@
         {
           "offset": "0x57f0",
           "original": "あっ、{G}と同じ水着！",
-          "text": "Same as {G}'s suit!"
+          "text": "Oh, that's the same\nswimsuit as\n{G}'s!"
         },
         {
           "offset": "0x5804",
@@ -1404,7 +1404,7 @@
         {
           "offset": "0x6384",
           "original": "も、もちろん、\n{G}に\n決まってるじゃないか。",
-          "text": "O-of course,\nit's you, {G},\nobviously."
+          "text": "O-of course!\nIt's you, {G}!\nWho else could it be?"
         },
         {
           "offset": "0x63b4",

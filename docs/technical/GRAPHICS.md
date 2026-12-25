@@ -57,6 +57,18 @@ Only after the checksum matches does the patcher copy the resource and apply the
 
 The image definitions participate in the same in-memory composition as the text. If a graphic does not match the expected original indices, composition stops before a disc image is written. The [build system](BUILD_SYSTEM.md) subsequently handles the validated files in the staged disc image.
 
+## Composite screen graphics and PS1 palette conversion
+
+Some multi-part screen graphics, such as the main title logo in `CDROM/FUKUTEST/TITLE.NBN`, are assembled at runtime from multiple 8-bit sprite rectangles spread across different texture chunks that share one PlayStation 15-bit BGR CLUT (`0x4E000` for the title screen). Editing these raw chunks directly as pre-indexed tiles is error-prone.
+
+The Go toolchain supports an editable composite PNG path under `graphics/` (starting with `graphics/title_logo.png`, a `320x240` transparent canvas):
+
+- `tokimemo export-graphics` extracts the editable sprite parts from the original disc into `graphics/title_logo.png` using the real PlayStation CLUT, along with a sprite-box guide image and a CLUT palette swatch.
+- `tokimemo preview-graphics` converts an edited RGB/RGBA or indexed PNG back into the target PlayStation CLUT, verifies sprite bounding boxes, warns if any opaque pixels fall outside editable regions and writes a PlayStation preview image.
+- During `tokimemo build`, any modified file under `graphics/` is snapshotted, verified against the original sprite-part CRC32 checksums, quantized to the exact PS1 CLUT in pure Go, sliced back into its target chunks and sealed with an updated file checksum trailer. Unmodified exports are skipped cleanly.
+
+To match the smoothness and color fidelity of the original title art without altering the shared CLUT, the Go quantizer uses perceptual CIELAB color matching, composites semi-transparent anti-aliased edge pixels against the white title-screen matte onto the CLUT's lightened blend ramps (`240` to `247`), and restricts matching to the logo's own palette index ranges so unrelated menu blues and grays are never selected.
+
 ## Bitmap fonts and name entry
 
 The English pair font and the compact name-entry glyphs are generated separately from these PNG image edits. See [Text rendering](TEXT_RENDERING.md) and [Name entry](NAME_ENTRY_SYSTEM.md) for these mechanisms.
@@ -65,5 +77,8 @@ The English pair font and the compact name-entry glyphs are generated separately
 
 - [`internal/graphics/indexed.go`](../../internal/graphics/indexed.go): index-preserving PNG input and output.
 - [`internal/graphics/patch.go`](../../internal/graphics/patch.go): target geometry, nibble ordering, CRC32 and pixel writes.
+- [`internal/graphics/clut.go`](../../internal/graphics/clut.go): PlayStation 15-bit BGR CLUT decoding, white-matte anti-aliasing and CIELAB palette conversion.
+- [`internal/graphics/composite.go`](../../internal/graphics/composite.go): multi-part sprite assembly, bounds checking and slicing.
+- [`internal/fullenglish/composite_graphics.go`](../../internal/fullenglish/composite_graphics.go) and [`cmd/tokimemo/customgraphics.go`](../../cmd/tokimemo/customgraphics.go): build integration, export and preview commands.
 - [`internal/patchplan/loader.go`](../../internal/patchplan/loader.go): image record loading and relative paths.
 - [`internal/patchplan/plan.go`](../../internal/patchplan/plan.go): composition of image and text replacements.

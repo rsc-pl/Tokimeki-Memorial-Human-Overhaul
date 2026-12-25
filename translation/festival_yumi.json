@@ -809,7 +809,7 @@
         {
           "offset": "0x1ac4",
           "original": "‥‥‥‥。\nあっ、\nそろそろ、戻らなきゃ。",
-          "text": "......\nOh,\nI'd better go back."
+          "text": "......\nOh, I'd better\ngo back."
         },
         {
           "offset": "0x1b34",
@@ -1174,7 +1174,7 @@
         {
           "offset": "0x2808",
           "original": "だってぇ…。\nあっ、\nそろそろ、戻らなきゃ。",
-          "text": "But...\nOh,\nI'd better go back."
+          "text": "But...\nOh, I'd better\ngo back."
         },
         {
           "offset": "0x2848",
@@ -2169,7 +2169,7 @@
         {
           "offset": "0x461c",
           "original": "何だ、そうなの。\nあっ、\nそろそろ、戻らなきゃ。",
-          "text": "Oh, I see.\nOh,\nI'd better go back."
+          "text": "Oh, I see.\nOh, I'd better\ngo back."
         },
         {
           "offset": "0x4670",
@@ -2319,7 +2319,7 @@
         {
           "offset": "0x4b54",
           "original": "うん。\nあっ、\nそろそろ、戻らなきゃ。",
-          "text": "Okay.\nOh,\nI'd better go back."
+          "text": "Okay.\nOh, I'd better\ngo back."
         },
         {
           "offset": "0x4ba0",
@@ -2404,7 +2404,7 @@
         {
           "offset": "0x4e04",
           "original": "‥‥‥‥。\nあっ、\nそろそろ、戻らなきゃ。",
-          "text": "......\nOh,\nI'd better go back."
+          "text": "......\nOh, I'd better\ngo back."
         },
         {
           "offset": "0x4e74",

@@ -59,7 +59,7 @@
         {
           "offset": "0x17c",
           "original": "植木賞受賞、おめでとう。\nよかったね。",
-          "text": "Congrats on the Ueki Prize.\nGood for you."
+          "text": "Congratulations on\nthe Ueki Prize.\nGood for you."
         },
         {
           "offset": "0x1a4",
@@ -134,7 +134,7 @@
         {
           "offset": "0x310",
           "original": "植木賞、おめでとう。\n読んだわよ。",
-          "text": "Congrats on the Ueki.\nI read it."
+          "text": "Congratulations on\nthe Ueki Prize.\nI read it."
         },
         {
           "offset": "0x334",
@@ -159,7 +159,7 @@
         {
           "offset": "0x39c",
           "original": "植木賞、おめでとう。\n読んだよ。",
-          "text": "Congrats on the Ueki.\nI read it."
+          "text": "Congratulations on\nthe Ueki Prize.\nI read it."
         },
         {
           "offset": "0x3bc",
@@ -239,7 +239,7 @@
         {
           "offset": "0x5a8",
           "original": "植木賞、おめでとう。",
-          "text": "Congrats on the Ueki."
+          "text": "Congratulations on\nthe Ueki Prize."
         },
         {
           "offset": "0x5c0",
@@ -264,7 +264,7 @@
         {
           "offset": "0x634",
           "original": "植木賞とったんだってね。",
-          "text": "I hear you won the Ueki."
+          "text": "I hear you won\nthe Ueki Prize."
         },
         {
           "offset": "0x650",
@@ -324,7 +324,7 @@
         {
           "offset": "0x770",
           "original": "今度、サインくださいね。",
-          "text": "Can I get your autograph?"
+          "text": "Please give me your\nautograph sometime."
         },
         {
           "offset": "0x78c",

@@ -164,7 +164,7 @@
         {
           "offset": "0x4f0",
           "original": "別に貴方のために\n来たわけじゃないわ。",
-          "text": "I didn't come\nfor you."
+          "text": "It's not like I came\nhere for you."
         },
         {
           "offset": "0x518",
@@ -239,7 +239,7 @@
         {
           "offset": "0x740",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x784",
@@ -274,7 +274,7 @@
         {
           "offset": "0x854",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x898",
@@ -299,7 +299,7 @@
         {
           "offset": "0x948",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x98c",
@@ -1991,7 +1991,7 @@
         {
           "offset": "0x25c",
           "original": "‥‥‥‥‥。\nじ、じゃあさ、\nどこに行こうか？",
-          "text": "......\nTh-then,\nwhere should we go?"
+          "text": "......\nTh-then, where\nshould we go?"
         },
         {
           "offset": "0x2a0",
@@ -3138,7 +3138,7 @@
         {
           "offset": "0x2644",
           "original": "しょうがないわね。\nいいわよ、\nやってあげても。",
-          "text": "Oh, very well.\nFine,\nI'll do it."
+          "text": "Oh, very well.\nFine, I'll\ndo it."
         },
         {
           "offset": "0x2680",
@@ -3153,7 +3153,7 @@
         {
           "offset": "0x26f0",
           "original": "しょうがないわね。\nいいわよ、\nやってあげても。",
-          "text": "Oh, very well.\nFine,\nI'll do it."
+          "text": "Oh, very well.\nFine, I'll\ndo it."
         },
         {
           "offset": "0x272c",
@@ -3573,7 +3573,7 @@
         {
           "offset": "0x359c",
           "original": "そんな事どうでも\nいいじゃない。\nさあ、もう帰るわよ。",
-          "text": "What does it\nmatter?\nNow, we're going home."
+          "text": "What does it matter?\nNow, we're\ngoing home."
         },
         {
           "offset": "0x35d4",
@@ -3983,7 +3983,7 @@
         {
           "offset": "0x461c",
           "original": "えっ？\n{G}何怒ってるの？",
-          "text": "Huh?\n{G}, why so angry?"
+          "text": "Huh?\nWhy are you so mad,\n{G}?"
         },
         {
           "offset": "0x4634",

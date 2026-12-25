@@ -54,7 +54,7 @@
         {
           "offset": "0x12c",
           "original": "目展大賞、おめでとう。\nすごくいい絵ね。",
-          "text": "Congrats on the Meten.\nWhat a great painting."
+          "text": "Congratulations on the\nMeten Grand Prize.\nWhat a great painting."
         },
         {
           "offset": "0x154",
@@ -129,7 +129,7 @@
         {
           "offset": "0x310",
           "original": "グレイト！\n目展大賞、おめでとう。",
-          "text": "Great!\nCongrats on the Meten!"
+          "text": "Great!\nCongratulations on\nthe Meten Grand Prize!"
         },
         {
           "offset": "0x334",
@@ -154,7 +154,7 @@
         {
           "offset": "0x394",
           "original": "目展大賞、おめでとう。\nすごくきれいな絵ね。",
-          "text": "Congrats on the Meten.\nWhat a pretty painting."
+          "text": "Congratulations on the\nMeten Grand Prize.\nWhat a pretty painting."
         },
         {
           "offset": "0x3c0",
@@ -204,7 +204,7 @@
         {
           "offset": "0x4f0",
           "original": "目展大賞、おめでとう。\nすごく、いい絵ね。",
-          "text": "Congrats on the Meten.\nWhat a great painting."
+          "text": "Congratulations on the\nMeten Grand Prize.\nWhat a great painting."
         },
         {
           "offset": "0x51c",
@@ -234,7 +234,7 @@
         {
           "offset": "0x5b0",
           "original": "目展大賞、おめでとう。",
-          "text": "Congrats on your prize!"
+          "text": "Congratulations on the\nMeten Grand Prize!"
         },
         {
           "offset": "0x5c8",
@@ -249,7 +249,7 @@
         {
           "offset": "0x608",
           "original": "今度、ぜひお願いするよ。",
-          "text": "Next time, I'll ask."
+          "text": "Next time, I'll definitely\nask you for one."
         },
         {
           "offset": "0x638",
@@ -314,7 +314,7 @@
         {
           "offset": "0x788",
           "original": "目展大賞、\nおめでとうございます。",
-          "text": "Congrats on the\nMeten Grand Prize!"
+          "text": "Congratulations on\nthe Meten Grand Prize!"
         },
         {
           "offset": "0x7ac",

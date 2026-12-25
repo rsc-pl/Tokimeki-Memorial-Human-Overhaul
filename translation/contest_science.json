@@ -59,7 +59,7 @@
         {
           "offset": "0x178",
           "original": "ノーベル平和賞って、本当？",
-          "text": "Nobel Peace Prize, really?"
+          "text": "The Nobel Peace Prize?\nIs that really true?"
         },
         {
           "offset": "0x194",
@@ -154,7 +154,7 @@
         {
           "offset": "0x3b4",
           "original": "ノーベル賞、おめでとう。\nすごいね。",
-          "text": "Congrats on the Nobel.\nAmazing."
+          "text": "Congratulations on\nthe Nobel Prize.\nAmazing."
         },
         {
           "offset": "0x3d8",
@@ -204,7 +204,7 @@
         {
           "offset": "0x500",
           "original": "ノーベル賞受賞、\nおめでとう。",
-          "text": "Congrats on\nthe Nobel Prize."
+          "text": "Congratulations on\nthe Nobel Prize."
         },
         {
           "offset": "0x520",
@@ -234,7 +234,7 @@
         {
           "offset": "0x5b4",
           "original": "ノーベル賞、おめでとう。",
-          "text": "Congrats on the Nobel."
+          "text": "Congratulations on\nthe Nobel Prize."
         },
         {
           "offset": "0x5d0",
@@ -309,7 +309,7 @@
         {
           "offset": "0x758",
           "original": "ノーベル賞って本当ですか？",
-          "text": "You won the Nobel Prize?"
+          "text": "Did you really win\nthe Nobel Prize?"
         },
         {
           "offset": "0x774",

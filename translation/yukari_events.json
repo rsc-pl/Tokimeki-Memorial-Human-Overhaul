@@ -64,7 +64,7 @@
         {
           "offset": "0x204",
           "original": "{G}の顔を見たら、\n治っちゃったよ。",
-          "text": "Seeing you, {G},\nmade me better."
+          "text": "Just seeing your face\nmade me feel better,\n{G}."
         },
         {
           "offset": "0x228",
@@ -284,7 +284,7 @@
         {
           "offset": "0x1088",
           "original": "みんな逃げているのに、\nどうして、{G}だけ\n水がかかってるの？",
-          "text": "Everyone else ran off.\n{G}, why'd only you\nget soaked?"
+          "text": "Everyone else ran off.\nWhy were you the only\none who got soaked,\n{G}?"
         },
         {
           "offset": "0x10c4",
@@ -479,7 +479,7 @@
         {
           "offset": "0x1c68",
           "original": "どう？\n{G}。\n降りれそう？",
-          "text": "Well?\nSo, {G},\nthink you can ski down?"
+          "text": "Well?\n{G}, do you think\nyou can ski down?"
         },
         {
           "offset": "0x1c90",

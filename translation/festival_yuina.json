@@ -1569,7 +1569,7 @@
         {
           "offset": "0x346c",
           "original": "それならよろしい。\nそれじゃ、失礼するわ。",
-          "text": "Good.\nI'll be going."
+          "text": "Then that's fine.\nNow, if you'll excuse me."
         },
         {
           "offset": "0x34a8",
@@ -1964,7 +1964,7 @@
         {
           "offset": "0x4168",
           "original": "何って、コンピュータゲーム\nだけど…。\nどう、やってみない？",
-          "text": "It's a computer\ngame...\nWant to try it?"
+          "text": "It's a\ncomputer game...\nWant to try it?"
         },
         {
           "offset": "0x41a4",
@@ -2074,7 +2074,7 @@
         {
           "offset": "0x4494",
           "original": "それなら、{G}なら\nどういうのを作るの？",
-          "text": "Then, {G},\nwhat would you make?"
+          "text": "Then what kind of thing\nwould you make,\n{G}?"
         },
         {
           "offset": "0x44bc",
@@ -2989,7 +2989,7 @@
         {
           "offset": "0x6298",
           "original": "気に入ってくれた？\n実は、\nこれゲームの曲なんだ。",
-          "text": "You liked it?\nActually,\nit's from a game."
+          "text": "You liked it?\nActually, it's\nfrom a game."
         },
         {
           "offset": "0x62cc",
@@ -3039,7 +3039,7 @@
         {
           "offset": "0x63f4",
           "original": "そ、そう…。\n実は、\nこれゲームの曲なんだ。",
-          "text": "O-oh...\nActually,\nit's from a game."
+          "text": "O-oh...\nActually, it's\nfrom a game."
         },
         {
           "offset": "0x6420",
@@ -3621,7 +3621,7 @@
         {
           "offset": "0x710",
           "original": "そんな危険なもの、\n使えるはず\nないじゃないか。",
-          "text": "We can't use\nsomething\nthat dangerous!"
+          "text": "We can't\nuse something\nthat dangerous!"
         },
         {
           "offset": "0x740",
@@ -3671,7 +3671,7 @@
         {
           "offset": "0x920",
           "original": "そんな危険なもの、\n使えるはず\nないじゃないか。",
-          "text": "We can't use\nsomething\nthat dangerous!"
+          "text": "We can't\nuse something\nthat dangerous!"
         },
         {
           "offset": "0x950",
@@ -4086,7 +4086,7 @@
         {
           "offset": "0x1720",
           "original": "血液型から、\n二人の相性を\n占うんだけど…。",
-          "text": "It predicts\ncompatibility\nby blood type."
+          "text": "It predicts\ncompatibility by\nblood type."
         },
         {
           "offset": "0x174c",
@@ -4121,7 +4121,7 @@
         {
           "offset": "0x184c",
           "original": "血液型から、\n二人の相性を\n占うんだけど…。",
-          "text": "It predicts\ncompatibility\nby blood type."
+          "text": "It predicts\ncompatibility by\nblood type."
         },
         {
           "offset": "0x1878",
@@ -5050,7 +5050,7 @@
         {
           "offset": "0x4a8",
           "original": "それならいいんだけどね。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "Then that's fine.\nWell,\nguess I'll go now."
+          "text": "Then that's fine.\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x4e0",
@@ -5240,7 +5240,7 @@
         {
           "offset": "0xac4",
           "original": "そ、そう…。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "I-I see...\nWell,\nguess I'll go now."
+          "text": "I-I see...\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0xaf0",
@@ -5265,7 +5265,7 @@
         {
           "offset": "0xb9c",
           "original": "‥‥‥‥。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "......\nWell,\nguess I'll go now."
+          "text": "......\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0xbc8",
@@ -5355,7 +5355,7 @@
         {
           "offset": "0xe7c",
           "original": "そうでしょう。\nあぁ、\n自分の才能が怖いわ。",
-          "text": "Of course.\nAh,\nmy talent scares me."
+          "text": "Of course.\nAh, my talent\nscares me."
         },
         {
           "offset": "0xea8",
@@ -5440,7 +5440,7 @@
         {
           "offset": "0x1174",
           "original": "‥‥‥‥。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "......\nWell,\nguess I'll go now."
+          "text": "......\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x11a0",
@@ -5815,12 +5815,12 @@
         {
           "offset": "0x1c5c",
           "original": "そう…。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "I see...\nWell,\nguess I'll go now."
+          "text": "I see...\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x1c94",
           "original": "そう…。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "I see...\nWell,\nguess I'll go now."
+          "text": "I see...\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x1cbc",
@@ -5830,7 +5830,7 @@
         {
           "offset": "0x1ce4",
           "original": "そう…。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "I see...\nWell,\nguess I'll go now."
+          "text": "I see...\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x1d0c",

@@ -5177,7 +5177,7 @@
         {
           "offset": "0x3f90",
           "original": "あら、私に何か御用？",
-          "text": "My, you need me?"
+          "text": "My, did you need\nsomething from me?"
         },
         {
           "offset": "0x3fac",
@@ -6062,7 +6062,7 @@
         {
           "offset": "0x7428",
           "original": "ふーん。\nありがたく\n使わせてもらうよ。",
-          "text": "Hmm.\nThanks,\nI'll put it to use."
+          "text": "Hmm.\nThanks, I'll\nput it to use."
         },
         {
           "offset": "0x7454",

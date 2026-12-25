@@ -44,7 +44,7 @@
         {
           "offset": "0x10c",
           "original": "{G}、どうかしたの？",
-          "text": "What's wrong, {G}?"
+          "text": "What's wrong,\n{G}?"
         },
         {
           "offset": "0x120",
@@ -274,7 +274,7 @@
         {
           "offset": "0x6d0",
           "original": "国際吹奏楽コンクール、\n優勝おめでとう。",
-          "text": "Congrats on winning\nthe Band Contest."
+          "text": "Congratulations on winning\nthe International\nBand Contest."
         },
         {
           "offset": "0x6f8",
@@ -299,7 +299,7 @@
         {
           "offset": "0x768",
           "original": "国際吹奏楽コンクール優勝、\nおめでとう。",
-          "text": "Congrats on winning\nthe Band Contest."
+          "text": "Congratulations on winning\nthe International\nBand Contest."
         },
         {
           "offset": "0x790",

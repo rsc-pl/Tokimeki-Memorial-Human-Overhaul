@@ -259,7 +259,7 @@
         {
           "offset": "0x894",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0x8d8",
@@ -299,7 +299,7 @@
         {
           "offset": "0x9d4",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0xa18",
@@ -339,7 +339,7 @@
         {
           "offset": "0xb18",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0xb5c",
@@ -369,7 +369,7 @@
         {
           "offset": "0xc00",
           "original": "これ、今回うちの部で\n作った、文集なんだ。\n良かったら読んでみない？",
-          "text": "Our club made this\nanthology.\nWant to read it?"
+          "text": "Our club made\nthis anthology.\nWant to read it?"
         },
         {
           "offset": "0xc44",
@@ -1769,7 +1769,7 @@
         {
           "offset": "0x3774",
           "original": "わからないでしょう。\n実は、\nゲームの曲だったんだ。",
-          "text": "You can't tell, right?\nActually,\nit's from a game."
+          "text": "You can't tell, right?\nActually, it's\nfrom a game."
         },
         {
           "offset": "0x37a8",
@@ -1799,7 +1799,7 @@
         {
           "offset": "0x3840",
           "original": "わからないでしょう。\n実は、\nゲームの曲だったんだ。",
-          "text": "You can't tell, right?\nActually,\nit's from a game."
+          "text": "You can't tell, right?\nActually, it's\nfrom a game."
         },
         {
           "offset": "0x3874",
@@ -2868,7 +2868,7 @@
         {
           "offset": "0x16d4",
           "original": "あははは…。\nそうだね\nそうしよう。",
-          "text": "Ahaha...\nYeah,\nlet's do that."
+          "text": "Ahaha...\nYeah, let's\ndo that."
         },
         {
           "offset": "0x170c",

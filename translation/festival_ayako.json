@@ -74,7 +74,7 @@
         {
           "offset": "0x1b4",
           "original": "詩ってなんか、\n恥ずかしくない？\n私ちょっと駄目なのよね。",
-          "text": "Isn't poetry\nembarrassing?\nI can't handle it."
+          "text": "Isn't poetry embarrassing?\nI can't\nhandle it."
         },
         {
           "offset": "0x1f0",
@@ -199,7 +199,7 @@
         {
           "offset": "0x6e8",
           "original": "これ、今回うちの部で作った\n文集なんだけど、\n良かったらどうぞ。",
-          "text": "Here's our club's\nanthology.\nHave one."
+          "text": "Here's our\nclub's anthology.\nHave one."
         },
         {
           "offset": "0x728",
@@ -224,7 +224,7 @@
         {
           "offset": "0x7e8",
           "original": "これ、今回うちの部で作った\n文集なんだけど、\n良かったらどうぞ。",
-          "text": "Here's our club's\nanthology.\nHave one."
+          "text": "Here's our\nclub's anthology.\nHave one."
         },
         {
           "offset": "0x828",
@@ -254,7 +254,7 @@
         {
           "offset": "0x8fc",
           "original": "これ、今回うちの部で作った\n文集なんだけど、\n良かったらどうぞ。",
-          "text": "Here's our club's\nanthology.\nHave one."
+          "text": "Here's our\nclub's anthology.\nHave one."
         },
         {
           "offset": "0x93c",
@@ -269,7 +269,7 @@
         {
           "offset": "0x9bc",
           "original": "これ、今回うちの部で作った\n文集なんだけど、\n良かったら読んでみない？",
-          "text": "Here's our club's\nanthology.\nWant to read it?"
+          "text": "Here's our\nclub's anthology.\nWant to read it?"
         },
         {
           "offset": "0xa04",
@@ -474,7 +474,7 @@
         {
           "offset": "0x10d4",
           "original": "そう、残念ね。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Oh, too bad.\nWell,\ngoodbye, sayonara."
+          "text": "Oh, too bad.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x1128",
@@ -584,7 +584,7 @@
         {
           "offset": "0x1464",
           "original": "そう、残念ね。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Oh, too bad.\nWell,\ngoodbye, sayonara."
+          "text": "Oh, too bad.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x14b0",
@@ -704,7 +704,7 @@
         {
           "offset": "0x1858",
           "original": "そう、残念ね。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Oh, too bad.\nWell,\ngoodbye, sayonara."
+          "text": "Oh, too bad.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x18ac",
@@ -1084,7 +1084,7 @@
         {
           "offset": "0x2558",
           "original": "信じてあげるわよ。\nそれじゃ\nグッバイ、さようなら。",
-          "text": "I'll believe you.\nWell,\ngoodbye, sayonara."
+          "text": "I'll believe you.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x25a8",
@@ -1384,7 +1384,7 @@
         {
           "offset": "0x2f08",
           "original": "そう、残念ね。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Oh, too bad.\nWell,\ngoodbye, sayonara."
+          "text": "Oh, too bad.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x2f54",
@@ -1504,7 +1504,7 @@
         {
           "offset": "0x3300",
           "original": "そう、残念ね。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Oh, too bad.\nWell,\ngoodbye, sayonara."
+          "text": "Oh, too bad.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x3354",
@@ -2019,7 +2019,7 @@
         {
           "offset": "0x4558",
           "original": "何がそんなに\n忙しいんだろう？",
-          "text": "Busy with\nwhat, though?"
+          "text": "What could she be\nso busy with?"
         },
         {
           "offset": "0x457c",
@@ -4081,7 +4081,7 @@
         {
           "offset": "0x1b70",
           "original": "ま、いいけど…。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Fine by me...\nWell,\ngoodbye, sayonara."
+          "text": "Fine by me...\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x1bb8",
@@ -4551,7 +4551,7 @@
         {
           "offset": "0x2b78",
           "original": "ま、いいけど…。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Fine by me...\nWell,\ngoodbye, sayonara."
+          "text": "Fine by me...\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x2bc0",
@@ -4991,7 +4991,7 @@
         {
           "offset": "0x39b4",
           "original": "ま、いいけど…。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Fine by me...\nWell,\ngoodbye, sayonara."
+          "text": "Fine by me...\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x39fc",
@@ -5606,7 +5606,7 @@
         {
           "offset": "0x4d18",
           "original": "ま、いいけど…。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Fine by me...\nWell,\ngoodbye, sayonara."
+          "text": "Fine by me...\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x4d60",
@@ -6231,7 +6231,7 @@
         {
           "offset": "0x61f8",
           "original": "ま、いいけど…。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Fine by me...\nWell,\ngoodbye, sayonara."
+          "text": "Fine by me...\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x6240",
@@ -7058,7 +7058,7 @@
         {
           "offset": "0x16c8",
           "original": "あっ、それ俺の\n描いた絵なんだ。\n気に入った？",
-          "text": "Oh, that one's\nmine.\nLike it?"
+          "text": "Oh,\nthat one's mine.\nLike it?"
         },
         {
           "offset": "0x16f8",
@@ -7123,7 +7123,7 @@
         {
           "offset": "0x18ac",
           "original": "そう…、そうよね。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Oh... I guess.\nWell,\ngoodbye, sayonara."
+          "text": "Oh... I guess.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x18fc",
@@ -7163,7 +7163,7 @@
         {
           "offset": "0x19dc",
           "original": "そう、残念ね。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Oh, too bad.\nWell,\ngoodbye, sayonara."
+          "text": "Oh, too bad.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x1a28",
@@ -7233,7 +7233,7 @@
         {
           "offset": "0x1c2c",
           "original": "そう…、そうよね。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Oh... I guess.\nWell,\ngoodbye, sayonara."
+          "text": "Oh... I guess.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x1c7c",
@@ -7283,7 +7283,7 @@
         {
           "offset": "0x1dd8",
           "original": "そう、残念ね。\nそれじゃ、\nグッバイ、さよなら。",
-          "text": "Oh, too bad.\nWell,\ngoodbye, sayonara."
+          "text": "Oh, too bad.\nWell, goodbye,\nsayonara."
         },
         {
           "offset": "0x1e2c",
@@ -7548,7 +7548,7 @@
         {
           "offset": "0x274c",
           "original": "本当？\n良かった、\n頑張った甲斐があったよ。",
-          "text": "Really?\nGreat,\nthe hard work paid off."
+          "text": "Really? Great,\nthe hard work\npaid off."
         },
         {
           "offset": "0x2788",
@@ -8555,7 +8555,7 @@
         {
           "offset": "0x940",
           "original": "そうよ\n決まってるじゃない。\nあなたの裸、見たいなぁ。",
-          "text": "Yes,\nobviously.\nI'd love to see you nude."
+          "text": "Yes, obviously.\nI'd love to\nsee you nude."
         },
         {
           "offset": "0x978",
@@ -8710,7 +8710,7 @@
         {
           "offset": "0xe50",
           "original": "私が評価してあげようか？",
-          "text": "Want me to judge it?"
+          "text": "Want me to critique it\nfor you?"
         },
         {
           "offset": "0xe6c",
@@ -8790,7 +8790,7 @@
         {
           "offset": "0x116c",
           "original": "そう、そう、その調子。\n最後の文化祭、\n頑張りましょう。",
-          "text": "That's the spirit.\nOur last cultural festival.\nLet's do our best."
+          "text": "That's the spirit.\nIt's our last festival,\nso let's do our best."
         },
         {
           "offset": "0x11cc",
@@ -8825,7 +8825,7 @@
         {
           "offset": "0x12e4",
           "original": "そうそうその調子。\n最後の文化祭、\n頑張りましょう。",
-          "text": "That's the spirit.\nOur last cultural festival.\nLet's do our best."
+          "text": "That's the spirit.\nIt's our last festival,\nso let's do our best."
         },
         {
           "offset": "0x1338",
@@ -8990,7 +8990,7 @@
         {
           "offset": "0x18b8",
           "original": "‥‥‥‥。\nそう、\nそれは良かったわね。",
-          "text": "......\nOh,\ngood for you."
+          "text": "......\nOh, good\nfor you."
         },
         {
           "offset": "0x18e0",
@@ -9055,7 +9055,7 @@
         {
           "offset": "0x1ac0",
           "original": "なに柄にもないこと\n言ってんのよ。\nおかしいわねぇ。",
-          "text": "That's so unlike\nyou.\nHow funny."
+          "text": "That's so\nunlike you.\nHow funny."
         },
         {
           "offset": "0x1af4",
@@ -10099,7 +10099,7 @@
         {
           "offset": "0x2f0",
           "original": "つ、付き合いきれん。\n片桐さん、\n悪いけど俺帰るよ。",
-          "text": "I-I can't take this.\nKatagiri-san,\nsorry, I'm leaving."
+          "text": "I-I can't take this.\nKatagiri-san, sorry,\nI'm leaving."
         },
         {
           "offset": "0x334",
@@ -10299,7 +10299,7 @@
         {
           "offset": "0xa2c",
           "original": "つ、付き合いきれん。\n片桐さん、\n悪いけど俺帰るよ。",
-          "text": "I-I can't take this.\nKatagiri-san,\nsorry, I'm leaving."
+          "text": "I-I can't take this.\nKatagiri-san, sorry,\nI'm leaving."
         },
         {
           "offset": "0xa70",
@@ -10724,7 +10724,7 @@
         {
           "offset": "0x1810",
           "original": "‥‥‥‥。\nさあて、\nそろそろ帰ろうかな。",
-          "text": "......\nWell,\nguess I'll go now."
+          "text": "......\nWell, guess I'll\ngo now."
         },
         {
           "offset": "0x183c",

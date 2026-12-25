@@ -459,7 +459,7 @@
         {
           "offset": "0x1a04",
           "original": "それでも、\n読んでくれたんだ。\nありがとう。",
-          "text": "But you read it\nanyway.\nThanks."
+          "text": "But you\nread it anyway.\nThanks."
         },
         {
           "offset": "0x1a38",
@@ -489,7 +489,7 @@
         {
           "offset": "0x1b20",
           "original": "それでも、\n読んでくれたんだ。\nありがとう。",
-          "text": "But you read it\nanyway.\nThanks."
+          "text": "But you\nread it anyway.\nThanks."
         },
         {
           "offset": "0x1b54",
@@ -519,7 +519,7 @@
         {
           "offset": "0x2120",
           "original": "はい、{G}にあげるよ。",
-          "text": "Here, for you, {G}."
+          "text": "Here, this is for you,\n{G}."
         },
         {
           "offset": "0x2138",

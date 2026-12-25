@@ -628,7 +628,7 @@
         {
           "offset": "0x1f84",
           "original": "中に…、何だろう。",
-          "text": "Something inside...?"
+          "text": "Inside...?\nWhat could it be?"
         },
         {
           "offset": "0x1fb4",
@@ -683,7 +683,7 @@
         {
           "offset": "0x232c",
           "original": "{G}の手作りなの？",
-          "text": "You made this, {G}?"
+          "text": "You made this yourself,\n{G}?"
         },
         {
           "offset": "0x233c",

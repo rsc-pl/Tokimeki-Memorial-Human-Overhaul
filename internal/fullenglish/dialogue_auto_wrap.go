@@ -15,7 +15,7 @@ func dialogueAutoWrapResource(file string) bool {
 	if _, ok := lookupDialogueBank(file); ok {
 		return true
 	}
-	if isBunkaDialogueBank(file) {
+	if isBunkaDialogueBank(file) || isAuxRowGrowthBank(file) {
 		return true
 	}
 	const prefix = "CDROM/SERIFU/"
@@ -225,6 +225,11 @@ func autoWrapDialogueBatch(batch patchplan.Batch) (patchplan.Batch, int, error) 
 			}
 			if isBunkaDialogueBank(b.File) {
 				if _, extra := planBunkaDialogueRecord(b.File, l.Original, l.Text, max, true); extra {
+					continue
+				}
+			}
+			if isAuxRowGrowthBank(b.File) {
+				if _, extra := planAuxDialogueRecord(b.File, l.Original, l.Text, max, true); extra {
 					continue
 				}
 			}

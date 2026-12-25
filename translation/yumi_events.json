@@ -154,7 +154,7 @@
         {
           "offset": "0x5ac",
           "original": "ゆ、{G}のお弁当なら\nいつでも大歓迎だよ。",
-          "text": "Y-your lunch, {G},\nis always welcome."
+          "text": "A lunch made by you\nis always welcome,\n{G}."
         },
         {
           "offset": "0x5d4",
@@ -424,12 +424,12 @@
         {
           "offset": "0x1780",
           "original": "{G}可愛いから、\n兄妹にみえるかもね。",
-          "text": "You're so cute, {G},\nwe'd look like siblings."
+          "text": "You're so cute,\nwe'd look like siblings,\n{G}."
         },
         {
           "offset": "0x17a4",
           "original": "優美って、\n子供っぽいですか？\nそんなのヤダな。",
-          "text": "Is Yumi\nchildish?\nI don't want that."
+          "text": "Is Yumi childish?\nI don't\nwant that."
         },
         {
           "offset": "0x17d4",

@@ -29,7 +29,7 @@
         {
           "offset": "0xa0",
           "original": "い、いえ、大丈夫です。\nそれに、\n迷惑がかかりますし…。",
-          "text": "N-no, I'm all right.\nBesides,\nI'd only be a bother..."
+          "text": "N-no, I'm all right.\nBesides, I'd only\nbe a bother..."
         },
         {
           "offset": "0xd8",
@@ -74,7 +74,7 @@
         {
           "offset": "0x220",
           "original": "{G}みたいに\n可愛い娘なら、\nいつでも手伝っちゃうよ。",
-          "text": "You're so cute, {G},\nI'd help you out\nanytime."
+          "text": "For a girl as cute\nas you,\nI'd help out anytime,\n{G}."
         },
         {
           "offset": "0x26c",

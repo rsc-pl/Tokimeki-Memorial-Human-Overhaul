@@ -1032,7 +1032,7 @@
         {
           "offset": "0x1a08",
           "original": "キーボードには慣れた？",
-          "text": "Used to the keyboard?"
+          "text": "Have you gotten used\nto the keyboard?"
         },
         {
           "offset": "0x1a20",
@@ -1377,7 +1377,7 @@
         {
           "offset": "0x25b0",
           "original": "できれば、\n{G}に手伝って…。",
-          "text": "If possible,\n{G}, could you help?"
+          "text": "If possible,\ncould you help me,\n{G}?"
         },
         {
           "offset": "0x25cc",
@@ -1632,7 +1632,7 @@
         {
           "offset": "0x4f50",
           "original": "私、片桐彩子。よろしくね。",
-          "text": "I'm Katagiri Ayako. Hi!"
+          "text": "I'm Katagiri Ayako.\nNice to meet you!"
         },
         {
           "offset": "0x4f6c",
@@ -2952,7 +2952,7 @@
         {
           "offset": "0x7db0",
           "original": "あっ、{G}。\n俺の噂の事聞いた？",
-          "text": "Oh, {G},\nheard the rumor about me?"
+          "text": "Oh, {G}.\nDid you hear\nthe rumor about me?"
         },
         {
           "offset": "0x7dd0",
@@ -2992,7 +2992,7 @@
         {
           "offset": "0xa168",
           "original": "これで、今日の練習は\nなしだな。\nでも、苦しいぜ…。",
-          "text": "So much for practice\ntoday.\nUgh, it hurts..."
+          "text": "So much for\npractice today.\nUgh, it hurts..."
         },
         {
           "offset": "0xa1ac",
@@ -3107,7 +3107,7 @@
         {
           "offset": "0xa5b4",
           "original": "文芸部はどうですか？",
-          "text": "How's the Lit Club?"
+          "text": "How's Literature Club?"
         },
         {
           "offset": "0xa5cc",
@@ -3137,7 +3137,7 @@
         {
           "offset": "0xa6e8",
           "original": "どうですか？\n文芸部は。",
-          "text": "How's your\nLit Club?"
+          "text": "How's the\nLiterature Club?"
         },
         {
           "offset": "0xa700",
@@ -3602,7 +3602,7 @@
         {
           "offset": "0xb850",
           "original": "とても素晴らしい\n作品でした。\nもう、感動しちゃって…。",
-          "text": "It was a wonderful\nstory.\nIt really moved me..."
+          "text": "It was a\nwonderful story.\nIt really moved me..."
         },
         {
           "offset": "0xb888",
@@ -5157,7 +5157,7 @@
         {
           "offset": "0x12804",
           "original": "これで、今日の練習は\nなしだな。\nでも、苦しいぜ…。",
-          "text": "So much for practice\ntoday.\nUgh, it hurts..."
+          "text": "So much for\npractice today.\nUgh, it hurts..."
         },
         {
           "offset": "0x12848",
@@ -5782,7 +5782,7 @@
         {
           "offset": "0x13cc4",
           "original": "{G}尊敬するよ。\nやっぱり、すごいよ。",
-          "text": "{G}, I admire you.\nYou're amazing."
+          "text": "I really admire you.\nYou're truly amazing,\n{G}."
         },
         {
           "offset": "0x13ce8",
@@ -5877,7 +5877,7 @@
         {
           "offset": "0x14004",
           "original": "{G}と一緒だったら、\n考えてもいいなぁ。",
-          "text": "If {G} came too,\nI'd think about it."
+          "text": "If you came with me,\nI'd think about it,\n{G}."
         },
         {
           "offset": "0x1402c",
@@ -6012,7 +6012,7 @@
         {
           "offset": "0x1594c",
           "original": "これで、今日の練習は\nなしだな。\nでも、苦しいぜ…。",
-          "text": "So much for practice\ntoday.\nUgh, it hurts..."
+          "text": "So much for\npractice today.\nUgh, it hurts..."
         },
         {
           "offset": "0x1598c",
@@ -6542,7 +6542,7 @@
         {
           "offset": "0x16b0c",
           "original": "甲子園に行けるといいね。",
-          "text": "Hope you make Koshien."
+          "text": "I hope you make it\nto Koshien."
         },
         {
           "offset": "0x16b28",
@@ -8234,7 +8234,7 @@
         {
           "offset": "0xd8",
           "original": "これで、今日の練習は\nなしだな。\nでも、苦しいぜ…。",
-          "text": "So much for practice\ntoday.\nUgh, it hurts..."
+          "text": "So much for\npractice today.\nUgh, it hurts..."
         },
         {
           "offset": "0x11c",
@@ -8259,7 +8259,7 @@
         {
           "offset": "0x1a0",
           "original": "文芸部に入ったのは\nいいけど、文を書くのって、\nなかなか難しくてね。",
-          "text": "I joined the Lit Club,\nbut writing is\npretty hard."
+          "text": "I joined Literature Club,\nbut writing is\npretty hard."
         },
         {
           "offset": "0x1e4",
@@ -8294,7 +8294,7 @@
         {
           "offset": "0x304",
           "original": "文芸部に入ったのは\nいいけど、文を書くのって、\nなかなか難しくてね。",
-          "text": "I joined the Lit Club,\nbut writing is\npretty hard."
+          "text": "I joined Literature Club,\nbut writing is\npretty hard."
         },
         {
           "offset": "0x348",
@@ -8329,7 +8329,7 @@
         {
           "offset": "0x444",
           "original": "文芸部に入ったのは\nいいけど、文を書くのって、\nなかなか難しくてね。",
-          "text": "I joined the Lit Club,\nbut writing is\npretty hard."
+          "text": "I joined Literature Club,\nbut writing is\npretty hard."
         },
         {
           "offset": "0x488",
@@ -9984,7 +9984,7 @@
         {
           "offset": "0x4008",
           "original": "そんな弱気なこと言ってたら\n駄目だと思うな。",
-          "text": "You shouldn't\ntalk like that."
+          "text": "You shouldn't talk so\nnegatively like that."
         },
         {
           "offset": "0x4034",
@@ -14009,7 +14009,7 @@
         {
           "offset": "0xc900",
           "original": "できるといいね。\nううん、\nきっとできるわ…。",
-          "text": "I hope you do.\nNo,\nI'm sure you will..."
+          "text": "I hope you do.\nNo, I'm sure\nyou will..."
         },
         {
           "offset": "0xc930",

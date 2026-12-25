@@ -459,7 +459,7 @@
         {
           "offset": "0x18d4",
           "original": "あなたも暇ね。\n{P}。",
-          "text": "You have nothing\nbetter to do, {P}."
+          "text": "You have nothing\nbetter to do,\n{P}."
         },
         {
           "offset": "0x18ec",

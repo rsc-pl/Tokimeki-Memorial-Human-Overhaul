@@ -544,7 +544,7 @@
         {
           "offset": "0x2404",
           "original": "はい、{G}にあげるよ。",
-          "text": "Here, for you, {G}."
+          "text": "Here, this is for you,\n{G}."
         },
         {
           "offset": "0x241c",
@@ -984,12 +984,12 @@
         {
           "offset": "0x4364",
           "original": "今、マイクロチップの\n研究をしているらしい\nということを聞き出した。",
-          "text": "Found out she's\nresearching\nmicrochips these days."
+          "text": "Found out she's\nresearching microchips\nthese days."
         },
         {
           "offset": "0x43a8",
           "original": "今、超人工知能の\n研究をしているらしい\nということを聞き出した。",
-          "text": "Found out she's\nresearching\nsuper AI these days."
+          "text": "Found out she's\nresearching super AI\nthese days."
         },
         {
           "offset": "0x43e8",

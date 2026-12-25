@@ -494,7 +494,7 @@
         {
           "offset": "0x1a04",
           "original": "な、何も…。\nそ、そんな事よりも、\n少し休みたいな。",
-          "text": "N-nothing...\nA-anyway,\nI'd like to rest a bit."
+          "text": "N-nothing...\nA-anyway, I'd like\nto rest a bit."
         },
         {
           "offset": "0x1a38",
@@ -749,7 +749,7 @@
         {
           "offset": "0x29cc",
           "original": "に、{G}大丈夫？",
-          "text": "Hey, {G}, you okay?"
+          "text": "Hey, are you okay,\n{G}?"
         },
         {
           "offset": "0x29dc",

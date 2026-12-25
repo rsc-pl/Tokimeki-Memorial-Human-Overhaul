@@ -229,7 +229,7 @@
         {
           "offset": "0x5dc",
           "original": "{G}の応援があれば、\n大丈夫だよ。",
-          "text": "With you, {G},\nI'll be fine."
+          "text": "With you cheering me on,\nI'll be just fine,\n{G}."
         },
         {
           "offset": "0x5fc",
@@ -699,7 +699,7 @@
         {
           "offset": "0x1298",
           "original": "{G}が来てたから、\n頑張ったんだけど…",
-          "text": "You came, {G},\nso I tried hard, but..."
+          "text": "I tried really hard\nsince you came,\n{G}..."
         },
         {
           "offset": "0x12bc",
