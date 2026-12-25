@@ -389,7 +389,7 @@
         {
           "offset": "0x1698",
           "original": "ゆ、{G}。\nそんなに急がなくても、\nボートは逃げないよ。",
-          "text": "Y-{G}.\nNo need to rush,\nthe boats won't run off."
+          "text": "W-wait, {G}.\nNo need to rush,\nthe boats won't run off."
         },
         {
           "offset": "0x16d4",
@@ -424,7 +424,7 @@
         {
           "offset": "0x1780",
           "original": "{G}可愛いから、\n兄妹にみえるかもね。",
-          "text": "Cute, {G}.\nWe'd look like siblings."
+          "text": "You're so cute, {G},\nwe'd look like siblings."
         },
         {
           "offset": "0x17a4",
@@ -599,7 +599,7 @@
         {
           "offset": "0x22b4",
           "original": "ゆ、{G}。\n大丈夫だからね。\nだから、泣かないでね。",
-          "text": "Y-{G}.\nIt's okay, really.\nSo don't cry, okay?"
+          "text": "H-hey, {G}.\nIt's okay, really.\nSo don't cry, okay?"
         },
         {
           "offset": "0x22e4",

@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -19,7 +19,7 @@
         {
           "offset": "0x50",
           "original": "ひ、{G}。\n頭でも打ったの？",
-          "text": "Y-Y-{G}.\nDid you hit your head?"
+          "text": "W-wait, {G}.\nDid you hit your head?"
         },
         {
           "offset": "0x6c",
@@ -209,7 +209,7 @@
         {
           "offset": "0x808",
           "original": "ひ、{G}。\n頭でも打ったの？",
-          "text": "Y-Y-{G}.\nDid you hit your head?"
+          "text": "W-wait, {G}.\nDid you hit your head?"
         },
         {
           "offset": "0x824",
@@ -269,7 +269,7 @@
         {
           "offset": "0xa3c",
           "original": "俺達が書いた作文だよ。",
-          "text": "Essays we wrote."
+          "text": "They're essays\nthat we wrote."
         },
         {
           "offset": "0xa54",
@@ -954,7 +954,7 @@
         {
           "offset": "0x210c",
           "original": "じゃあ、{G}は\nボーイフレンドとか\n欲しくないの？",
-          "text": "Then, {G}\ndon't you want\na boyfriend or anything?"
+          "text": "Then, {G},\ndon't you want\na boyfriend or anything?"
         },
         {
           "offset": "0x213c",
@@ -1024,7 +1024,7 @@
         {
           "offset": "0x2318",
           "original": "{G}には、\nロマンってものが無いね。",
-          "text": "Unromantic, {G}\nthat's what you are."
+          "text": "You've got no sense\nof romance at all,\n{G}."
         },
         {
           "offset": "0x233c",
@@ -1264,7 +1264,7 @@
         {
           "offset": "0x2a6c",
           "original": "あっ、{G}。\n{G}の作った機械、\n調子いいよ。",
-          "text": "Oh, hi, {G}.\nYour machine, {G}\nis working well."
+          "text": "Oh, hi, {G}.\nYour machine, {G},\nis working well."
         },
         {
           "offset": "0x2a94",
@@ -1299,7 +1299,7 @@
         {
           "offset": "0x2b84",
           "original": "ねぇ、あの機械って何？",
-          "text": "Hey, what machine?"
+          "text": "Hey, what is\nthat machine?"
         },
         {
           "offset": "0x2b9c",
@@ -1449,7 +1449,7 @@
         {
           "offset": "0x3078",
           "original": "ねぇ、あの機械って何？",
-          "text": "Hey, what machine?"
+          "text": "Hey, what is\nthat machine?"
         },
         {
           "offset": "0x3090",
@@ -2234,7 +2234,7 @@
         {
           "offset": "0x4978",
           "original": "あっ、{G}。\n{G}の作った\nプログラムってさ…。",
-          "text": "Oh, hi, {G}.\nYour program, {G}\nthe one you wrote..."
+          "text": "Oh, hi, {G}.\nYour program, {G},\nthe one you wrote..."
         },
         {
           "offset": "0x49a4",
@@ -2294,7 +2294,7 @@
         {
           "offset": "0x4b44",
           "original": "私がそう決めるからよ。",
-          "text": "Because I'll decide so."
+          "text": "Because I'm the one\nwho decides that."
         },
         {
           "offset": "0x4b5c",
@@ -2634,7 +2634,7 @@
         {
           "offset": "0x56cc",
           "original": "どうして、俺が{G}の\n肖像画を…。",
-          "text": "Why should I, {G}\npaint your portrait...?"
+          "text": "Why do I have to\npaint your portrait,\n{G}...?"
         },
         {
           "offset": "0x56ec",
@@ -2714,7 +2714,7 @@
         {
           "offset": "0x5998",
           "original": "合格ラインって、何？",
-          "text": "Pass what?"
+          "text": "What am I trying\nto pass?"
         },
         {
           "offset": "0x59b0",
@@ -2859,7 +2859,7 @@
         {
           "offset": "0x5ec4",
           "original": "{G}て、\n電脳部だったんだ。",
-          "text": "{G}, you're\nin Computer Club"
+          "text": "{G}, you're\nin Computer Club."
         },
         {
           "offset": "0x5ee0",
@@ -3079,7 +3079,7 @@
         {
           "offset": "0x652c",
           "original": "いけない、\n見つかった。",
-          "text": "Oh no!\nShe spotted me."
+          "text": "Oh no!\nI've been spotted."
         },
         {
           "offset": "0x6544",
@@ -3451,7 +3451,7 @@
         {
           "offset": "0x28",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x4c",
@@ -4101,7 +4101,7 @@
         {
           "offset": "0x1788",
           "original": "文句言わずに、\nコンピュータを\n貸しなさい。",
-          "text": "Don't argue.\nHand over the\ncomputer."
+          "text": "Don't argue.\nHand over\nthe computer."
         },
         {
           "offset": "0x17b4",
@@ -4231,7 +4231,7 @@
         {
           "offset": "0x1b38",
           "original": "そりゃ、俺と{G}の\n相性がいいからでしょう。",
-          "text": "Well, {G}, we\nmake a good match."
+          "text": "Well, that's because\nwe make a great match,\n{G}."
         },
         {
           "offset": "0x1b64",
@@ -4361,7 +4361,7 @@
         {
           "offset": "0x1fb4",
           "original": "‥‥‥‥。\nはぁ、そうですか。",
-          "text": "......\nOh, is that so."
+          "text": "......\nOh, is that so?"
         },
         {
           "offset": "0x1fd4",
@@ -4416,7 +4416,7 @@
         {
           "offset": "0x2188",
           "original": "そ、そう。\n{G}にそう言われると、\n自信つくなぁ。",
-          "text": "R-really?\nFrom you, {G}\nthat's encouraging."
+          "text": "R-really?\nFrom you, {G},\nthat's encouraging."
         },
         {
           "offset": "0x21b8",
@@ -4446,7 +4446,7 @@
         {
           "offset": "0x2288",
           "original": "本当に、悪いわよ。\n見てるだけならいいわよ。",
-          "text": "I'm no good at it.\nI'll just watch."
+          "text": "You SHOULD be sorry.\nI'll just watch."
         },
         {
           "offset": "0x22b4",
@@ -4461,7 +4461,7 @@
         {
           "offset": "0x2320",
           "original": "そ、そう。\n{G}にそう言われると、\n自信つくなぁ。",
-          "text": "R-really?\nFrom you, {G}\nthat's encouraging."
+          "text": "R-really?\nFrom you, {G},\nthat's encouraging."
         },
         {
           "offset": "0x2350",
@@ -4641,7 +4641,7 @@
         {
           "offset": "0x29a8",
           "original": "{G}…。\n君って一体…。",
-          "text": "{G}\nWhat are you...?"
+          "text": "{G}...\nWhat are you...?"
         },
         {
           "offset": "0x29c0",
@@ -4656,7 +4656,7 @@
         {
           "offset": "0x2a18",
           "original": "{G}…。\n君って一体…。",
-          "text": "{G}\nWhat are you...?"
+          "text": "{G}...\nWhat are you...?"
         },
         {
           "offset": "0x2a30",
@@ -4671,7 +4671,7 @@
         {
           "offset": "0x2a90",
           "original": "{G}…。\n君って一体…。",
-          "text": "{G}\nWhat are you...?"
+          "text": "{G}...\nWhat are you...?"
         },
         {
           "offset": "0x2ab0",
@@ -4763,7 +4763,7 @@
         {
           "offset": "0x19c",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x1c0",
@@ -4803,7 +4803,7 @@
         {
           "offset": "0x2f0",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x310",
@@ -4843,7 +4843,7 @@
         {
           "offset": "0x434",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x458",
@@ -4900,7 +4900,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -4985,7 +4985,7 @@
         {
           "offset": "0x268",
           "original": "{G}がいないなぁ。\nショーでも見ていくかな。",
-          "text": "I don't see {G}\nMaybe I'll watch the show."
+          "text": "I don't see {G}.\nMaybe I'll watch the show."
         },
         {
           "offset": "0x298",
@@ -5160,7 +5160,7 @@
         {
           "offset": "0x884",
           "original": "{G}がいないなぁ。\nショーでも見ていくかな。",
-          "text": "I don't see {G}\nMaybe I'll watch the show."
+          "text": "I don't see {G}.\nMaybe I'll watch the show."
         },
         {
           "offset": "0x8b4",
@@ -5180,7 +5180,7 @@
         {
           "offset": "0x928",
           "original": "{G}の\nレーザーを使えば？",
-          "text": "{G}\nWith your laser?"
+          "text": "{G},\nwith your laser?"
         },
         {
           "offset": "0x940",
@@ -5340,7 +5340,7 @@
         {
           "offset": "0xe0c",
           "original": "{G}がいないなぁ。\nショーでも見ていくかな。",
-          "text": "I don't see {G}\nMaybe I'll watch the show."
+          "text": "I don't see {G}.\nMaybe I'll watch the show."
         },
         {
           "offset": "0xe3c",

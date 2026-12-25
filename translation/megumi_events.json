@@ -534,7 +534,7 @@
         {
           "offset": "0x1dec",
           "original": "み、{G}？\nどうしたの？",
-          "text": "M-{G}?\nWhat's wrong?"
+          "text": "H-hey, {G}?\nWhat's wrong?"
         },
         {
           "offset": "0x1e04",
@@ -674,7 +674,7 @@
         {
           "offset": "0x25f8",
           "original": "み、{G}？",
-          "text": "M-{G}?"
+          "text": "W-wait, {G}?"
         }
       ]
     }

@@ -69,7 +69,7 @@
         {
           "offset": "0x24",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x3c",
@@ -139,7 +139,7 @@
         {
           "offset": "0x1dc",
           "original": "{F}だよ。\n君は？",
-          "text": "I'm {F}\nAnd you?"
+          "text": "I'm {F}.\nAnd you?"
         },
         {
           "offset": "0x1ec",
@@ -164,7 +164,7 @@
         {
           "offset": "0x57c",
           "original": "あっ、{P}。\nあなたも\n招待されてたのね。",
-          "text": "Oh, {P}\nSo you were\ninvited too."
+          "text": "Oh, {P}.\nSo you were\ninvited too."
         },
         {
           "offset": "0x5a4",
@@ -174,7 +174,7 @@
         {
           "offset": "0x5b8",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x5dc",
@@ -284,7 +284,7 @@
         {
           "offset": "0xb58",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0xb70",
@@ -319,7 +319,7 @@
         {
           "offset": "0xc44",
           "original": "あなた{P}ね。",
-          "text": "You must be {P}"
+          "text": "You must be {P}."
         },
         {
           "offset": "0xc50",
@@ -374,7 +374,7 @@
         {
           "offset": "0xdec",
           "original": "{G}か…。\n何だか怖い娘だな…。",
-          "text": "So that's {G}\nShe's kinda scary..."
+          "text": "So that's {G}...\nShe's kinda scary..."
         },
         {
           "offset": "0x10f4",
@@ -389,7 +389,7 @@
         {
           "offset": "0x1134",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x114c",
@@ -489,7 +489,7 @@
         {
           "offset": "0x170c",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x1724",
@@ -554,7 +554,7 @@
         {
           "offset": "0x18f0",
           "original": "あっ、{F}です。",
-          "text": "Oh, I'm {F}"
+          "text": "Oh, I'm {F}."
         },
         {
           "offset": "0x1900",
@@ -584,7 +584,7 @@
         {
           "offset": "0x1c90",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x1ca8",
@@ -664,12 +664,12 @@
         {
           "offset": "0x1f20",
           "original": "あっ、俺、{F}。\nそれじゃ、{G}。\n無理しちゃ駄目だよ。",
-          "text": "Oh, I'm {F}\nWell, {G}\ndon't push yourself."
+          "text": "Oh, I'm {F}.\nWell, {G},\ndon't push yourself."
         },
         {
           "offset": "0x1f54",
           "original": "本当に、\nありがとうございました。\n{P}。",
-          "text": "Really,\nthank you so much,\n{P}"
+          "text": "Really,\nthank you so much,\n{P}."
         },
         {
           "offset": "0x225c",
@@ -684,7 +684,7 @@
         {
           "offset": "0x2298",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x22b0",
@@ -699,7 +699,7 @@
         {
           "offset": "0x2318",
           "original": "あっ、{G}だ。",
-          "text": "There's {G}"
+          "text": "There's {G}."
         },
         {
           "offset": "0x2324",
@@ -784,7 +784,7 @@
         {
           "offset": "0x261c",
           "original": "俺の名前は\n{F}。\n君は？",
-          "text": "My name's\n{F}\nAnd you?"
+          "text": "My name's\n{F}.\nAnd you?"
         },
         {
           "offset": "0x2634",
@@ -809,7 +809,7 @@
         {
           "offset": "0x2a24",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x2a3c",
@@ -834,7 +834,7 @@
         {
           "offset": "0x2abc",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x2ad4",
@@ -919,7 +919,7 @@
         {
           "offset": "0x2d00",
           "original": "俺、{F}。\nよろしく。",
-          "text": "I'm {F}\nNice to meet you."
+          "text": "I'm {F}.\nNice to meet you."
         },
         {
           "offset": "0x2d14",
@@ -939,7 +939,7 @@
         {
           "offset": "0x2d98",
           "original": "あ、ありがとう。\n{G}。",
-          "text": "Th-thanks,\n{G}"
+          "text": "Th-thanks,\n{G}."
         },
         {
           "offset": "0x2de8",
@@ -959,7 +959,7 @@
         {
           "offset": "0x32ac",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x32c4",
@@ -1009,7 +1009,7 @@
         {
           "offset": "0x3438",
           "original": "{G}か…。\n何の用だったんだろう？\nでも、結構可愛かったな。",
-          "text": "So that's {G}\nWhat did she want?\nBut she was pretty cute."
+          "text": "So that's {G}...\nWhat did she want?\nBut she was pretty cute."
         },
         {
           "offset": "0x3478",
@@ -1029,7 +1029,7 @@
         {
           "offset": "0x34c0",
           "original": "はぁ？\n俺は{F}。",
-          "text": "Huh?\nI'm {F}"
+          "text": "Huh?\nI'm {F}."
         },
         {
           "offset": "0x34d0",
@@ -1069,17 +1069,17 @@
         {
           "offset": "0x3630",
           "original": "あっ、{G}。\nもっと、お話を…。\n行っちゃったよ。",
-          "text": "Oh, {G}\nI wanted to talk more...\nShe's gone."
+          "text": "Oh, {G}!\nI wanted to talk more...\nShe's gone."
         },
         {
           "offset": "0x3660",
           "original": "{G}か…。\nどうして、俺なんかに\nプレゼントくれるんだ？",
-          "text": "So that's {G}\nWhy would she give\na guy like me a present?"
+          "text": "So that's {G}...\nWhy would she give\na guy like me a present?"
         },
         {
           "offset": "0x3a3c",
           "original": "あっ、{P}。",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x3a48",
@@ -1094,7 +1094,7 @@
         {
           "offset": "0x3a70",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x3a88",
@@ -1184,7 +1184,7 @@
         {
           "offset": "0x3d40",
           "original": "{G}か…。\n野球部に入っても\nいいかな？",
-          "text": "So that's {G}\nMaybe I could join\nthe baseball team?"
+          "text": "So that's {G}...\nMaybe I could join\nthe baseball team?"
         },
         {
           "offset": "0x3d68",
@@ -1244,7 +1244,7 @@
         {
           "offset": "0x3f2c",
           "original": "{G}か…。\nサッカー部に\n入ってもいいかな？",
-          "text": "So that's {G}\nMaybe I could\njoin that soccer team?"
+          "text": "So that's {G}...\nMaybe I could\njoin that soccer team?"
         },
         {
           "offset": "0x43ec",
@@ -1309,7 +1309,7 @@
         {
           "offset": "0x4714",
           "original": "紐緒さんのプレゼントだ！\nノート型スーパーコンピュータ！\n使えるかなぁ…",
-          "text": "A present from Himoo-san!\nA laptop supercomputer!\nCan I even use it..."
+          "text": "A present from Himoo-san!\nA laptop supercomputer!\nCan I even use it...?"
         },
         {
           "offset": "0x475c",
@@ -1744,7 +1744,7 @@
         {
           "offset": "0x69dc",
           "original": "しばらく{G}と話し込んだ",
-          "text": "Talked to {G}"
+          "text": "Talked to {G}."
         },
         {
           "offset": "0x69f4",
@@ -1769,17 +1769,17 @@
         {
           "offset": "0x6bd4",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x6bdc",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x6be4",
           "original": "俺、{F}",
-          "text": "I'm {F}"
+          "text": "I'm {F}."
         },
         {
           "offset": "0x6bec",
@@ -1794,17 +1794,17 @@
         {
           "offset": "0x6bfc",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x6c04",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x6c0c",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x6c14",
@@ -1819,27 +1819,27 @@
         {
           "offset": "0x6c24",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x6c2c",
           "original": "俺、{F}。",
-          "text": "I'm {F}"
+          "text": "I'm {F}."
         },
         {
           "offset": "0x6c34",
           "original": "俺、{F}。",
-          "text": "I'm {F}"
+          "text": "I'm {F}."
         },
         {
           "offset": "0x6c3c",
           "original": "俺、{F}。",
-          "text": "I'm {F}"
+          "text": "I'm {F}."
         },
         {
           "offset": "0x6c48",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         }
       ]
     }

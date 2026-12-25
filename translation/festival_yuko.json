@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -1809,7 +1809,7 @@
         {
           "offset": "0x3d78",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x3d94",
@@ -1849,7 +1849,7 @@
         {
           "offset": "0x3ec0",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x3edc",
@@ -2084,7 +2084,7 @@
         {
           "offset": "0x4680",
           "original": "あ、油絵ばっかりだね…。",
-          "text": "All oil paintings..."
+          "text": "Oh, it's all\noil paintings..."
         },
         {
           "offset": "0x469c",
@@ -2099,7 +2099,7 @@
         {
           "offset": "0x46e8",
           "original": "油絵も、あんまり\n変わんないと\n思うけどな…。",
-          "text": "I don't think\noils are that\ndifferent..."
+          "text": "I don't think\noils are\nthat different..."
         },
         {
           "offset": "0x4718",
@@ -2164,7 +2164,7 @@
         {
           "offset": "0x48e4",
           "original": "油絵も、あんまり\n変わんないと\n思うけどな…。",
-          "text": "I don't think\noils are that\ndifferent..."
+          "text": "I don't think\noils are\nthat different..."
         },
         {
           "offset": "0x4914",
@@ -2781,7 +2781,7 @@
         {
           "offset": "0x148",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x160",
@@ -2811,7 +2811,7 @@
         {
           "offset": "0x20c",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x224",
@@ -2831,7 +2831,7 @@
         {
           "offset": "0x29c",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x2b4",
@@ -2851,7 +2851,7 @@
         {
           "offset": "0x320",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x338",
@@ -2918,7 +2918,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は終了した。",
-          "text": "With that, the\nfestival was over."
+          "text": "With that, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -2938,7 +2938,7 @@
         {
           "offset": "0xa8",
           "original": "‥‥‥‥。\nここ…、見るの？",
-          "text": "......\nWe're seeing...this?"
+          "text": "......\nWe're seeing... this?"
         },
         {
           "offset": "0xc4",
@@ -3063,7 +3063,7 @@
         {
           "offset": "0x4d0",
           "original": "‥‥‥‥。\nここ…、見るの？",
-          "text": "......\nWe're seeing...this?"
+          "text": "......\nWe're seeing... this?"
         },
         {
           "offset": "0x4ec",
@@ -4443,7 +4443,7 @@
         {
           "offset": "0x30d8",
           "original": "似てないっていうか、\n下手だったから\nやめちゃったよ。",
-          "text": "It didn't look like me.\nThey were bad,\nso I quit."
+          "text": "It didn't look like me.\nThe artist was bad,\nso I quit."
         },
         {
           "offset": "0x3110",
@@ -4528,7 +4528,7 @@
         {
           "offset": "0x33b0",
           "original": "えっ、中で何やってるの？",
-          "text": "Huh, what's inside?"
+          "text": "Huh? What's going on\nin there?"
         },
         {
           "offset": "0x33cc",
@@ -4668,7 +4668,7 @@
         {
           "offset": "0x3908",
           "original": "‥‥‥‥。\nここ…、見るの？",
-          "text": "......\nWe're seeing...this?"
+          "text": "......\nWe're seeing... this?"
         },
         {
           "offset": "0x3924",
@@ -4683,7 +4683,7 @@
         {
           "offset": "0x396c",
           "original": "油絵嫌いなの？。",
-          "text": "Don't like oils?"
+          "text": "Don't you like\noil paintings?"
         },
         {
           "offset": "0x3980",
@@ -4938,7 +4938,7 @@
         {
           "offset": "0x416c",
           "original": "最初のとこ聴いたとき、\nはまったって\n思っちゃったけどね。",
-          "text": "When it first started,\nI thought I'd be\nhooked on it."
+          "text": "When it first started,\nI thought I'd walked\ninto a trap, though."
         },
         {
           "offset": "0x41a8",
@@ -4983,7 +4983,7 @@
         {
           "offset": "0x430c",
           "original": "超はまりぃ。\n古臭くて、もう聴かなくても\nいいって感じ。",
-          "text": "I'm SO into it.\nIt's so dated,\nI've heard enough."
+          "text": "Ugh, what a bust.\nIt's so dated,\nI've heard enough."
         },
         {
           "offset": "0x4344",
@@ -5008,7 +5008,7 @@
         {
           "offset": "0x4400",
           "original": "そんな事よりも、\n他の所行こうよ。",
-          "text": "Never mind that,\nlet's go somewhere."
+          "text": "Never mind that,\nlet's go somewhere else."
         }
       ]
     }

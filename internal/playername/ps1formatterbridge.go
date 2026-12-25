@@ -140,8 +140,13 @@ func buildPS1FormatterBridge(origin, safeSingleRomanizer uint32, fourRoutes bool
 	address(4, PS1FormatterSource)
 	add(5, 29, 0x20)
 	add(6, 0, 60)
-	add(7, 0, 3) // 1..3 kana, suffix selector=none
-	jal(safeSingleRomanizer)
+	if fourRoutes {
+		e(0x0c000000 | ((safeSingleRomanizer >> 2) & 0x03ffffff))
+		add(7, 0, 3) // delay slot: 1..3 kana, suffix selector=none
+	} else {
+		add(7, 0, 3) // 1..3 kana, suffix selector=none
+		jal(safeSingleRomanizer)
+	}
 	// Result is the complete pair-font string plus NUL. For odd Latin
 	// lengths the existing pair's final padding already represents the
 	// retail space; for even lengths append an entire (space,space) pair.
@@ -171,6 +176,8 @@ func buildPS1FormatterBridge(origin, safeSingleRomanizer uint32, fourRoutes bool
 		e(rType(8, 2, 8, 0, 0x23)) // subu t0,t0,v0
 		e(rType(0, 8, 8, 2, 0))    // sll t0,t0,2
 		addu(16, 16, 8)            // adjusted original x, preserved in s0
+		add(8, 2, -1)              // romanized pair-font byte length (v0 - 1)
+		e(iType(41, 29, 8, 0x346)) // sh t0,0x346(sp) -> caller sp+0x286
 	}
 	add(19, 29, 0x20)
 	b.label("queue")
@@ -178,8 +185,13 @@ func buildPS1FormatterBridge(origin, safeSingleRomanizer uint32, fourRoutes bool
 	mov(5, 17)
 	mov(6, 18)
 	mov(7, 19)
-	sw(20, 29, 0x10)
-	jal(0x8004e788)
+	if fourRoutes {
+		e(0x0c000000 | ((0x8004e788 >> 2) & 0x03ffffff))
+		sw(20, 29, 0x10) // delay slot: outgoing arg5
+	} else {
+		sw(20, 29, 0x10)
+		jal(0x8004e788)
+	}
 	// Restore RA before independent callee-saved loads (R3000A).
 	lw(31, 29, 0xa0)
 	for i := uint32(16); i <= 21; i++ {

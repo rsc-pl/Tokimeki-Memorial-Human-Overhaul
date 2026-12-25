@@ -1639,7 +1639,7 @@
         {
           "offset": "0x5aac",
           "original": "‥‥‥。何？",
-          "text": "......What?"
+          "text": "...... What?"
         },
         {
           "offset": "0x5abc",
@@ -2489,7 +2489,7 @@
         {
           "offset": "0x936c",
           "original": "‥‥はい？",
-          "text": "....Yes?"
+          "text": ".... Yes?"
         },
         {
           "offset": "0x9378",
@@ -3954,7 +3954,7 @@
         {
           "offset": "0xfa54",
           "original": "{P}…。\n今日は…、\n一人で…行くの？",
-          "text": "{P}...\nToday...\nare you going...alone?"
+          "text": "{P}...\nToday...\nare you going... alone?"
         },
         {
           "offset": "0xfa78",
@@ -4304,7 +4304,7 @@
         {
           "offset": "0x104c0",
           "original": "そうですね。\nもっと\n勇気をださなきゃ…。",
-          "text": "You're right.\nI need to be\nbraver..."
+          "text": "You're right.\nI need to\nbe braver..."
         },
         {
           "offset": "0x104ec",
@@ -5369,7 +5369,7 @@
         {
           "offset": "0x15174",
           "original": "はぁ…。\n行こうぜ。",
-          "text": "Sigh...\nLet's go."
+          "text": "Ugh...\nLet's go."
         },
         {
           "offset": "0x15188",
@@ -5594,7 +5594,7 @@
         {
           "offset": "0x15964",
           "original": "あーあ、{S}まで行って、\n{Y}とツーショットじゃ\n悲しいよな…。",
-          "text": "To {S},\na pic with {Y}...\nHow depressing."
+          "text": "Go to {S}\nfor a pic with {Y}...\nHow depressing."
         },
         {
           "offset": "0x16410",

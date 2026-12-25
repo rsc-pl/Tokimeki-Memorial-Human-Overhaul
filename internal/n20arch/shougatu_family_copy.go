@@ -171,16 +171,21 @@ func buildChristmasFieldPrepModule(base OverlayFieldPrepModule) (OverlayFieldPre
 	if base.BodyLen != 3584 || base.ShimBytes != 1068 || base.VerifierBytes != 184 {
 		return base, fmt.Errorf("Christmas field preparation geometry")
 	}
-	shim, err := buildFieldPrepShimVariant(OLBodyBase, base.ShimBodyRAM, base.FamilyDst, base.GivenDst, base.SlotBytes, true, true)
+	shim, err := buildFieldPrepShimWithOrder(OLBodyBase, base.ShimBodyRAM, base.FamilyDst, base.GivenDst, base.SlotBytes, true, true, true)
 	if err != nil {
 		return base, err
 	}
-	if len(shim) != 1044 {
+	if len(shim) != 1028 {
 		return base, fmt.Errorf("Christmas compact shim geometry")
 	}
 	m := base
 	m.Body = append(bytes.Clone(base.Body[:base.ShimBodyRAM-OLBodyBase]), shim...)
-	for len(m.Body)%16 != 0 {
+	// Preserve the established secondary adapter entry and its caller.
+	const prefixBytes = 3568
+	if len(m.Body) > prefixBytes {
+		return m, fmt.Errorf("Christmas compact prefix extent")
+	}
+	for len(m.Body) < prefixBytes {
 		m.Body = append(m.Body, 0)
 	}
 	m.Guard = bytes.Clone(base.Guard)

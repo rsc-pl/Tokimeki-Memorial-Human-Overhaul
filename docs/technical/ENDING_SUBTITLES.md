@@ -6,7 +6,7 @@ The game already has a native text system for the voiced dialogue in its endings
 
 `CDROM/SERIFU/ENDING.BIN` contains the ending dialogue and associated tables. The overlay `CDROM/EXEDIR/ENDING.EXN` initializes the text, control and audio table roots. The original initializer at `0x80132000` assigns 51 roots (three for each of 17 sections). The sections contain 27 segments in total. The decoded tables identify 410 distinct text offsets, of which 278 have a nonzero first word in their associated audio descriptor. A descriptor association establishes how the game selects an audio resource; it is not a transcription of the recording.
 
-The native dispatcher selects a text row, reads its control and uses the corresponding audio descriptor. Several voiced controls call the resident text parser at `0x80081190` with mode 1, while the protagonist's text uses mode 0. Both modes create normal text queue records. The rendering style stored in the queue selects the CLUT (colour lookup table) used for the glyph, rather than changing the encoding of the dialogue.
+The native dispatcher selects a text row, reads its control and uses the corresponding audio descriptor. Several voiced controls call the resident text parser at `0x80081190` with mode 1, while the protagonist's text uses mode 0. Both modes create normal text queue records. The rendering style stored in the queue selects the CLUT (color lookup table) used for the glyph, rather than changing the encoding of the dialogue.
 
 | Mode | Foreground/shadow CLUT pair |
 | --- | --- |
@@ -23,7 +23,7 @@ The branch at `0x80137A04` (file offset `0x5A04`) sends execution to the path th
 
 The patch replaces this single branch instruction with a MIPS `NOP`, retaining the original delay slot. The existing enabled path is then taken without requiring a pressed button. The rest of the routine, including the text parser, audio state checks, reveal cadence and controller processing, is preserved. The overlay trailer checksum is recalculated.
 
-Automatic presentation has been confirmed in an actual ending with Tatebayashi Miharu. The observed behaviour matches the change to the original visibility routine. No separate subtitle interpreter or replacement audio playback system is required.
+Automatic presentation has been confirmed in an actual ending with Tatebayashi Miharu. The observed behavior matches the change to the original visibility routine. No separate subtitle interpreter or replacement audio playback system is required.
 
 ## Configurable outline
 
@@ -56,9 +56,9 @@ Each offset is relative to the unchanged foreground glyph. Negative X moves a co
 
 For example, a single offset of `{"x": 1, "y": 1}` restores the original diagonal shadow. If the settings file is absent, the builder uses that native displacement. Earlier formats remain supported at the same public path: version 1 accepts `heroine_shadow_offset_px` of 1 or 2; version 2 accepts one or two distinct `heroine_shadow_offsets` pairs with components from 0 to 3, excluding `(0, 0)`. The reader rejects unknown or duplicate keys, missing coordinate components, trailing JSON data and files larger than 4096 bytes.
 
-The multi-copy renderer is limited to scene `0x63` and text style 1. It operates within the existing resident block at `0x8004EFE4` to `0x8004F0DC` (exclusive) and reuses the native packet allocator and ordering-table insertion routine. Signed four-bit coordinate components are packed into one byte per offset. Each copy obtains its own coordinates from the foreground sprite, keeping the foreground unchanged. The ordering table prepends packets; the black copies are therefore drawn behind the coloured glyph.
+The multi-copy renderer is limited to scene `0x63` and text style 1. It operates within the existing resident block at `0x8004EFE4` to `0x8004F0DC` (exclusive) and reuses the native packet allocator and ordering-table insertion routine. Signed four-bit coordinate components are packed into one byte per offset. Each copy obtains its own coordinates from the foreground sprite, keeping the foreground unchanged. The ordering table prepends packets; the black copies are therefore drawn behind the colored glyph.
 
-The additional-copy path checks the remaining glyph count and packet reserve before drawing. The counter units and underlying allocation behaviour are described in [Text rendering](TEXT_RENDERING.md). The three- and four-copy variants reserve 128 counter units per remaining glyph, with additional frame headroom. If the reserve is insufficient or the alternate frame mode is active, only the first configured shadow is used. Other scenes and the protagonist's text retain their original rendering path.
+The additional-copy path checks the remaining glyph count and packet reserve before drawing. The counter units and underlying allocation behavior are described in [Text rendering](TEXT_RENDERING.md). The three- and four-copy variants reserve 128 counter units per remaining glyph, with additional frame headroom. If the reserve is insufficient or the alternate frame mode is active, only the first configured shadow is used. Other scenes and the protagonist's text retain their original rendering path.
 
 The four-direction configuration has been checked in actual voiced dialogue. It preserves the pink lettering while placing a dark edge on the left, right, bottom and top.
 
@@ -66,7 +66,7 @@ The four-direction configuration has been checked in actual voiced dialogue. It 
 
 The bad ending displays lyrics through a separate path from the voiced confession dialogue. The visible text is embedded directly in `ENDING.EXN` as a table of thirteen fixed 25-byte records, beginning at file offset `0xAC48`. The first twelve records contain the lyrics; the thirteenth is a blank full-width glyph.
 
-The translated lyrics use the existing fixed-string mechanism with `encoding` set to `pairs` and `slot` set to `25`. Each line can contain up to 24 supported ASCII characters, or twelve pair-font cells, with room for its terminating zero. No string relocation is necessary. The native selector at `0x8013BDD8` chooses the row and the drawing path at `0x8013BE44` presents it. The native centring calculation uses the encoded length. The English lyrics have been observed in the game during the bad ending.
+The translated lyrics use the existing fixed-string mechanism with `encoding` set to `pairs` and `slot` set to `25`. Each line can contain up to 24 supported ASCII characters, or twelve pair-font cells, with room for its terminating zero. No string relocation is necessary. The native selector at `0x8013BDD8` chooses the row and the drawing path at `0x8013BE44` presents it. The native centering calculation uses the encoded length. The English lyrics have been observed in the game during the bad ending.
 
 | Record | File offset | Record | File offset |
 | ---: | --- | ---: | --- |

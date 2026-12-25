@@ -214,7 +214,7 @@
         {
           "offset": "0xc34",
           "original": "こ、{G}。\nそろそろ先に行かない？",
-          "text": "Y-{G}.\nShall we move on?"
+          "text": "U-um, {G}.\nShall we move on?"
         },
         {
           "offset": "0xc54",
@@ -274,7 +274,7 @@
         {
           "offset": "0x1044",
           "original": "こ、{G}。\n大丈夫？",
-          "text": "Y-{G}.\nAre you okay?"
+          "text": "H-hey, {G}!\nAre you okay?"
         },
         {
           "offset": "0x1058",
@@ -434,7 +434,7 @@
         {
           "offset": "0x1b04",
           "original": "こ、{G}。\n初めてなら、\n下で練習したほうが…。",
-          "text": "Y-{G}.\nIf it's your first time,\npractice down here..."
+          "text": "W-wait, {G}.\nIf it's your first time,\npractice down here..."
         },
         {
           "offset": "0x1b30",
@@ -509,7 +509,7 @@
         {
           "offset": "0x1d9c",
           "original": "大丈夫かな？\n{G}。",
-          "text": "Is she okay?\nOh, {G}"
+          "text": "Is she okay?\nOh, {G}..."
         },
         {
           "offset": "0x20d8",

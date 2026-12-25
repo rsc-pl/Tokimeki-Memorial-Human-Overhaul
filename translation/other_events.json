@@ -44,7 +44,7 @@
         {
           "offset": "0x14c",
           "original": "よし、俺達も行こうぜ！{q}ふーん、そうなんだ。",
-          "text": "Right, let's go too!{q}Huh, is that so."
+          "text": "Right, let's go too!{q}Huh, really?"
         },
         {
           "offset": "0x194",
@@ -239,7 +239,7 @@
         {
           "offset": "0xf68",
           "original": "ご、ごめんなさ…。\n何だ、{G}じゃないか。\n女みたいな声出しやがって…。",
-          "text": "S-sorry abou...\nOh, it's you, {G}.\nSquealing like a girl..."
+          "text": "S-sorry about...\nOh, it's you, {G}.\nSquealing like a girl..."
         },
         {
           "offset": "0xfb0",
@@ -529,7 +529,7 @@
         {
           "offset": "0x206c",
           "original": "ごめーん。\n待った？",
-          "text": "Sorry-y!\nDid you wait long?"
+          "text": "Sorryyy!\nDid you wait long?"
         },
         {
           "offset": "0x2084",

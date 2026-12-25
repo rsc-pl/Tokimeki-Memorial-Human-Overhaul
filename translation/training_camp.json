@@ -1092,7 +1092,7 @@
         {
           "offset": "0x1be8",
           "original": "そうかぁ、\nキーボードに\n慣れるかぁ…。",
-          "text": "I see,\nget used to the\nkeyboard..."
+          "text": "I see,\nget used to\nthe keyboard..."
         },
         {
           "offset": "0x1c1c",
@@ -1427,7 +1427,7 @@
         {
           "offset": "0x2774",
           "original": "{G}から見れば、\nそんなもんかな…。",
-          "text": "For {G}\nit's just so-so, huh..."
+          "text": "For {G},\nit's just so-so, huh..."
         },
         {
           "offset": "0x2798",
@@ -1637,7 +1637,7 @@
         {
           "offset": "0x4f6c",
           "original": "あっ、俺、{F}。\nこちらこそ、よろしく。\n（エセ外人みたいな娘だな。）",
-          "text": "Oh, I'm {F}\nNice to meet you.\n(Talks like a phony gaijin.)"
+          "text": "Oh, I'm {F}.\nNice to meet you.\n(Like a fake foreigner...)"
         },
         {
           "offset": "0x4fc0",
@@ -1797,7 +1797,7 @@
         {
           "offset": "0x5564",
           "original": "あっ、{G}。\n昨日描いてた絵の事だけど、\nどうしたら良くなるかな？",
-          "text": "Oh, {G},\nabout my painting yesterday,\nhow can I improve it?"
+          "text": "Oh, {G}.\nHow can I make yesterday's\npainting better?"
         },
         {
           "offset": "0x55a4",
@@ -7237,7 +7237,7 @@
         {
           "offset": "0x1810c",
           "original": "国立競技場に\n行けるといいね。",
-          "text": "Hope you reach\nNational Stadium"
+          "text": "Hope you reach\nNational Stadium."
         },
         {
           "offset": "0x1812c",
@@ -7502,7 +7502,7 @@
         {
           "offset": "0x1abf8",
           "original": "うぅ、涙を飲んで\n我慢するか。",
-          "text": "Sob... I'll swallow\nmy tears and resist."
+          "text": "Ugh... I'll swallow\nmy tears and resist."
         },
         {
           "offset": "0x1ac24",
@@ -8117,72 +8117,72 @@
         {
           "offset": "0x1d250",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d258",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d260",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d268",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d270",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d278",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d280",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d288",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d290",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d298",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d2a0",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d2a8",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d2b0",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d2b8",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1d2c0",
@@ -8197,7 +8197,7 @@
         {
           "offset": "0x1d2dc",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         }
       ]
     },
@@ -9709,7 +9709,7 @@
         {
           "offset": "0x3550",
           "original": "それを考えてみなくちゃ、\n何度やっても\n無駄だと思うな。",
-          "text": "If you don't know why,\ntrying again is\npointless."
+          "text": "If you don't know why,\ntrying again\nis pointless."
         },
         {
           "offset": "0x3588",
@@ -10159,7 +10159,7 @@
         {
           "offset": "0x45e4",
           "original": "まず、キーボードに\n慣れることから始めるのが、\nいいと思うけど…。",
-          "text": "I'd start by getting\ncomfortable with the\nkeyboard."
+          "text": "I'd start by getting\ncomfortable with\nthe keyboard."
         },
         {
           "offset": "0x4628",
@@ -10199,7 +10199,7 @@
         {
           "offset": "0x4764",
           "original": "まず、キーボードに\n慣れることから始めるのが、\nいいと思うよ。",
-          "text": "I'd start by getting\ncomfortable with the\nkeyboard."
+          "text": "I'd start by getting\ncomfortable with\nthe keyboard."
         },
         {
           "offset": "0x47a4",
@@ -10239,7 +10239,7 @@
         {
           "offset": "0x48d8",
           "original": "まず、キーボードに\n慣れることから始めるのが\nいいと思うわよ。",
-          "text": "I'd start by getting\ncomfortable with the\nkeyboard."
+          "text": "I'd start by getting\ncomfortable with\nthe keyboard."
         },
         {
           "offset": "0x4918",
@@ -10264,7 +10264,7 @@
         {
           "offset": "0x49e0",
           "original": "そうかぁ、\nキーボードに\n慣れるかぁ…。",
-          "text": "I see,\nget used to the\nkeyboard..."
+          "text": "I see,\nget used to\nthe keyboard..."
         },
         {
           "offset": "0x4a14",
@@ -11094,7 +11094,7 @@
         {
           "offset": "0x6948",
           "original": "このままでもいいんだけど、\n構図の取り方を、もう少し\n考えてみるといいと思うよ。",
-          "text": "It's fine as is, but think\na bit more about the\ncomposition."
+          "text": "It's fine as is, but think\na bit more about\nthe composition."
         },
         {
           "offset": "0x6998",
@@ -12244,7 +12244,7 @@
         {
           "offset": "0x91e0",
           "original": "頑張って練習してるから、\nきっとうまくなってると\n思うなぁ。",
-          "text": "You practice so hard,\nI'm sure you're\nimproving."
+          "text": "You practice so hard,\nI'm sure\nyou're improving."
         },
         {
           "offset": "0x921c",
@@ -12314,7 +12314,7 @@
         {
           "offset": "0x9414",
           "original": "頑張ってるんだから、\nきっと上手くなってると\n思うよ。",
-          "text": "You're working hard,\nso I'm sure you're\nimproving."
+          "text": "You're working hard,\nso I'm sure\nyou're improving."
         },
         {
           "offset": "0x944c",
@@ -12334,7 +12334,7 @@
         {
           "offset": "0x94c8",
           "original": "あっ、詩織。\n上達はしてると\n思うんだけど…。",
-          "text": "Oh, Shiori.\nI think I'm\nimproving..."
+          "text": "Oh, Shiori.\nI think\nI'm improving..."
         },
         {
           "offset": "0x94f8",
@@ -12824,7 +12824,7 @@
         {
           "offset": "0xa4a8",
           "original": "頑張って練習してるから、\nきっとうまくなってると\n思うなぁ。",
-          "text": "You practice so hard,\nI'm sure you're\nimproving."
+          "text": "You practice so hard,\nI'm sure\nyou're improving."
         },
         {
           "offset": "0xa4e4",
@@ -12834,7 +12834,7 @@
         {
           "offset": "0xa4f8",
           "original": "国立競技場に\n行けるといいね。",
-          "text": "Hope you reach\nNational Stadium"
+          "text": "Hope you reach\nNational Stadium."
         },
         {
           "offset": "0xa518",
@@ -12904,7 +12904,7 @@
         {
           "offset": "0xa71c",
           "original": "頑張ってるんだから、\nきっとうまくなってると\n思うよ。",
-          "text": "You're working hard,\nso I'm sure you're\nimproving."
+          "text": "You're working hard,\nso I'm sure\nyou're improving."
         },
         {
           "offset": "0xa754",
@@ -12924,7 +12924,7 @@
         {
           "offset": "0xa7d4",
           "original": "あっ、詩織。\n上達はしてると\n思うんだけど…。",
-          "text": "Oh, Shiori.\nI think I'm\nimproving..."
+          "text": "Oh, Shiori.\nI think\nI'm improving..."
         },
         {
           "offset": "0xa804",
@@ -13079,7 +13079,7 @@
         {
           "offset": "0xacfc",
           "original": "考えてないこともないけど。\nとりあえず、\n目の前の目標をね。",
-          "text": "I've thought about it.\nBut first,\nI've got a goal."
+          "text": "I've thought about it.\nBut my next goal\ncomes first."
         },
         {
           "offset": "0xad38",
@@ -13119,7 +13119,7 @@
         {
           "offset": "0xae50",
           "original": "考えてないこともないけど。\nとりあえず、\n目の前の目標をね。",
-          "text": "I've thought about it.\nBut first,\nI've got a goal."
+          "text": "I've thought about it.\nBut my next goal\ncomes first."
         },
         {
           "offset": "0xae8c",
@@ -13159,7 +13159,7 @@
         {
           "offset": "0xafa8",
           "original": "考えてないこともないけど。\nとりあえず、\n目の前の目標をね。",
-          "text": "I've thought about it.\nBut first,\nI've got a goal."
+          "text": "I've thought about it.\nBut my next goal\ncomes first."
         },
         {
           "offset": "0xafe4",
@@ -13469,7 +13469,7 @@
         {
           "offset": "0xb914",
           "original": "頑張って練習してるから、\nきっとうまくなってると\n思うなぁ。",
-          "text": "You practice so hard,\nI'm sure you're\nimproving."
+          "text": "You practice so hard,\nI'm sure\nyou're improving."
         },
         {
           "offset": "0xb950",
@@ -13559,7 +13559,7 @@
         {
           "offset": "0xbbc0",
           "original": "頑張ってるんだから、\nきっとうまくなってると\n思うよ。",
-          "text": "You're working hard,\nso I'm sure you're\nimproving."
+          "text": "You're working hard,\nso I'm sure\nyou're improving."
         },
         {
           "offset": "0xbbf8",
@@ -13579,7 +13579,7 @@
         {
           "offset": "0xbc68",
           "original": "あっ、詩織。\n上達はしてきてると\n思うんだけど…。",
-          "text": "Oh, Shiori.\nI think I'm\nimproving..."
+          "text": "Oh, Shiori.\nI think\nI'm improving..."
         },
         {
           "offset": "0xbc9c",

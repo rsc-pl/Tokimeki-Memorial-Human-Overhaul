@@ -39,7 +39,7 @@
         {
           "offset": "0x118",
           "original": "あいつ、本当に暇だな。",
-          "text": "He really has free time."
+          "text": "He's got too much time."
         },
         {
           "offset": "0x134",
@@ -319,7 +319,7 @@
         {
           "offset": "0x7ac",
           "original": "ありがとう、{G}。\n見に来てくれたんだ。",
-          "text": "Thanks, {G}\nYou came to watch."
+          "text": "Thanks, {G}.\nYou came to watch."
         },
         {
           "offset": "0x7d4",

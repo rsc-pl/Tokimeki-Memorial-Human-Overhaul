@@ -280,6 +280,14 @@ func buildFieldPrepShimAtWithGivenKun(romanizer, shimRAM, famDst, givDst uint32,
 }
 
 func buildFieldPrepShimVariant(romanizer, shimRAM, famDst, givDst uint32, slotBytes int, enabled, compact bool) ([]byte, error) {
+	return buildFieldPrepShimWithOrder(romanizer, shimRAM, famDst, givDst, slotBytes, enabled, compact, false)
+}
+
+func buildFieldPrepShimWithOrder(romanizer, shimRAM, famDst, givDst uint32, slotBytes int, enabled, compact, nicknameFirst bool) ([]byte, error) {
+	if nicknameFirst && (!compact || !enabled) {
+		return nil, fmt.Errorf("invalid field preparation variant")
+	}
+
 	if slotBytes < 2 || slotBytes > 0x7FFF {
 		return nil, fmt.Errorf("fieldprep slot bytes %d", slotBytes)
 	}
@@ -326,27 +334,41 @@ func buildFieldPrepShimVariant(romanizer, shimRAM, famDst, givDst uint32, slotBy
 		addiu(8, 2, -1) // t0: encoded payload bytes, excluding NUL
 		w(olSLTIU(9, 8, 2))
 		a.b(5, 9, 0, "retail") // require at least one complete pair
-		w(0)
-		w(olIType(0x0c, 8, 9, 1))
-		a.b(5, 9, 0, "retail") // payload must have even length
-		w(0)
-		if !compact {
-			addiu(10, 29, scratchOff)
+		if nicknameFirst {
+			w(olIType(0x0c, 8, 9, 1))
+			a.b(5, 9, 0, "retail")
+			w(olAddu(11, 10, 8))
+		} else {
+			w(0)
+			w(olIType(0x0c, 8, 9, 1))
+			a.b(5, 9, 0, "retail")
+			w(0)
+			if !compact {
+				addiu(10, 29, scratchOff)
+			}
+			w(olAddu(11, 10, 8))
 		}
-		w(olAddu(11, 10, 8))
 		w(olLBU(11, 11, 0))
 		w(0)                    // R3000A load delay
 		a.b(5, 11, 0, "retail") // NUL at advertised byte count
 		w(0)
 		a.label(label + "_scan")
 		w(olLBU(11, 10, 0))
-		w(0) // R3000A load delay
+		if nicknameFirst {
+			addiu(10, 10, 1)
+		} else {
+			w(0)
+		}
 		addiu(11, 11, -0xa0)
 		w(olSLTIU(9, 11, 0x5b)) // original 0xA0..0xFA alphabet
 		a.b(4, 9, 0, "retail")
-		w(0)
-		addiu(10, 10, 1)
-		addiu(8, 8, -1)
+		if nicknameFirst {
+			addiu(8, 8, -1)
+		} else {
+			w(0)
+			addiu(10, 10, 1)
+			addiu(8, 8, -1)
+		}
 		a.b(5, 8, 0, label+"_scan")
 		w(0)
 	}
@@ -420,6 +442,40 @@ func buildFieldPrepShimVariant(romanizer, shimRAM, famDst, givDst uint32, slotBy
 	copyBytes(OLFieldPrepFamilyLenOff, OLFieldPrepFamilyOff, famDst, "fam")
 	copyBytes(OLFieldPrepGivenLenOff, OLFieldPrepGivenOff, givDst, "giv")
 
+	emitNickname := func(fallback string) {
+		w(olLBU(8, 29, 0x34))
+		w(olADDIU(9, 0, 0x149)) // bitset selectors 0,3,6,8
+		w(olSLTIU(10, 8, 9))
+		a.b(4, 10, 0, fallback)
+		w(0)
+		w(olRType(8, 9, 9, 6)) // srlv t1,t1,t0
+		w(olIType(12, 9, 9, 1))
+		a.b(4, 9, 0, fallback)
+		w(0)
+		luiAddr(4, 0x800e6364)
+		luiAddr(5, givenKunExtended)
+		mov(8, 4)
+		mov(9, 5)
+		addiu(10, 0, 11)
+		a.label("nickname_compare")
+		w(olLBU(11, 8, 0))
+		w(olLBU(12, 9, 0))
+		addiu(8, 8, 1)
+		a.b(5, 11, 12, fallback)
+		addiu(9, 9, 1)
+		a.b(4, 11, 0, "nickname_convert")
+		addiu(10, 10, -1)
+		a.b(5, 10, 0, "nickname_compare")
+		w(0)
+		a.j(fallback)
+		w(0)
+		a.label("nickname_convert")
+		addiu(6, 0, 16)
+		w(jalWord(romanizer))
+		addiu(7, 0, 5)
+
+	}
+
 	if enabled {
 		if famDst != N20RelocFamilyAddr || givDst != N20RelocGivenAddr || slotBytes != N20RelocSlotBytes {
 			return nil, fmt.Errorf("dynamic P conversion requires relocated fields")
@@ -428,6 +484,15 @@ func buildFieldPrepShimVariant(romanizer, shimRAM, famDst, givDst uint32, slotBy
 		// Only exact saved given/surname, optionally followed by native
 		// 君/さん and NUL, is changed. Other forms remain retail.
 		// t7: source 0=given,1=family. t6: suffix 0=kun,1=san.
+		if nicknameFirst {
+			emitNickname("p_existing")
+			a.b(5, 2, 0, "retail")
+			w(olLBU(8, 29, 0x34))
+			addiu(9, 0, 3)
+			a.b(4, 8, 9, "retail")
+			w(0)
+			a.label("p_existing")
+		}
 		addiu(15, 0, 0)
 		a.label("p_try_source")
 		a.b(4, 15, 0, "p_saved_given")
@@ -449,14 +514,22 @@ func buildFieldPrepShimVariant(romanizer, shimRAM, famDst, givDst uint32, slotBy
 		a.b(4, 12, 0, "p_next_source")
 		w(0)
 		w(olLBU(13, 10, 0))
-		w(0)
-		a.b(5, 11, 13, "p_next_source")
-		w(0)
-		addiu(9, 9, 1)
-		addiu(10, 10, 1)
-		addiu(8, 8, 1)
-		a.j("p_match_name")
-		w(0)
+		if nicknameFirst {
+			addiu(9, 9, 1)
+			a.b(5, 11, 13, "p_next_source")
+			addiu(10, 10, 1)
+			a.j("p_match_name")
+			addiu(8, 8, 1)
+		} else {
+			w(0)
+			a.b(5, 11, 13, "p_next_source")
+			w(0)
+			addiu(9, 9, 1)
+			addiu(10, 10, 1)
+			addiu(8, 8, 1)
+			a.j("p_match_name")
+			w(0)
+		}
 		a.label("p_check_name_length")
 		w(olSLTIU(12, 8, 2))
 		a.b(5, 12, 0, "p_next_source")
@@ -525,7 +598,7 @@ func buildFieldPrepShimVariant(romanizer, shimRAM, famDst, givDst uint32, slotBy
 		a.j("p_suffix_matched")
 		w(0)
 		a.label("p_next_source")
-		if compact {
+		if compact && !nicknameFirst {
 			a.b(5, 15, 0, "nickname")
 		} else {
 			a.b(5, 15, 0, "retail")
@@ -603,43 +676,13 @@ func buildFieldPrepShimVariant(romanizer, shimRAM, famDst, givDst uint32, slotBy
 		w(olSB(0, 10, 0))
 	}
 
-	if compact {
-		// Existing P success returns without entering nickname fallback.
+	if compact && !nicknameFirst {
 		a.j("retail")
 		w(0)
 		a.label("nickname")
-		w(olLBU(8, 29, 0x34))
-		w(olADDIU(9, 0, 0x149)) // bitset selectors 0,3,6,8
-		w(olSLTIU(10, 8, 9))
-		a.b(4, 10, 0, "retail")
-		w(0)
-		w(olRType(8, 9, 9, 6)) // srlv t1,t1,t0
-		w(olIType(12, 9, 9, 1))
-		a.b(4, 9, 0, "retail")
-		w(0)
-		luiAddr(4, 0x800e6364)
-		luiAddr(5, givenKunExtended)
-		mov(8, 4)
-		mov(9, 5)
-		addiu(10, 0, 11)
-		a.label("nickname_compare")
-		w(olLBU(11, 8, 0))
-		w(olLBU(12, 9, 0))
-		addiu(8, 8, 1)
-		a.b(5, 11, 12, "retail")
-		addiu(9, 9, 1)
-		a.b(4, 11, 0, "nickname_convert")
-		addiu(10, 10, -1)
-		a.b(5, 10, 0, "nickname_compare")
-		w(0)
-		a.j("retail")
-		w(0)
-		a.label("nickname_convert")
-		addiu(6, 0, 16)
-		w(jalWord(romanizer))
-		addiu(7, 0, 5)
-
+		emitNickname("retail")
 	}
+
 	// 5. Restore retail v0/v1, ra, sp. Nothing else was modified.
 	a.label("retail")
 	lw(2, 29, OLFieldPrepV0Off)

@@ -109,7 +109,7 @@
         {
           "offset": "0x64c",
           "original": "ほら、{G}の\n番だよ。",
-          "text": "Look, {G}\nit's your turn."
+          "text": "Look, {G},\nit's your turn."
         },
         {
           "offset": "0x664",
@@ -329,7 +329,7 @@
         {
           "offset": "0x13c0",
           "original": "う、ううん。\nむにゃむにゃ…君、\n大好きよ。",
-          "text": "Mm, mmm...\nMumble mumble... I\nlove you so much."
+          "text": "Mm, mmm...\nMmph... mm... I\nlove you so much."
         },
         {
           "offset": "0x13ec",

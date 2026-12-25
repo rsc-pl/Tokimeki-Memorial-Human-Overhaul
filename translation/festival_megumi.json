@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -139,7 +139,7 @@
         {
           "offset": "0x3e4",
           "original": "そうなんだ。\n別に謝らなくても\nいいよ。",
-          "text": "I see.\nNo need to\napologize."
+          "text": "I see.\nNo need\nto apologize."
         },
         {
           "offset": "0x40c",
@@ -319,7 +319,7 @@
         {
           "offset": "0x998",
           "original": "あがり性の私には、\nちょっと、\nうらやましかったです。",
-          "text": "I get stage fright,\nso I was a little\njealous."
+          "text": "I get stage fright,\nso I was\na little jealous."
         },
         {
           "offset": "0x9d0",
@@ -334,7 +334,7 @@
         {
           "offset": "0xa24",
           "original": "{G}も、\n慣れればできるって。",
-          "text": "{G}, you could too,\nwith a little practice."
+          "text": "With a little practice,\nyou could do it too,\n{G}."
         },
         {
           "offset": "0xa40",
@@ -464,7 +464,7 @@
         {
           "offset": "0xe6c",
           "original": "マスクしてたからね、\nあまり恥ずかしくは\nなかったよ。",
-          "text": "I had a mask on,\nso I wasn't really\nembarrassed."
+          "text": "I had a mask on,\nso I wasn't\nreally embarrassed."
         },
         {
           "offset": "0xea4",
@@ -709,7 +709,7 @@
         {
           "offset": "0x1658",
           "original": "あれ、{G}がいない。\nショーの最中は\nいたんだけどなぁ…。",
-          "text": "Huh, no sign of {G}\nShe was here\nduring the show..."
+          "text": "Huh, no sign of {G}.\nShe was here\nduring the show..."
         },
         {
           "offset": "0x16a0",
@@ -1194,7 +1194,7 @@
         {
           "offset": "0x2580",
           "original": "そう？\n（本当に素敵だったか？）",
-          "text": "Yeah?\n(Was it really lovely?)"
+          "text": "Yeah?\n(Was it really wonderful?)"
         },
         {
           "offset": "0x25a0",
@@ -1344,7 +1344,7 @@
         {
           "offset": "0x4e50",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x4e58",
@@ -1354,7 +1354,7 @@
         {
           "offset": "0x4e60",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x4e68",
@@ -1364,22 +1364,22 @@
         {
           "offset": "0x4e70",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x4e78",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x4e80",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x4e88",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x4e90",
@@ -1441,7 +1441,7 @@
         {
           "offset": "0x184",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x19c",
@@ -1466,7 +1466,7 @@
         {
           "offset": "0x200",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x218",
@@ -1486,7 +1486,7 @@
         {
           "offset": "0x274",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x28c",
@@ -1528,7 +1528,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は終了した。",
-          "text": "With that, the\nfestival was over."
+          "text": "With that, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -1663,7 +1663,7 @@
         {
           "offset": "0x394",
           "original": "あっ、文集を配ってる\nみたいだから、\nもらってくるよ。",
-          "text": "Oh, they're handing\nout collections.\nI'll get one."
+          "text": "Oh, they're handing\nout anthologies.\nI'll get one."
         },
         {
           "offset": "0x3dc",
@@ -1738,7 +1738,7 @@
         {
           "offset": "0x5c0",
           "original": "でも、あがり性の私には、\nちょっと、\nうらやましかったです。",
-          "text": "But I get stage fright,\nso I was a little\njealous."
+          "text": "But I get stage fright,\nso I was\na little jealous."
         },
         {
           "offset": "0x5fc",
@@ -2408,7 +2408,7 @@
         {
           "offset": "0x19c0",
           "original": "{G}。\n待ってよ。",
-          "text": "{G}\nWait!"
+          "text": "{G}!\nWait!"
         },
         {
           "offset": "0x19dc",
@@ -2428,7 +2428,7 @@
         {
           "offset": "0x1a54",
           "original": "{G}。\n待ってよ。",
-          "text": "{G}\nWait!"
+          "text": "{G}!\nWait!"
         },
         {
           "offset": "0x1a70",
@@ -2583,7 +2583,7 @@
         {
           "offset": "0x1e24",
           "original": "そう？\n（本当に素敵だったか？）",
-          "text": "Yeah?\n(Was it really lovely?)"
+          "text": "Yeah?\n(Was it really wonderful?)"
         },
         {
           "offset": "0x1e50",
@@ -2703,7 +2703,7 @@
         {
           "offset": "0x4184",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x418c",
@@ -2713,7 +2713,7 @@
         {
           "offset": "0x4194",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x419c",
@@ -2723,22 +2723,22 @@
         {
           "offset": "0x41a4",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x41ac",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x41b4",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         },
         {
           "offset": "0x41bc",
           "original": "{G}、\n{G}。",
-          "text": "{G}\n{G}"
+          "text": "{G},\n{G}."
         }
       ]
     }

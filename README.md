@@ -1,11 +1,11 @@
-![Tokimeki Memorial Fan Translation screenshot 1](internal/screens/Tokimeki-Memorial-004.jpg)
+![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-004.jpg)
 # Tokimeki Memorial: Human Overhaul
 
 An English fan translation and technical restoration of the Japanese PlayStation game **Tokimeki Memorial: Forever with You**.
 
 | | |
 |-|-|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-033.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-027.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-033.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-027.jpg)|
 
 
 
@@ -25,8 +25,8 @@ For more about the original game and the series, see Konami's Tokimeki Memorial 
 
 | | |
 |-|-|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-034.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-028.jpg)|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-026.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-024.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-034.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-028.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-026.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-024.jpg)|
 
 ## About Human Overhaul
 
@@ -38,8 +38,8 @@ Human Overhaul brings the English script closer to the Japanese while extending 
 
 | | |
 |-|-|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-025.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-022.jpg)|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-021.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-020.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-025.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-022.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-021.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-020.jpg)|
 
 ## The English translation
 
@@ -47,7 +47,7 @@ The Japanese script is the basis for the translation. A great deal of the earlie
 
 Tokimeki Memorial is particularly dependent on the way people address one another. A surname, a given name and a nickname can have quite different implications. The game itself selects different forms according to the character and the relationship, and the English text retains those distinctions. Yumi, for example, has her own familiar way of addressing her older brother.
 
-English dialogue has very little space to work with. The ordinary dialogue limit is about 28 Latin characters per line, including punctuation, spaces and the room reserved for names inserted by the game. The entire speech must also fit its storage and original line structure, and the dialogue bank has a shared capacity. Speaker markers and dynamic name placeholders present in Japanese remain mandatory. A name alone can take up almost half the available width, which is why some English lines are unusually short.
+English dialogue still has tight screen limits to work with. An ordinary line fits about 28 Latin characters, including spaces, punctuation and room for names inserted by the game at runtime. Although the patch adds extra lines and storage room for many event, date and festival scenes, a long name can still take up almost half a line, which is why some English lines stay deliberately concise.
 
 A few examples from the earlier English patch show the kinds of changes made during the review:
 
@@ -62,8 +62,8 @@ The [translation documentation](docs/translation/README.md) covers character voi
 
 | | |
 |-|-|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-031.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-012.jpg)|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-029.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-030.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-031.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-012.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-029.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-030.jpg)|
 
 ## Technical improvements
 
@@ -75,8 +75,8 @@ The game now has expanded storage for character names, updated name pointers and
 
 | | |
 |-|-|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-015.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-018.jpg)|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-026.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-017.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-015.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-018.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-016.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-017.jpg)|
 
 ### Latin name entry and dynamic player names
 
@@ -86,8 +86,8 @@ The name system now has dedicated handling for the player's surname, given name 
 
 | | |
 |-|-|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-006.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-007.jpg)|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-005.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-001.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-006.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-007.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-005.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-001.jpg)|
 
 ### Dialogue and screen layout
 
@@ -101,11 +101,11 @@ A more detailed account of these changes, including their verification, is avail
 
 | | |
 |-|-|
-|![Tokimeki Memorial Fan Translation screenshot](internal/screens/Tokimeki-Memorial-002.jpg)|![Tokimeki Memorial Fan Translation screenshot 3](internal/screens/Tokimeki-Memorial-003.jpg)|
+|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-002.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-003.jpg)|
 
 ## Current state
 
-The project is still in development. Name entry, exam results, selected telephone and date dialogue, and automatic ending subtitles have all been checked in gameplay. Some less common scenes, name combinations and screen elements may still show single Japanese words or have layout problems. If you run into one, a screenshot with the in-game date and event is particularly useful.
+The project is still in active development, but the PlayStation patch is playable for testing. The translation continues to be refined and improved alongside ongoing technical work. Name entry, exam results, selected telephone and date dialogue, and automatic ending subtitles have all been checked in gameplay. Because Tokimeki Memorial is large and contains many random and conditional events, some less common scenes, name combinations or screen elements may still show occasional Japanese words or layout issues. If you run into one, a screenshot with the in-game date and event is particularly useful.
 
 ### Nintendo Switch
 
@@ -115,7 +115,7 @@ An English translation of *Tokimeki Memorial: Forever with You Emotional* for Ni
 
 The supported input is the Japanese **PlayStation the Best** release of *Tokimeki Memorial: Forever with You*, serial **SLPM-86053**, in two-track BIN/CUE format. This patch targets that disc only; it is not compatible with the original 1995 PlayStation pressing or the Switch edition.
 
-The builder is written in Go. It reads the original disc and the English translation, integrates the executable changes and produces a separate English disc image. The original image is left untouched, and the audio track is carried over unchanged. Changes to the data track are checked before the completed image is published.
+The builder is written in Go. It reads the original disc and the English translation, integrates the executable changes and produces a separate English disc image alongside a distributable BPS patch archive (`.zip` with `README.txt` and SHA-256 checksums for applying the patch to Track 1). The original image is left untouched, and the audio track is carried over unchanged. Changes to the data track are checked before the completed image is published.
 
 From the project directory on Linux, open the terminal interface with:
 

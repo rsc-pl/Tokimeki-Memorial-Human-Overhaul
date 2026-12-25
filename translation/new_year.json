@@ -373,7 +373,7 @@
         {
           "offset": "0x9f0",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0xa2c",
@@ -803,7 +803,7 @@
         {
           "offset": "0x16ac",
           "original": "あーあ、\n楽しい高校生活とも、\nお別れね。",
-          "text": "Sigh...\nGoodbye to our\nfun high school days."
+          "text": "Ahh...\nGoodbye to our\nfun high school days."
         },
         {
           "offset": "0x16d8",
@@ -913,7 +913,7 @@
         {
           "offset": "0x289c",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0x28d8",
@@ -1508,7 +1508,7 @@
         {
           "offset": "0x4c54",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0x4c90",
@@ -1903,7 +1903,7 @@
         {
           "offset": "0x57b4",
           "original": "そ、そう？\nじゃあ、帰ろうか？",
-          "text": "I-is that so?\nShall we head home?"
+          "text": "R-really?\nShall we head home?"
         },
         {
           "offset": "0x57d4",
@@ -2003,7 +2003,7 @@
         {
           "offset": "0x6868",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0x68a4",
@@ -2578,7 +2578,7 @@
         {
           "offset": "0x89a8",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0x89e4",
@@ -3138,7 +3138,7 @@
         {
           "offset": "0xa9bc",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0xa9f8",
@@ -3733,7 +3733,7 @@
         {
           "offset": "0xcb5c",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0xcba0",
@@ -4288,7 +4288,7 @@
         {
           "offset": "0xec14",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0xec50",
@@ -4878,7 +4878,7 @@
         {
           "offset": "0x10d24",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0x10d60",
@@ -5323,7 +5323,7 @@
         {
           "offset": "0x11944",
           "original": "はぁ、もちろんと来たか。",
-          "text": "Sigh, 'of course.'"
+          "text": "Ugh, 'of course.'"
         },
         {
           "offset": "0x11960",
@@ -5473,7 +5473,7 @@
         {
           "offset": "0x12e3c",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0x12e78",
@@ -6103,7 +6103,7 @@
         {
           "offset": "0x1517c",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0x151b8",
@@ -6728,7 +6728,7 @@
         {
           "offset": "0x174b0",
           "original": "いいね。行こうか。{q}いや、遠慮しておくよ。",
-          "text": "Sure, let's go{q}No, I'll pass."
+          "text": "Sure, let's go.{q}No, I'll pass."
         },
         {
           "offset": "0x174ec",
@@ -7163,7 +7163,7 @@
         {
           "offset": "0x18114",
           "original": "ゆ、{G}。\nそんなに\nいいもんじゃないよ。",
-          "text": "Y-{G}, it's\nnot all that\ngreat, you know."
+          "text": "W-wait, {G},\nit's not all that\ngreat, you know."
         },
         {
           "offset": "0x1813c",
@@ -7508,7 +7508,7 @@
         {
           "offset": "0x197dc",
           "original": "{G}のは？",
-          "text": "How 'bout {G}"
+          "text": "How 'bout {G}?"
         },
         {
           "offset": "0x197e4",

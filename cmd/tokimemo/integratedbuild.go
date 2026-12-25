@@ -45,14 +45,32 @@ func cmdIntegratedEnglishBuild(root, cue, requested string, force, preflight boo
 	if err != nil {
 		return err
 	}
-	imageInputs, err := freezeInputs(graphicPaths(batch))
+	imageInputs, err := freezeInputs(append(graphicPaths(batch), fullenglish.CustomGraphicInputPaths(root)...))
 	if err != nil {
 		return fmt.Errorf("snapshotting translation images: %w", err)
 	}
 	fmt.Fprintln(commandOutput, "Step 1/3: authenticating full English, name-source relocation and N10/N20 composition")
-	physical, err := fullenglish.ComposeEnglish(root, cue)
+	physical, summary, err := fullenglish.ComposeEnglishWithSummary(root, cue)
 	if err != nil {
 		return fmt.Errorf("full source-owned composition refused: %w", err)
+	}
+	printDialogueLayout(summary)
+	if summary.ExtendedDialogue > 0 {
+		fmt.Fprintf(commandOutput, "Expanded dialogue records: %d (%d with dynamic names, %d scrolling beyond three rows, %d regular date; up to six native body rows)\n", summary.ExtendedDialogue, summary.NamedExtendedDialogue, summary.ScrolledDialogue, summary.DateExtendedDialogue)
+	}
+	if summary.RecoveredDialogueBanks > 0 {
+		fmt.Fprintf(commandOutput, "Dialogue storage recovery: %d banks, %d bytes saved (%d suffix bytes, %d compacted records)\n", summary.RecoveredDialogueBanks, summary.RecoveredDialogueBytes, summary.SharedDialogueSuffixBytes, summary.StorageCompactDialogue)
+	}
+	if summary.AutoWrappedDialogue > 0 {
+		fmt.Fprintf(commandOutput, "Automatically wrapped dialogue records: %d (native row and width limits retained)\n", summary.AutoWrappedDialogue)
+	}
+	for _, cg := range summary.CustomGraphics {
+		if cg.Applied {
+			fmt.Fprintf(commandOutput, "Custom graphic %s (%s -> %s): %d pixels changed, mean dE=%.2f\n", cg.ID, cg.SourcePath, cg.File, cg.ChangedPixels, cg.MeanDeltaE)
+			if cg.ClippedOpaquePixels > 0 {
+				fmt.Fprintf(commandOutput, "WARNING: custom graphic %s has %d opaque pixels outside editable PS1 sprite boxes\n", cg.ID, cg.ClippedOpaquePixels)
+			}
+		}
 	}
 	if err = verifyFrozen(discInputs); err != nil {
 		return err
@@ -63,37 +81,44 @@ func cmdIntegratedEnglishBuild(root, cue, requested string, force, preflight boo
 	if err = verifyFrozen(imageInputs); err != nil {
 		return err
 	}
-	if preflight {
-		fmt.Fprintf(commandOutput, "Integrated English/N10/N20 preflight PASS: %d candidate game files; gameplay RAM/DMA/IRQ safety still unverified\n", len(physical))
-		return nil
-	}
-	dest := requested
-	if dest == "" {
-		dest, err = config.Output(root)
+	var dest string
+	if !preflight {
+		dest = requested
+		if dest == "" {
+			dest, err = config.Output(root)
+			if err != nil {
+				return err
+			}
+		}
+		dest, err = filepath.Abs(dest)
 		if err != nil {
 			return err
 		}
-	}
-	dest, err = filepath.Abs(dest)
-	if err != nil {
-		return err
-	}
-	if err = config.SafeOutput(root, cue, dest); err != nil {
-		return err
-	}
-	if err = guardOutputTracks(cue, dest); err != nil {
-		return err
+		if err = config.SafeOutput(root, cue, dest); err != nil {
+			return err
+		}
+		if err = guardOutputTracks(cue, dest); err != nil {
+			return err
+		}
 	}
 	source, iso, err := openDiscISO(info.Data, info.Sectors)
 	if err != nil {
 		return err
 	}
 	defer source.Close()
+	relocated, err := fullenglish.PlanDialogueRelocations(iso, physical)
+	if err != nil {
+		return fmt.Errorf("dialogue allocation: %w", err)
+	}
 	plan := patchplan.Result{Files: make([]patchplan.FileResult, 0, len(physical))}
 	for path, data := range physical {
 		entry, ok := iso.Entries[path]
-		if !ok || entry.IsDir || entry.Size != int64(len(data)) {
-			return fmt.Errorf("invalid ISO file extent or length: %s", path)
+		if !ok || entry.IsDir {
+			return fmt.Errorf("invalid ISO file extent: %s", path)
+		}
+		if entry.Size != int64(len(data)) {
+			fmt.Fprintf(commandOutput, "Expanded dialogue: %s, %d → %d bytes\n", path, entry.Size, len(data))
+			continue // checked by the relocation planner
 		}
 		var original bytes.Buffer
 		if err = ps1.ReadFileTo(source, info.Sectors, entry.LBA, entry.Size, &original); err != nil {
@@ -102,6 +127,19 @@ func cmdIntegratedEnglishBuild(root, cue, requested string, force, preflight boo
 		plan.Files = append(plan.Files, patchplan.FileResult{Path: path, Size: len(data), OriginalSHA256: digest(original.Bytes()), PatchedSHA256: digest(data)})
 	}
 	sort.Slice(plan.Files, func(i, j int) bool { return plan.Files[i].Path < plan.Files[j].Path })
+	if preflight {
+		if err = verifyFrozen(discInputs); err != nil {
+			return err
+		}
+		if err = verifyFrozen(translationInputs); err != nil {
+			return err
+		}
+		if err = verifyFrozen(imageInputs); err != nil {
+			return err
+		}
+		fmt.Fprintf(commandOutput, "Integrated English/N10/N20 preflight PASS: %d candidate game files; %d relocation sectors verified; gameplay RAM/DMA/IRQ safety still unverified\n", len(physical), len(relocated))
+		return nil
+	}
 	// A TUI-created empty staging directory is allowed; an existing completed
 	// image is replaced only on explicit --force and a verified prior snapshot.
 	exists, err := os.Lstat(dest)
@@ -152,6 +190,17 @@ func cmdIntegratedEnglishBuild(root, cue, requested string, force, preflight boo
 	}
 	fmt.Fprintln(commandOutput, "Step 3/3: writing and verifying Form1 sectors, hashes, and prior output")
 	sectors, e := writePlannedFiles(iso, f, plan, physical)
+	if e == nil {
+		var count int
+		count, e = fullenglish.WriteDialogueRelocations(f, relocated)
+		sectors += count
+	}
+	if e == nil {
+		e = f.Sync()
+	}
+	if e == nil {
+		e = fullenglish.VerifyDialogueRelocations(iso, f, physical)
+	}
 	closeErr := f.Close()
 	if e != nil {
 		return e
@@ -184,6 +233,10 @@ func cmdIntegratedEnglishBuild(root, cue, requested string, force, preflight boo
 	if err != nil {
 		return fmt.Errorf("staged Track 1 SHA-256: %w", err)
 	}
+	patchZipName, patchZipSize, patchZipSHA, err := writeStagedPatchBundle(cue, info, stage, dataTrack)
+	if err != nil {
+		return fmt.Errorf("BPS patch archive: %w", err)
+	}
 	if previous != "" {
 		current, e := auditCompletedBuild(cue, dest)
 		if e != nil || current != previous {
@@ -205,7 +258,8 @@ func cmdIntegratedEnglishBuild(root, cue, requested string, force, preflight boo
 	}
 	fmt.Fprintf(commandOutput, "Verified staged TEL greeting hooks: %d\n", verifiedTEL)
 	fmt.Fprintf(commandOutput, "Built Track 1 SHA-256: %s\n", builtTrackSHA256)
-	fmt.Fprintf(commandOutput, "Full English + N10/N20 Go build: %d verified files; %d rewritten sectors. No original, translation or saved-game changes. Runtime safety is NOT certified.\n", len(plan.Files), sectors)
+	fmt.Fprintf(commandOutput, "BPS patch archive: %s (%d bytes, SHA-256: %s)\n", patchZipName, patchZipSize, patchZipSHA)
+	fmt.Fprintf(commandOutput, "Full English + N10/N20 Go build: %d verified files; %d rewritten sectors. No original, translation or saved-game changes. Runtime safety is NOT certified.\n", len(physical), sectors)
 	return nil
 }
 
@@ -261,4 +315,13 @@ func cleanupOwnedBuildStage(stage string, created os.FileInfo) {
 		return
 	}
 	_ = os.RemoveAll(stage)
+}
+
+func printDialogueLayout(summary fullenglish.CompositionSummary) {
+	pairs, rows := 0, 0
+	for _, l := range summary.DialogueLayouts {
+		pairs += l.Pairs
+		rows += len(l.CompactRows)
+	}
+	fmt.Fprintf(commandOutput, "Dialogue font: standard size, %d compact records, %d compact rows, %d narrow pairs (%d records for storage)\n", summary.CompactDialogue, rows, pairs, summary.StorageCompactDialogue)
 }

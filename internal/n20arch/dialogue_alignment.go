@@ -125,3 +125,117 @@ func PlanDialogueAlignment(retail, current []byte) ([]byte, error) {
 	binary.LittleEndian.PutUint32(out[at(alignmentCall+4):], olADDIU(21, 21, -1))
 	return out, nil
 }
+
+// oddPrefixMarkerSpacingProgram handles both explicit double-space tags
+// (0xA0 0xA0) and native fullwidth blanks (0x81 0x40) immediately before a
+// capitalized packed-ASCII marker expansion in the active line scratch buffer.
+// On a rejected suffix scan, v0 remains equal to s1 and the separator bytes
+// are left untouched.
+func oddPrefixMarkerSpacingProgram() []byte {
+	const scan uint32 = 0x80081714
+	a := &miniAsm{labels: map[string]int{}}
+	w := a.w
+	// Displaced post-call s5 shift from 0x800815e4.
+	w(21<<16 | 21<<11 | 16<<6)
+	w(olADDIU(8, 29, 0x2a4))
+	w(olSUBU(9, 17, 8))
+	w(olADDIU(10, 9, -4))
+	w(olSLTIU(10, 10, 60))
+	a.b(4, 10, 0, "done")
+	w(olIType(12, 9, 10, 1))
+	a.b(5, 10, 0, "done")
+	w(olADDIU(11, 29, 0x2e4))
+	w(olIType(0x25, 17, 12, 0xfffe))
+	w(olORI(13, 0, 0x4081))
+	a.b(4, 12, 13, "tag_ok")
+	w(olORI(13, 0, 0xa0a0))
+	a.b(5, 12, 13, "done")
+	w(0)
+	a.label("tag_ok")
+	w(olLBU(12, 17, 0))
+	w(olADDIU(14, 17, -2))
+	w(olADDIU(12, 12, -0xc1))
+	w(olSLTIU(12, 12, 26))
+	a.b(4, 12, 0, "done")
+	w(olAddu(2, 17, 0))
+	a.label("prefix")
+	w(olLBU(13, 8, 0))
+	w(olADDIU(8, 8, 1))
+	w(olADDIU(13, 13, -0xa0))
+	w(olSLTIU(13, 13, 0x5b))
+	a.b(4, 13, 0, "done")
+	w(olAddu(15, 31, 0))
+	a.b(5, 8, 14, "prefix")
+	w(olADDIU(12, 0, 0xa0))
+	w(jalWord(scan))
+	w(olAddu(8, 17, 0))
+	a.b(4, 2, 17, "done")
+	w(olAddu(31, 15, 0))
+	w(olSB(12, 17, -2))
+	a.label("done")
+	w(olJR(31))
+	w(0)
+	a.resolve()
+	return words(a.words...)
+}
+
+// PlanOddPrefixMarkerSpacing installs the odd-prefix marker separator
+// normalizer in the authenticated alignment extent. Both 0xA0 0xA0 tags and
+// native 0x81 0x40 spaces before packed-ASCII marker expansions collapse into
+// a single narrow space while keeping total line byte parity invariant.
+func PlanOddPrefixMarkerSpacing(retail, current []byte) ([]byte, error) {
+	fail := func(s string) ([]byte, error) { return nil, fmt.Errorf("odd-prefix marker spacing: %s", s) }
+	if len(retail) != 667648 || len(current) != len(retail) || sha(retail) != OriginalEXESHA {
+		return fail("executable identity")
+	}
+	at := func(pc uint32) int { return int(pc - Base) }
+	if binary.LittleEndian.Uint32(current[at(alignmentCall):]) != jalWord(alignmentEntry) ||
+		binary.LittleEndian.Uint32(current[at(alignmentCall+4):]) != olADDIU(21, 21, -1) ||
+		!bytes.Equal(current[at(alignmentEntry):at(alignmentEnd)], alignmentPadProgram()) {
+		return fail("alignment extent preimage")
+	}
+	body := oddPrefixMarkerSpacingProgram()
+	if len(body) != int(alignmentEnd-alignmentEntry) {
+		return fail("body size")
+	}
+	out := bytes.Clone(current)
+	copy(out[at(alignmentEntry):at(alignmentEnd)], body)
+	return out, nil
+}
+
+// PlanOddMarkerTrailingSpace enables bit 0 (0xA0) in the dynamic marker
+// trailing-pad mask so a single trailing 0xA0 alignment pad followed by a
+// packed-ASCII space collapses into one space while keeping line parity intact.
+func PlanOddMarkerTrailingSpace(retail, current []byte) ([]byte, error) {
+	fail := func(s string) ([]byte, error) { return nil, fmt.Errorf("odd-marker trailing space: %s", s) }
+	if len(retail) != 667648 || len(current) != len(retail) || sha(retail) != OriginalEXESHA {
+		return fail("executable identity")
+	}
+	at := func(pc uint32) int { return int(pc - Base) }
+	const (
+		innerSplit        = 4
+		oldMask    uint32 = 1<<1 | 1<<7 | 1<<12 | 1<<13 | 1<<14 | 1<<31
+		newMask    uint32 = oldMask | 1
+	)
+	leaf := gpInnerWords()
+	oldORI := olORI(13, 13, oldMask&0xffff)
+	maskIdx := -1
+	for i := innerSplit; i < len(leaf.words); i++ {
+		if leaf.words[i] == oldORI {
+			if maskIdx >= 0 {
+				return fail("ambiguous inner mask instruction")
+			}
+			maskIdx = i
+		}
+	}
+	if maskIdx < 0 {
+		return fail("missing inner mask instruction")
+	}
+	maskPC := gSuffixSites[0].start + 12 + uint32((maskIdx-innerSplit)*4)
+	if binary.LittleEndian.Uint32(current[at(maskPC):]) != oldORI {
+		return fail("inner mask preimage")
+	}
+	out := bytes.Clone(current)
+	binary.LittleEndian.PutUint32(out[at(maskPC):], olORI(13, 13, newMask&0xffff))
+	return out, nil
+}

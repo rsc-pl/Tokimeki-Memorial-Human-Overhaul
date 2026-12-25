@@ -104,7 +104,7 @@
         {
           "offset": "0x204",
           "original": "こちらこそ。\n国立競技場目指して、\n頑張ってね。",
-          "text": "You too.\nAim for Nat'l Stadium!\nGive it your all!"
+          "text": "You too.\nAim for National Stadium!\nGive it your all!"
         },
         {
           "offset": "0x244",
@@ -124,7 +124,7 @@
         {
           "offset": "0x284",
           "original": "そうよ。\n国立競技場目指して、\n頑張ってね。",
-          "text": "That's right.\nAim for Nat'l Stadium!\nGive it your all!"
+          "text": "That's right.\nAim for National Stadium!\nGive it your all!"
         },
         {
           "offset": "0x2c0",
@@ -189,7 +189,7 @@
         {
           "offset": "0x83c",
           "original": "{G}、\nこの部だったんだ。",
-          "text": "Oh, {G}\nso you're in this club."
+          "text": "Oh, {G},\nso you're in this club."
         },
         {
           "offset": "0x854",
@@ -204,7 +204,7 @@
         {
           "offset": "0x8a8",
           "original": "{G}が、\n無理矢理に…。",
-          "text": "Wait, {G}\nyou forced me..."
+          "text": "Wait, {G},\nyou forced me..."
         },
         {
           "offset": "0x8c0",
@@ -249,7 +249,7 @@
         {
           "offset": "0xb68",
           "original": "{G}。\nこの部だったんだ。",
-          "text": "Oh, {G}\nso you're in this club."
+          "text": "Oh, {G},\nso you're in this club."
         },
         {
           "offset": "0xb80",
@@ -264,7 +264,7 @@
         {
           "offset": "0xbe8",
           "original": "{G}。\nこの部だったんだ。",
-          "text": "Oh, {G}\nso you're in this club."
+          "text": "Oh, {G},\nso you're in this club."
         },
         {
           "offset": "0xc00",
@@ -294,7 +294,7 @@
         {
           "offset": "0xed8",
           "original": "{G}、\nこの部だったんだ。",
-          "text": "Oh, {G}\nso you're in this club."
+          "text": "Oh, {G},\nso you're in this club."
         },
         {
           "offset": "0xef0",
@@ -324,7 +324,7 @@
         {
           "offset": "0x10d4",
           "original": "{G}、\nこの部だったんだ。",
-          "text": "Oh, {G}\nso you're in this club."
+          "text": "Oh, {G},\nso you're in this club."
         },
         {
           "offset": "0x10ec",
@@ -339,7 +339,7 @@
         {
           "offset": "0x1210",
           "original": "そうだよ。\n{G}、\nこれからよろしく。",
-          "text": "Yep.\nHi, {G}\nhope we get along."
+          "text": "Yep.\n{G},\nhope we get along."
         },
         {
           "offset": "0x1234",
@@ -354,7 +354,7 @@
         {
           "offset": "0x1288",
           "original": "{G}、\nこれからよろしく。",
-          "text": "Hi, {G}\nhope we get along."
+          "text": "{G},\nhope we get along."
         },
         {
           "offset": "0x12a0",
@@ -369,7 +369,7 @@
         {
           "offset": "0x1404",
           "original": "{G}、\nこれからよろしく。",
-          "text": "Hi, {G}\nhope we get along."
+          "text": "{G},\nhope we get along."
         },
         {
           "offset": "0x141c",
@@ -384,12 +384,12 @@
         {
           "offset": "0x1490",
           "original": "{G}、\nこれからよろしく。",
-          "text": "Hi, {G}\nhope we get along."
+          "text": "{G},\nhope we get along."
         },
         {
           "offset": "0x14a8",
           "original": "こちらこそ、よろしくね。\n国立競技場目指して\n頑張ってね。",
-          "text": "Same here!\nAim for Nat'l Stadium!\nGive it your all!"
+          "text": "Same here!\nAim for National Stadium!\nGive it your all!"
         },
         {
           "offset": "0x15fc",
@@ -399,7 +399,7 @@
         {
           "offset": "0x1620",
           "original": "{G}、\nこれからよろしく。",
-          "text": "Hi, {G}\nhope we get along."
+          "text": "{G},\nhope we get along."
         },
         {
           "offset": "0x1638",
@@ -409,57 +409,57 @@
         {
           "offset": "0x16e0",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x16e8",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x16f0",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x16f8",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1700",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1708",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1710",
           "original": "やぁ、{P}",
-          "text": "Yo, {P}"
+          "text": "Yo, {P}."
         },
         {
           "offset": "0x1718",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1720",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1728",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x1730",
           "original": "あっ、{P}",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         }
       ]
     }

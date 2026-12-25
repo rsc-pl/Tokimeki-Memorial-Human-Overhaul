@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -889,7 +889,7 @@
         {
           "offset": "0x1ec4",
           "original": "えっ、何が見れるの？",
-          "text": "Huh, see what?"
+          "text": "Huh? What's there\nto see?"
         },
         {
           "offset": "0x1edc",
@@ -1029,7 +1029,7 @@
         {
           "offset": "0x239c",
           "original": "えっ、何が見れるの？",
-          "text": "Huh, see what?"
+          "text": "Huh? What's there\nto see?"
         },
         {
           "offset": "0x23b4",
@@ -3221,7 +3221,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -3436,7 +3436,7 @@
         {
           "offset": "0x6e4",
           "original": "人の失敗を見に来たね。",
-          "text": "Here to see us fail?"
+          "text": "You came to watch\nus fail, didn't you?"
         },
         {
           "offset": "0x6fc",
@@ -4146,7 +4146,7 @@
         {
           "offset": "0x1dec",
           "original": "えっ、何が見れるの？",
-          "text": "Huh? See what?"
+          "text": "Huh? What's there\nto see?"
         },
         {
           "offset": "0x1e04",
@@ -4286,7 +4286,7 @@
         {
           "offset": "0x22d4",
           "original": "えっ、何が見れるの？",
-          "text": "Huh? See what?"
+          "text": "Huh? What's there\nto see?"
         },
         {
           "offset": "0x22ec",
@@ -4341,7 +4341,7 @@
         {
           "offset": "0x24c0",
           "original": "でもそろそろ、\n吹奏楽部に\n戻らないとね。",
-          "text": "But I should get\nback to the\nband."
+          "text": "But I should get\nback to\nthe band."
         },
         {
           "offset": "0x24ec",
@@ -4451,7 +4451,7 @@
         {
           "offset": "0x27f4",
           "original": "でも、そろそろ\n吹奏楽部に、\n戻らないとね。",
-          "text": "But I should get\nback to the\nband."
+          "text": "But I should get\nback to\nthe band."
         },
         {
           "offset": "0x2820",
@@ -5826,7 +5826,7 @@
         {
           "offset": "0x5488",
           "original": "えっ、何が見れるの？",
-          "text": "Huh? See what?"
+          "text": "Huh? What's there\nto see?"
         },
         {
           "offset": "0x54a0",
@@ -5966,7 +5966,7 @@
         {
           "offset": "0x5964",
           "original": "えっ、何が見れるの？",
-          "text": "Huh? See what?"
+          "text": "Huh? What's there\nto see?"
         },
         {
           "offset": "0x597c",
@@ -6338,7 +6338,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -6823,7 +6823,7 @@
         {
           "offset": "0xf60",
           "original": "芸術ねぇ。\nま、そういうことに\nしておきましょう。",
-          "text": "Art, huh?\nSure, let’s\ncall it that."
+          "text": "Art, huh?\nSure, let's\ncall it that."
         },
         {
           "offset": "0xf94",
@@ -8265,7 +8265,7 @@
         {
           "offset": "0x28",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x4c",
@@ -8790,7 +8790,7 @@
         {
           "offset": "0x116c",
           "original": "そう、そう、その調子。\n最後の文化祭、\n頑張りましょう。",
-          "text": "That's the spirit.\nOur last festival.\nLet's do our best."
+          "text": "That's the spirit.\nOur last cultural festival.\nLet's do our best."
         },
         {
           "offset": "0x11cc",
@@ -8825,7 +8825,7 @@
         {
           "offset": "0x12e4",
           "original": "そうそうその調子。\n最後の文化祭、\n頑張りましょう。",
-          "text": "That's the spirit.\nOur last festival.\nLet's do our best."
+          "text": "That's the spirit.\nOur last cultural festival.\nLet's do our best."
         },
         {
           "offset": "0x1338",
@@ -8865,7 +8865,7 @@
         {
           "offset": "0x144c",
           "original": "{G}のは当然だけど。\n俺の絵も評判よくて\n一安心だよ。",
-          "text": "Yours did well, {G}\nbut mine did too.\nPhew."
+          "text": "Yours did well, {G},\nbut mine did too.\nPhew."
         },
         {
           "offset": "0x1480",
@@ -8905,7 +8905,7 @@
         {
           "offset": "0x15a8",
           "original": "{G}のは当然だけど。\n俺の絵も評判よくて\n一安心だよ。",
-          "text": "Yours did well, {G}\nbut mine did too.\nPhew."
+          "text": "Yours did well, {G},\nbut mine did too.\nPhew."
         },
         {
           "offset": "0x15dc",
@@ -8945,7 +8945,7 @@
         {
           "offset": "0x1730",
           "original": "{G}のは当然だけど。\n俺の絵も評判よくて\n一安心だよ。",
-          "text": "Yours did well, {G}\nbut mine did too.\nPhew."
+          "text": "Yours did well, {G},\nbut mine did too.\nPhew."
         },
         {
           "offset": "0x1764",
@@ -9515,7 +9515,7 @@
         {
           "offset": "0x2a94",
           "original": "{G}の作った曲だから、\nみんな気合入ってたよ。",
-          "text": "You wrote it, {G}\nso we all gave it our all."
+          "text": "Everyone was fired up\nbecause you wrote it,\n{G}."
         },
         {
           "offset": "0x2ac0",
@@ -9540,7 +9540,7 @@
         {
           "offset": "0x2b68",
           "original": "{G}の作った曲だから、\nみんな気合入ってたのに、\n残念だなぁ。",
-          "text": "You wrote it, {G}\nso we all tried hard.\nToo bad."
+          "text": "You wrote it, {G},\nso we all tried hard.\nToo bad."
         },
         {
           "offset": "0x2ba4",
@@ -9565,7 +9565,7 @@
         {
           "offset": "0x2c48",
           "original": "{G}の作った曲だから、\nみんな気合入ってたよ。",
-          "text": "You wrote it, {G}\nso we all gave it our all."
+          "text": "Everyone was fired up\nbecause you wrote it,\n{G}."
         },
         {
           "offset": "0x2c74",
@@ -9590,7 +9590,7 @@
         {
           "offset": "0x2d18",
           "original": "{G}の作った曲だから、\nみんな気合入ってたのに、\n残念だなぁ。",
-          "text": "You wrote it, {G}\nso we all tried hard.\nToo bad."
+          "text": "You wrote it, {G},\nso we all tried hard.\nToo bad."
         },
         {
           "offset": "0x2d54",
@@ -9615,7 +9615,7 @@
         {
           "offset": "0x2df8",
           "original": "{G}の作った曲だから、\nみんな気合入ってたよ。",
-          "text": "You wrote it, {G}\nso we all gave it our all."
+          "text": "Everyone was fired up\nbecause you wrote it,\n{G}."
         },
         {
           "offset": "0x2e24",
@@ -9640,7 +9640,7 @@
         {
           "offset": "0x2ecc",
           "original": "{G}の作った曲だから、\nみんな気合入ってたのに、\n残念だなぁ。",
-          "text": "You wrote it, {G}\nso we all tried hard.\nToo bad."
+          "text": "You wrote it, {G},\nso we all tried hard.\nToo bad."
         },
         {
           "offset": "0x2f08",
@@ -9867,7 +9867,7 @@
         {
           "offset": "0x1dc",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x200",
@@ -9907,7 +9907,7 @@
         {
           "offset": "0x378",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x398",
@@ -9942,7 +9942,7 @@
         {
           "offset": "0x4b0",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x4d4",
@@ -9972,7 +9972,7 @@
         {
           "offset": "0x5a8",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x5c8",
@@ -10009,7 +10009,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -10409,7 +10409,7 @@
         {
           "offset": "0xdf4",
           "original": "まだ、ここにいるつもり？",
-          "text": "Planning to stay?"
+          "text": "Are you still planning\nto stay here?"
         },
         {
           "offset": "0xe10",
@@ -10514,7 +10514,7 @@
         {
           "offset": "0x1200",
           "original": "そうだろう、そうだろう。\nやっぱり俺達ゃ、\n友達だな。",
-          "text": "Right, right.\nWe really are\nbuddies."
+          "text": "Right, right.\nWe really\nare buddies."
         },
         {
           "offset": "0x1238",
@@ -11104,7 +11104,7 @@
         {
           "offset": "0x2540",
           "original": "あれっ、{G}がいない。\nどこに行ったんだろう。",
-          "text": "Huh? {G}'s not here.\nWhere'd she go?"
+          "text": "Huh? {G}'s\nnot here.\nWhere'd she go?"
         }
       ]
     }

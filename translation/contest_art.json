@@ -294,7 +294,7 @@
         {
           "offset": "0x728",
           "original": "ありがとう、{G}。\n見てくれたんだ。",
-          "text": "Thanks, {G}\nYou saw it."
+          "text": "Thanks, {G}.\nYou saw it."
         },
         {
           "offset": "0x74c",

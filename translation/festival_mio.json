@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -1084,7 +1084,7 @@
         {
           "offset": "0x2608",
           "original": "文芸部の方を、抜け出して\n来てしまったので…。",
-          "text": "I slipped out of\nthe Lit Club to come..."
+          "text": "I slipped out of\nthe Literature Club\nto come..."
         },
         {
           "offset": "0x2638",
@@ -1104,7 +1104,7 @@
         {
           "offset": "0x26c0",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x26e0",
@@ -1129,7 +1129,7 @@
         {
           "offset": "0x27b4",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x27d4",
@@ -1144,7 +1144,7 @@
         {
           "offset": "0x2844",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x2864",
@@ -1154,7 +1154,7 @@
         {
           "offset": "0x2898",
           "original": "あれ、文芸部って、\nここで、弁論大会でしょう？",
-          "text": "Isn't the Lit Club's\nspeech contest here?"
+          "text": "Isn't the Literature\nClub's speech\ncontest here?"
         },
         {
           "offset": "0x28c8",
@@ -1174,7 +1174,7 @@
         {
           "offset": "0x2970",
           "original": "あれ、文芸部って、\nここで、弁論大会でしょう？",
-          "text": "Isn't the Lit Club's\nspeech contest here?"
+          "text": "Isn't the Literature\nClub's speech\ncontest here?"
         },
         {
           "offset": "0x29a0",
@@ -1194,7 +1194,7 @@
         {
           "offset": "0x2a40",
           "original": "あれ、文芸部って、\nここで、弁論大会でしょう？",
-          "text": "Isn't the Lit Club's\nspeech contest here?"
+          "text": "Isn't the Literature\nClub's speech\ncontest here?"
         },
         {
           "offset": "0x2a70",
@@ -1224,7 +1224,7 @@
         {
           "offset": "0x2b58",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x2b78",
@@ -1254,7 +1254,7 @@
         {
           "offset": "0x2c88",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x2ca8",
@@ -1284,7 +1284,7 @@
         {
           "offset": "0x2dac",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x2dcc",
@@ -1814,7 +1814,7 @@
         {
           "offset": "0x418c",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x41ac",
@@ -1844,7 +1844,7 @@
         {
           "offset": "0x42a4",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x42c4",
@@ -1864,7 +1864,7 @@
         {
           "offset": "0x4350",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x4370",
@@ -2461,7 +2461,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -2756,7 +2756,7 @@
         {
           "offset": "0x8a4",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x8c4",
@@ -2776,7 +2776,7 @@
         {
           "offset": "0x948",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x968",
@@ -2796,7 +2796,7 @@
         {
           "offset": "0x9e8",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0xa08",
@@ -3031,7 +3031,7 @@
         {
           "offset": "0x11c8",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x11e8",
@@ -3146,7 +3146,7 @@
         {
           "offset": "0x15cc",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x15ec",
@@ -3261,7 +3261,7 @@
         {
           "offset": "0x19b8",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x19d8",
@@ -3526,7 +3526,7 @@
         {
           "offset": "0x22f0",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x2310",
@@ -3546,7 +3546,7 @@
         {
           "offset": "0x2394",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x23b4",
@@ -3566,7 +3566,7 @@
         {
           "offset": "0x2434",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x2454",
@@ -4346,7 +4346,7 @@
         {
           "offset": "0x3f30",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x3f50",
@@ -4366,7 +4366,7 @@
         {
           "offset": "0x3ff8",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x4018",
@@ -4376,7 +4376,7 @@
         {
           "offset": "0x4054",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x4074",
@@ -4606,7 +4606,7 @@
         {
           "offset": "0x47f0",
           "original": "あれ、文芸部って、\nここで、弁論大会でしょう？",
-          "text": "Isn't the Lit Club's\nspeech contest here?"
+          "text": "Isn't the Literature\nClub's speech\ncontest here?"
         },
         {
           "offset": "0x4820",
@@ -4626,7 +4626,7 @@
         {
           "offset": "0x48c8",
           "original": "あれ、文芸部って、\nここで、弁論大会でしょう？",
-          "text": "Isn't the Lit Club's\nspeech contest here?"
+          "text": "Isn't the Literature\nClub's speech\ncontest here?"
         },
         {
           "offset": "0x48f8",
@@ -4646,7 +4646,7 @@
         {
           "offset": "0x4998",
           "original": "あれ、文芸部って、\nここで、弁論大会でしょう？",
-          "text": "Isn't the Lit Club's\nspeech contest here?"
+          "text": "Isn't the Literature\nClub's speech\ncontest here?"
         },
         {
           "offset": "0x49c8",
@@ -4676,7 +4676,7 @@
         {
           "offset": "0x4aac",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x4acc",
@@ -4706,7 +4706,7 @@
         {
           "offset": "0x4bd8",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x4bf8",
@@ -4736,7 +4736,7 @@
         {
           "offset": "0x4cfc",
           "original": "{G}って、\n文芸部だったんだ…。",
-          "text": "{G}, you're\nin the Lit Club..."
+          "text": "{G}, you're in\nthe Literature Club..."
         },
         {
           "offset": "0x4d1c",
@@ -4778,7 +4778,7 @@
         {
           "offset": "0x28",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x4c",
@@ -5018,7 +5018,7 @@
         {
           "offset": "0x878",
           "original": "どうしたの、手伝おうか？",
-          "text": "Need a hand?"
+          "text": "What's wrong?\nNeed a hand?"
         },
         {
           "offset": "0x894",
@@ -5893,7 +5893,7 @@
         {
           "offset": "0x2868",
           "original": "はぁ、早く帰って\n休まないと…。",
-          "text": "Sigh, I need to\nhurry home and rest..."
+          "text": "Phew, I need to\nhurry home and rest..."
         },
         {
           "offset": "0x2894",
@@ -6180,7 +6180,7 @@
         {
           "offset": "0x210",
           "original": "一緒に、見学しない？",
-          "text": "Shall we look around?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x230",
@@ -6220,7 +6220,7 @@
         {
           "offset": "0x388",
           "original": "一緒に、見学しない？",
-          "text": "Shall we look around?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x3a8",
@@ -6255,7 +6255,7 @@
         {
           "offset": "0x4a8",
           "original": "一緒に、見学しない？",
-          "text": "Shall we look around?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x4c8",
@@ -6290,7 +6290,7 @@
         {
           "offset": "0x59c",
           "original": "一緒に、見学しない？",
-          "text": "Shall we look around?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x5bc",
@@ -6317,7 +6317,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -6427,7 +6427,7 @@
         {
           "offset": "0x344",
           "original": "良かった…。\nあまり自信が\n無かったので…。",
-          "text": "I'm glad...\nI wasn't very\nconfident..."
+          "text": "I'm glad...\nI wasn't\nvery confident..."
         },
         {
           "offset": "0x370",

@@ -264,7 +264,7 @@
         {
           "offset": "0xd10",
           "original": "か、{G}…。",
-          "text": "M-{G}..."
+          "text": "W-wait, {G}..."
         },
         {
           "offset": "0xd2c",
@@ -339,7 +339,7 @@
         {
           "offset": "0x13a4",
           "original": "あれ、{G}\nどこに行ったのかな？",
-          "text": "Hm, {G}\nwhere did she go?"
+          "text": "Hm, {G},\nwhere did she go?"
         },
         {
           "offset": "0x13c4",
@@ -419,7 +419,7 @@
         {
           "offset": "0x1810",
           "original": "遅いな、{G}。",
-          "text": "Late... {G}"
+          "text": "{G}'s late..."
         },
         {
           "offset": "0x1820",
@@ -469,7 +469,7 @@
         {
           "offset": "0x1aa8",
           "original": "鏡さ〜ん。",
-          "text": "Kagami-san"
+          "text": "Kagami-saaan!"
         },
         {
           "offset": "0x1ab4",

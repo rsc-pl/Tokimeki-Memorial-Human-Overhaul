@@ -4,9 +4,9 @@ Many interface labels are stored as indexed graphics rather than strings. Transl
 
 ## Indexed input images
 
-The translation graphics are supplied as PNG files. The Go loader accepts eight-bit indexed PNGs (colour type 3) without interlacing. It preserves pixel indices in row-major order. It also reads the palette and its alpha values; these are used when representing the image as a PNG, but a bitmap replacement writes indices rather than replacing the game's palette with the PNG palette.
+The translation graphics are supplied as PNG files. The Go loader accepts eight-bit indexed PNGs (color type 3) without interlacing. It preserves pixel indices in row-major order. It also reads the palette and its alpha values; these are used when representing the image as a PNG, but a bitmap replacement writes indices rather than replacing the game's palette with the PNG palette.
 
-Two images that look identical in an image editor can contain different palette indices. Reordering the palette, converting to RGB and back, or quantizing the image may change which colours the game selects. Keep the existing indexed representation and use the intended palette entries.
+Two images that look identical in an image editor can contain different palette indices. Reordering the palette, converting to RGB and back, or quantizing the image may change which colors the game selects. Keep the existing indexed representation and use the intended palette entries.
 
 The target bitmap can be four or eight bits per pixel. An eight-bit target stores one index per byte. A four-bit target stores two indices per byte, with the left pixel in the low nibble and the right pixel in the high nibble. A four-bit replacement PNG must still use the supported eight-bit indexed PNG format, but its selected pixels must have values from 0 to 15.
 

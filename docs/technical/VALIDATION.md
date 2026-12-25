@@ -38,9 +38,9 @@ The sector writer checks that every target sector is Mode 2 Form 1 before the fi
 
 ## Evidence from gameplay
 
-Successful composition establishes that the supplied source and translation can be combined under the toolchain's checks. It does not establish the behaviour of every event. The in-game results described in these manuals refer to the scenes and properties actually checked, such as the opening dialogue scroll and the automatic ending subtitles. The original event timing and rendering code may depend on the state of a running game, which cannot be inferred from a file hash.
+Successful composition establishes that the supplied source and translation can be combined under the toolchain's checks. It does not establish the behavior of every event. The in-game results described in these manuals refer to the scenes and properties actually checked, such as the opening dialogue scroll and the automatic ending subtitles. The original event timing and rendering code may depend on the state of a running game, which cannot be inferred from a file hash.
 
-For a reproducible visual check, build from the intended source and settings, start the new image and load an ordinary memory-card save near the relevant scene. An emulator save state can retain old executable code or cached graphics in memory. Loading a state made with another image is therefore not a reliable way to isolate the behaviour of a new executable modification.
+For a reproducible visual check, build from the intended source and settings, start the new image and load an ordinary memory-card save near the relevant scene. An emulator save state can retain old executable code or cached graphics in memory. Loading a state made with another image is therefore not a reliable way to isolate the behavior of a new executable modification.
 
 ## Implementation references
 

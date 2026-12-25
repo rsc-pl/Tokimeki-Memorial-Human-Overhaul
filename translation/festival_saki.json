@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -259,7 +259,7 @@
         {
           "offset": "0x880",
           "original": "あっ、{G}\nど、どうだった？",
-          "text": "Oh, {G},\nH-how was it?"
+          "text": "Oh, {G}!\nH-how was it?"
         },
         {
           "offset": "0x89c",
@@ -889,7 +889,7 @@
         {
           "offset": "0x1b90",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x1bac",
@@ -934,7 +934,7 @@
         {
           "offset": "0x1d08",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x1d24",
@@ -979,7 +979,7 @@
         {
           "offset": "0x1e8c",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x1ea8",
@@ -1391,7 +1391,7 @@
         {
           "offset": "0x144",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x15c",
@@ -1411,7 +1411,7 @@
         {
           "offset": "0x1b4",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x1cc",
@@ -1431,7 +1431,7 @@
         {
           "offset": "0x220",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x238",
@@ -1446,7 +1446,7 @@
         {
           "offset": "0x280",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x298",
@@ -1476,7 +1476,7 @@
         {
           "offset": "0x318",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x330",
@@ -1513,7 +1513,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は終了した。",
-          "text": "With that, the\nfestival was over."
+          "text": "With that, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -1748,7 +1748,7 @@
         {
           "offset": "0x6fc",
           "original": "今の人\n何を言ってたのかな？",
-          "text": "What were they\ntalking about?"
+          "text": "What was that\nspeech even about?"
         },
         {
           "offset": "0x718",
@@ -1773,7 +1773,7 @@
         {
           "offset": "0x7d8",
           "original": "今の人\n何を言ってたのかな？",
-          "text": "What were they\ntalking about?"
+          "text": "What was that\nspeech even about?"
         },
         {
           "offset": "0x7f4",
@@ -1783,7 +1783,7 @@
         {
           "offset": "0x81c",
           "original": "でも一生懸命\nやってたから、\n良かったと思うな。",
-          "text": "But they tried hard,\nso I think\nit was good."
+          "text": "Still, that took\nreal effort, so I\nthink it was good."
         },
         {
           "offset": "0x84c",
@@ -2028,7 +2028,7 @@
         {
           "offset": "0x1028",
           "original": "でも、やっぱりいいよ。\n大丈夫だと思うから。",
-          "text": "No, it's fine.\nI think he's okay."
+          "text": "No, it's fine.\nThe performer's okay."
         },
         {
           "offset": "0x1054",
@@ -2633,7 +2633,7 @@
         {
           "offset": "0x2294",
           "original": "あきらめないよう、\n応援したんだけど…。\nもう少し頑張って\n欲しかったなぁ…。",
-          "text": "I kept encouraging them\nnot to give up...\nI wish they'd tried\na little harder..."
+          "text": "I cheered the artist\non not to give up...\nJust a little more\neffort, you know..."
         },
         {
           "offset": "0x22e0",
@@ -2643,7 +2643,7 @@
         {
           "offset": "0x22ec",
           "original": "下手でも\n一生懸命描いた絵なら、\n喜んでもらうのに…。",
-          "text": "Even if it wasn't good,\nI'd be happy if they'd\nreally tried their best..."
+          "text": "Even a clumsy drawing\nwould make me happy\nif drawn with heart..."
         },
         {
           "offset": "0x2324",
@@ -2688,7 +2688,7 @@
         {
           "offset": "0x24a4",
           "original": "もうちょっと\n頑張って欲しかったなぁ。",
-          "text": "I wish they'd tried\na little harder."
+          "text": "I wish the artist had\ntried a little harder."
         },
         {
           "offset": "0x24cc",

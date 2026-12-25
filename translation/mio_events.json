@@ -19,7 +19,7 @@
         {
           "offset": "0x54",
           "original": "{P}、\nそ、そんなことは\nないですよ。",
-          "text": "{P},\nN-no, it's\nreally not."
+          "text": "{P},\nn-no, it's\nreally not."
         },
         {
           "offset": "0x78",
@@ -224,7 +224,7 @@
         {
           "offset": "0xdc8",
           "original": "{G}…。\n{G}…。",
-          "text": "Um, {G}\nHelloo, {G}"
+          "text": "Um, {G}...\nHelloo, {G}..."
         },
         {
           "offset": "0xde0",
@@ -254,7 +254,7 @@
         {
           "offset": "0xe9c",
           "original": "はい。\nあの…、本を読んでるとき\n私に声をかけましたか？",
-          "text": "Yes.\nUm... while I was reading,\ndid you call me?"
+          "text": "Yes.\nUm... did you call me\nwhile I was reading?"
         },
         {
           "offset": "0xed4",

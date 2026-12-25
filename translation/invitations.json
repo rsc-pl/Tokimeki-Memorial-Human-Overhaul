@@ -184,7 +184,7 @@
         {
           "offset": "0x13c",
           "original": "ラッキー。\nプラネタリウムに\n行こうよ。",
-          "text": "Lucky!\nLet's go to the\nplanetarium."
+          "text": "Lucky!\nLet's go to\nthe planetarium."
         },
         {
           "offset": "0x168",
@@ -474,7 +474,7 @@
         {
           "offset": "0x151c",
           "original": "だったら、\nプラネタリウムに\n行くわよ。",
-          "text": "Then we're\ngoing to the\nplanetarium."
+          "text": "Then we're\ngoing to\nthe planetarium."
         },
         {
           "offset": "0x1548",
@@ -489,7 +489,7 @@
         {
           "offset": "0x158c",
           "original": "だったら、\nゲームセンターに\n行くわよ。",
-          "text": "Then we're\ngoing to the\narcade."
+          "text": "Then we're\ngoing to\nthe arcade."
         },
         {
           "offset": "0x15b8",
@@ -1029,7 +1029,7 @@
         {
           "offset": "0x3c28",
           "original": "よろしければ、\nプラネタリウムに\n行きませんか？",
-          "text": "If it's no trouble,\nshall we go to the\nplanetarium?"
+          "text": "If it's no trouble,\nshall we go to\nthe planetarium?"
         },
         {
           "offset": "0x3c5c",
@@ -1534,7 +1534,7 @@
         {
           "offset": "0x5e10",
           "original": "あの…。\nスケートに\n行きませんか…？",
-          "text": "Um...\nwould you go\nskating...?"
+          "text": "Um...\nwould you\ngo skating...?"
         },
         {
           "offset": "0x5e40",
@@ -1614,7 +1614,7 @@
         {
           "offset": "0x6598",
           "original": "よかったら、\nプラネタリウムに\n行かない？",
-          "text": "If you like,\nwant to go to the\nplanetarium?"
+          "text": "If you like,\nwant to go to\nthe planetarium?"
         },
         {
           "offset": "0x65cc",

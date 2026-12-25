@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こんにちは。\n{P}。",
-          "text": "Hello,\n{P}"
+          "text": "Hello,\n{P}."
         },
         {
           "offset": "0x18",
@@ -59,7 +59,7 @@
         {
           "offset": "0x108",
           "original": "こんにちは。\n{P}。",
-          "text": "Hello,\n{P}"
+          "text": "Hello,\n{P}."
         },
         {
           "offset": "0x120",
@@ -209,7 +209,7 @@
         {
           "offset": "0xb1c",
           "original": "こ、こんにちは。\n{P}。",
-          "text": "H-hello,\n{P}"
+          "text": "H-hello,\n{P}."
         },
         {
           "offset": "0xb38",
@@ -259,7 +259,7 @@
         {
           "offset": "0xc64",
           "original": "こんにちは。\n{P}。",
-          "text": "Hello,\n{P}"
+          "text": "Hello,\n{P}."
         },
         {
           "offset": "0xc7c",
@@ -409,7 +409,7 @@
         {
           "offset": "0x177c",
           "original": "来たの？\n{P}。",
-          "text": "So you came,\n{P}"
+          "text": "So you came,\n{P}?"
         },
         {
           "offset": "0x1790",
@@ -459,7 +459,7 @@
         {
           "offset": "0x18d4",
           "original": "あなたも暇ね。\n{P}。",
-          "text": "You have nothing\nbetter to do, {P}"
+          "text": "You have nothing\nbetter to do, {P}."
         },
         {
           "offset": "0x18ec",
@@ -589,7 +589,7 @@
         {
           "offset": "0x23c8",
           "original": "こ、こんにちは。\n{P}。",
-          "text": "H-hello,\n{P}"
+          "text": "H-hello,\n{P}."
         },
         {
           "offset": "0x23e4",
@@ -634,12 +634,12 @@
         {
           "offset": "0x250c",
           "original": "{P}\n今日は\nとっても楽しかったわ。\nグッバイ、さよなら。",
-          "text": "{P}\ntoday was\nso much fun.\nGoodbye, sayonara."
+          "text": "{P}\nToday was\nso much fun.\nGoodbye, sayonara."
         },
         {
           "offset": "0x2548",
           "original": "ハーイ。\nこんにちは。\n{P}。",
-          "text": "Hi!\nKonnichiwa,\n{P}"
+          "text": "Hi!\nKonnichiwa,\n{P}."
         },
         {
           "offset": "0x2568",
@@ -789,7 +789,7 @@
         {
           "offset": "0x30f0",
           "original": "あら、{P}。",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x30fc",
@@ -844,7 +844,7 @@
         {
           "offset": "0x3288",
           "original": "あら、{P}。",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0x3294",
@@ -899,7 +899,7 @@
         {
           "offset": "0x33f8",
           "original": "こんにちは。\n{P}。",
-          "text": "Hello,\n{P}"
+          "text": "Hello,\n{P}."
         },
         {
           "offset": "0x3410",
@@ -999,7 +999,7 @@
         {
           "offset": "0x3e04",
           "original": "こ、こんにちは。\n{P}。",
-          "text": "H-hello,\n{P}"
+          "text": "H-hello,\n{P}."
         },
         {
           "offset": "0x3e20",
@@ -1029,7 +1029,7 @@
         {
           "offset": "0x3ee8",
           "original": "もう少し、\n身体が強かったら\n良かったんですけど…。",
-          "text": "If only I\nwere a little\nhealthier..."
+          "text": "If only\nI were\na little healthier..."
         },
         {
           "offset": "0x3f20",
@@ -1044,12 +1044,12 @@
         {
           "offset": "0x3f58",
           "original": "{P}\n今日は、楽しかったですね。\nそれでは、失礼します。",
-          "text": "{P}\ntoday was fun.\nGoodbye for now."
+          "text": "{P}\nToday was fun.\nGoodbye for now."
         },
         {
           "offset": "0x3f90",
           "original": "こんにちは。\n{P}。",
-          "text": "Hello,\n{P}"
+          "text": "Hello,\n{P}."
         },
         {
           "offset": "0x3fa8",
@@ -1244,7 +1244,7 @@
         {
           "offset": "0x4c10",
           "original": "{P}\n本日はありがとう\nございました。\nでは、失礼いたします。",
-          "text": "{P}\nthank you for\nsuch a lovely day.\nI should get going."
+          "text": "{P}\nThank you for\nsuch a lovely day.\nI should get going."
         },
         {
           "offset": "0x4c50",
@@ -1449,7 +1449,7 @@
         {
           "offset": "0x5800",
           "original": "よお、\n{P}。",
-          "text": "Yo,\n{P}"
+          "text": "Yo,\n{P}."
         },
         {
           "offset": "0x5810",
@@ -1579,7 +1579,7 @@
         {
           "offset": "0x61bc",
           "original": "あの…。\nこ、こんにちは。\n{P}。",
-          "text": "Um...\nH-hello,\n{P}"
+          "text": "Um...\nH-hello,\n{P}."
         },
         {
           "offset": "0x61e0",
@@ -1629,7 +1629,7 @@
         {
           "offset": "0x62fc",
           "original": "こんにちは。\n{P}。",
-          "text": "Hello,\n{P}"
+          "text": "Hello,\n{P}."
         },
         {
           "offset": "0x6314",
@@ -1759,7 +1759,7 @@
         {
           "offset": "0x6db0",
           "original": "こ、こんにちは。\n{P}。",
-          "text": "H-hello,\n{P}"
+          "text": "H-hello,\n{P}."
         },
         {
           "offset": "0x6dcc",
@@ -1809,7 +1809,7 @@
         {
           "offset": "0x6eec",
           "original": "こんにちは。\n{P}。",
-          "text": "Hello,\n{P}"
+          "text": "Hello,\n{P}."
         },
         {
           "offset": "0x6f04",
@@ -2059,7 +2059,7 @@
         {
           "offset": "0x7cb4",
           "original": "次は、\n絶叫マシンビビールに\n乗ろうぜ。",
-          "text": "Next,\nlet's ride the\nBibeer Screamer."
+          "text": "Next,\nlet's ride\nthe Frightmare."
         },
         {
           "offset": "0x7ce0",
@@ -2134,7 +2134,7 @@
         {
           "offset": "0x8404",
           "original": "あの…{P}",
-          "text": "Um... {P}"
+          "text": "Um... {P}."
         },
         {
           "offset": "0x840c",

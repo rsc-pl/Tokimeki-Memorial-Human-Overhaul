@@ -369,7 +369,7 @@
         {
           "offset": "0x650",
           "original": "はぁー。\n疲れた…。",
-          "text": "Sigh...\nI'm beat..."
+          "text": "Phew...\nI'm beat..."
         },
         {
           "offset": "0x664",
@@ -414,7 +414,7 @@
         {
           "offset": "0xda0",
           "original": "‥‥‥‥。\n一体、何を…。",
-          "text": "‥‥‥‥。\nWhat on earth...?"
+          "text": "......\nWhat on earth...?"
         },
         {
           "offset": "0xdbc",
@@ -529,7 +529,7 @@
         {
           "offset": "0x1140",
           "original": "どうしよう…。\n‥‥‥‥。\nよし、ちょっと覗いてやれ。",
-          "text": "What to do...\n‥‥‥‥。\nOkay, just a quick peek."
+          "text": "What to do...\n......\nOkay, just a quick peek."
         },
         {
           "offset": "0x1188",
@@ -734,7 +734,7 @@
         {
           "offset": "0x1978",
           "original": "はあ、はあ、はあ。",
-          "text": "Pant, pant, pant..."
+          "text": "Hah, hah, hah..."
         },
         {
           "offset": "0x198c",
@@ -744,7 +744,7 @@
         {
           "offset": "0x19d8",
           "original": "‥‥‥‥。\nもう、いやだぁー！！",
-          "text": "‥‥‥‥。\nNever agaaain!!"
+          "text": "......\nNever agaaain!!"
         },
         {
           "offset": "0x19fc",
@@ -1489,7 +1489,7 @@
         {
           "offset": "0x4c04",
           "original": "まさか俺に気があるんじゃ…。\n…………。",
-          "text": "Could she be into me...?\n…………。"
+          "text": "Could she be into me...?\n......"
         },
         {
           "offset": "0x4c2c",
@@ -1504,7 +1504,7 @@
         {
           "offset": "0x551c",
           "original": "あーっ…、あぶな…。",
-          "text": "Ah... look ou..."
+          "text": "Ah... look out..."
         },
         {
           "offset": "0x5544",

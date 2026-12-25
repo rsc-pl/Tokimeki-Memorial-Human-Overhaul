@@ -27,9 +27,9 @@ The native renderer uses different cell advances, including 14 and 16 screen uni
 
 See [Dialogue selection and presentation](DIALOGUE_SYSTEM.md) for the nameplate geometry and the correction to horizontal clearance when a line scrolls upward.
 
-## Drawing commands and colour
+## Drawing commands and color
 
-The native text drawing block at `0x8004EE10` uses textured sprites. A foreground sprite carries the position and texture coordinates for the selected glyph. The original shadow is a second sprite using the same glyph, black colour modulation and a one-pixel displacement in both axes. The colour lookup table (CLUT) selects the palette used by the texture. Colour modulation and the CLUT are separate parts of the drawing operation.
+The native text drawing block at `0x8004EE10` uses textured sprites. A foreground sprite carries the position and texture coordinates for the selected glyph. The original shadow is a second sprite using the same glyph, black color modulation and a one-pixel displacement in both axes. The color lookup table (CLUT) selects the palette used by the texture. Color modulation and the CLUT are separate parts of the drawing operation.
 
 The ending scene uses different CLUT identifiers for protagonist and heroine dialogue. The mode-to-palette mapping and visibility routine are described in [Ending subtitles](ENDING_SUBTITLES.md).
 
@@ -39,7 +39,7 @@ Sprite coordinates are signed 16-bit values in the packet. Offsets in the public
 
 The renderer links packets into an ordering table. The insertion routine at `0x8009EED0` prepends an entry. When several copies of a glyph are inserted after the foreground, the copies are drawn behind it. The resulting appearance depends on the draw order as well as the positions of the individual copies.
 
-The normal frame setup partitions packet storage into two areas of `0x10C00` bytes. A sprite packet occupies 16 bytes, but a call to the native allocator at `0x800490F0` with a request of 16 advances the physical packet pointer by 64 bytes. The allocation counter is expressed in four-byte units. Extra drawing commands must account for the allocator's actual behaviour rather than simply multiplying the number of sprites by sixteen.
+The normal frame setup partitions packet storage into two areas of `0x10C00` bytes. A sprite packet occupies 16 bytes, but a call to the native allocator at `0x800490F0` with a request of 16 advances the physical packet pointer by 64 bytes. The allocation counter is expressed in four-byte units. Extra drawing commands must account for the allocator's actual behavior rather than simply multiplying the number of sprites by sixteen.
 
 The subtitle outline uses up to four black copies per foreground glyph, including the original shadow slot. The modified block checks the active scene, text style, frame mode and remaining packet reserve. If there is insufficient reserve, the renderer draws only the first configured shadow. It does not allocate another font texture or enlarge the resident code region. The ordinary text path and the protagonist's ending text keep the native appearance. See [Ending subtitles](ENDING_SUBTITLES.md) for the configuration and the exact scope of this change.
 

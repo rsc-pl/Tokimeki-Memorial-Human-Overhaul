@@ -44,7 +44,7 @@ For example, the encoded pair `E1 A0` represents a lowercase `a` followed by a p
 
 The shared parser has separate, bounded handling for these joins. The full-name terminal-period routine recognizes an eligible packed Latin value followed by the corresponding encoded period, then reuses the trailing padding byte. It preserves the other contents of the name and the native terminator. This avoids changing the translation to compensate for an artifact of encoding. A gameplay sample confirmed that the unwanted gap before the period in a full-name introduction was removed.
 
-The shared inner-punctuation helper for `{G}`, `{P}` and `{p}` can also move an encoded padding byte past an attached punctuation mark or hyphen within a complete narrow-letter run. It preserves the encoded run length and explicit separator spaces. For example, an odd-length surname followed by `-kun` does not need a visible space before the hyphen. The park narrator uses a separate concatenation route: at the authenticated call at `0x80076D30`, a bounded helper moves the single trailing pair pad after the native `-san` suffix before returning to the original concatenation routine. These paths are integrated and verified by native instruction tests.
+The shared inner-punctuation helper for `{G}`, `{P}` and `{p}` also moves an encoded trailing padding byte past an attached punctuation mark, hyphen or following space within a complete narrow-letter run. It preserves the encoded run length and prevents both spurious gaps before punctuation and double spaces after odd-length names such as `Asahina-san`. An odd-prefix separator normalizer likewise collapses redundant blanks before dynamic names. The park narrator uses a separate concatenation route: at the authenticated call at `0x80076D30`, a bounded helper moves the single trailing pair pad after the native `-san` suffix before returning to the original concatenation routine. These paths are integrated and verified by native instruction tests.
 
 ## Telephone dialogue and line-break alignment
 
@@ -61,7 +61,7 @@ Corrected:   [15 bytes of prepared text] A0 20 [next line]
 
 The selected local telephone assembler checks each original newline while constructing its bounded output. It inserts an encoded space immediately before a delimiter at an odd position. The original line count, word order and control order are retained within this adapter. The corrected string is passed to the existing multiline wrapper, which can then separate the lines normally. This change has been checked against the actual wrapper instructions and confirmed in sampled calls involving Fujisaki and Kisaragi.
 
-The telephone renderer also distinguishes NPC nameplates from the player-speaker modes. Its layout adapter is limited to the appropriate call sites rather than changing the resident text geometry for every scene.
+The telephone renderer also distinguishes NPC nameplates from the player-speaker modes and coordinates continuation coordinates for four-or-more-line scrolling messages (such as answering-machine recordings) so scrolled lines clear long speaker labels without altering shorter calls. Its layout adapters are limited to the authenticated call sites rather than changing the resident text geometry for every scene.
 
 ## Scrolling in the opening scene
 
@@ -79,5 +79,6 @@ The original scroll code and dialogue remain intact. This corrected layout has b
 - [`npc_label_geometry.go`](../../internal/n20arch/npc_label_geometry.go), [`npc_formatted_length.go`](../../internal/n20arch/npc_formatted_length.go) and [`npc_coordinated_geometry.go`](../../internal/n20arch/npc_coordinated_geometry.go): ordinary NPC label positioning.
 - [`f_terminal_period.go`](../../internal/n20arch/f_terminal_period.go), [`gp_inner_punctuation.go`](../../internal/n20arch/gp_inner_punctuation.go), [`lowercase_p_join.go`](../../internal/n20arch/lowercase_p_join.go) and [`park_suffix_join.go`](../../internal/n20arch/park_suffix_join.go): scoped name and punctuation joins.
 - [`context_speaker.go`](../../internal/n20arch/context_speaker.go) and [`date_activity_surname.go`](../../internal/n20arch/date_activity_surname.go): contextual label destinations.
-- [`tel_p_address.go`](../../internal/n20arch/tel_p_address.go) and [`tel_inline_dialog_layout.go`](../../internal/n20arch/tel_inline_dialog_layout.go): local telephone text and layout.
+- [`tel_p_address.go`](../../internal/n20arch/tel_p_address.go), [`tel_inline_dialog_layout.go`](../../internal/n20arch/tel_inline_dialog_layout.go) and [`tel_scroll_line_clearance.go`](../../internal/n20arch/tel_scroll_line_clearance.go): local telephone text, layout and multiline scroll clearance.
+- [`protagonist_label_clearance.go`](../../internal/n20arch/protagonist_label_clearance.go): protagonist nameplate-to-body spacing across multiline and formatted routes.
 - [`prologue_scroll.go`](../../internal/n20arch/prologue_scroll.go): opening-scene scroll clearance.

@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -639,7 +639,7 @@
         {
           "offset": "0x1410",
           "original": "{G}が、そんな事\n言うなんて意外だなぁ。",
-          "text": "You said that, {G}?\nWhat a surprise."
+          "text": "I'm surprised you'd\nsay something like that,\n{G}."
         },
         {
           "offset": "0x1438",
@@ -1319,7 +1319,7 @@
         {
           "offset": "0x2954",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x2970",
@@ -1359,7 +1359,7 @@
         {
           "offset": "0x2a90",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x2aac",
@@ -1374,7 +1374,7 @@
         {
           "offset": "0x2b30",
           "original": "似てるけど、可愛くない。",
-          "text": "Looks like me, but not cute."
+          "text": "It looks like me,\nbut it's not cute."
         },
         {
           "offset": "0x2b4c",
@@ -1399,7 +1399,7 @@
         {
           "offset": "0x2bd4",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x2bf0",
@@ -1414,7 +1414,7 @@
         {
           "offset": "0x2c7c",
           "original": "似てるけど、可愛くない。",
-          "text": "Looks like me, but not cute."
+          "text": "It looks like me,\nbut it's not cute."
         },
         {
           "offset": "0x2c98",
@@ -1439,7 +1439,7 @@
         {
           "offset": "0x2d28",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x2d44",
@@ -2061,7 +2061,7 @@
         {
           "offset": "0x158",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x170",
@@ -2076,7 +2076,7 @@
         {
           "offset": "0x1c4",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x1dc",
@@ -2091,7 +2091,7 @@
         {
           "offset": "0x210",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x228",
@@ -2106,7 +2106,7 @@
         {
           "offset": "0x270",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x288",
@@ -2138,7 +2138,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は終了した。",
-          "text": "With that, the\nfestival was over."
+          "text": "With that, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -2673,7 +2673,7 @@
         {
           "offset": "0x10bc",
           "original": "{G}が、そんな事\n言うなんて意外だなぁ。",
-          "text": "You said that, {G}?\nWhat a surprise."
+          "text": "I'm surprised you'd\nsay something like that,\n{G}."
         },
         {
           "offset": "0x10e4",
@@ -3103,7 +3103,7 @@
         {
           "offset": "0x1ee8",
           "original": "そう？\n当たってないと\n思うんだけど。",
-          "text": "Really?\nI don't think it's\naccurate."
+          "text": "Really?\nI don't think\nit's accurate."
         },
         {
           "offset": "0x1f18",
@@ -3528,7 +3528,7 @@
         {
           "offset": "0x2b70",
           "original": "私の絵、見たかった？",
-          "text": "Wanted to see it?"
+          "text": "Did you want to\nsee my painting?"
         },
         {
           "offset": "0x2b88",
@@ -3593,7 +3593,7 @@
         {
           "offset": "0x2d7c",
           "original": "私の絵、見たかった？",
-          "text": "Wanted to see it?"
+          "text": "Did you want to\nsee my painting?"
         },
         {
           "offset": "0x2d94",

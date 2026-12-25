@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -859,7 +859,7 @@
         {
           "offset": "0x1e24",
           "original": "あれ、{G}がいない。\nショーの最中は\nいたんだけどなぁ…。",
-          "text": "Huh, no sign of {G}\nShe was here\nduring the show..."
+          "text": "Huh, no sign of {G}.\nShe was here\nduring the show..."
         },
         {
           "offset": "0x1e60",
@@ -1194,7 +1194,7 @@
         {
           "offset": "0x28a8",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x28c4",
@@ -1294,7 +1294,7 @@
         {
           "offset": "0x2cac",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x2cc8",
@@ -1349,7 +1349,7 @@
         {
           "offset": "0x2ee0",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x2efc",
@@ -1956,7 +1956,7 @@
         {
           "offset": "0x174",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x18c",
@@ -1981,7 +1981,7 @@
         {
           "offset": "0x208",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x220",
@@ -2001,7 +2001,7 @@
         {
           "offset": "0x2b8",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x2d0",
@@ -2036,7 +2036,7 @@
         {
           "offset": "0x3e8",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x400",
@@ -2063,7 +2063,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は終了した。",
-          "text": "With that, the\nfestival was over."
+          "text": "With that, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -2778,7 +2778,7 @@
         {
           "offset": "0x18bc",
           "original": "そ、そうですか。",
-          "text": "I-is that so."
+          "text": "I-is that so?"
         },
         {
           "offset": "0x18d0",
@@ -2913,7 +2913,7 @@
         {
           "offset": "0x1dfc",
           "original": "そ、そうだね。\n{G}には\nかなわないけどね…。",
-          "text": "Y-yeah.\nNot like you, {G}\nof course..."
+          "text": "Y-yeah.\nNot like you, {G},\nof course..."
         },
         {
           "offset": "0x1e28",

@@ -264,7 +264,7 @@
         {
           "offset": "0x6f694",
           "original": "文化祭に向けて部活をせねば\nでも病気で身体が動かない）",
-          "text": "Need club work for the fest,\nbut I'm too sick to move)"
+          "text": "Need club work for the fest,\nbut I'm too sick to move.)"
         },
         {
           "offset": "0x6f6cc",
@@ -334,12 +334,12 @@
         {
           "offset": "0x70e40",
           "original": "今日は、部活の練習日だ）",
-          "text": "Club practice today)"
+          "text": "Club practice today.)"
         },
         {
           "offset": "0x70e5c",
           "original": "今日は、部活の練習日だ）",
-          "text": "Club practice today)"
+          "text": "Club practice today.)"
         },
         {
           "offset": "0x70e78",

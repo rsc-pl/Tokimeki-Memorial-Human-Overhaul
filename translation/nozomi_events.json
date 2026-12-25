@@ -29,7 +29,7 @@
         {
           "offset": "0x90",
           "original": "だ、大丈夫よ。\nそんなにやわじゃ\nないから。",
-          "text": "I-I'm fine.\nI'm not that\nfragile."
+          "text": "I-I'm fine.\nI'm not\nthat fragile."
         },
         {
           "offset": "0xbc",
@@ -84,7 +84,7 @@
         {
           "offset": "0x2d4",
           "original": "き、{G}。\nわ、悪いんだけど、\n早く職員室に行こうよ。",
-          "text": "N-{G}.\nS-sorry, but can we\nhurry to the staff room?"
+          "text": "H-hey, {G}.\nS-sorry, but can we\nhurry to the staff room?"
         },
         {
           "offset": "0x308",

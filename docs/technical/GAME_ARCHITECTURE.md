@@ -73,7 +73,7 @@ The toolchain reads ISO9660 file data in logical blocks of 2048 bytes from the r
 
 The ISO reader also accounts for the supported disc's unusual first `CDROM` directory sector, where the subheader copies differ. This is a read-side compatibility provision. It does not authorize rewriting malformed sectors as ordinary Form 1 data.
 
-The normal build keeps the original file extents and lengths. It modifies the relevant user-data bytes in a copy of the data track, regenerates EDC/ECC for the changed Form 1 sectors and verifies the result. It does not rebuild the filesystem around relocated files or move streamed media to new LBAs. The separate audio track is retained. The [build system](BUILD_SYSTEM.md) describes how the verified image is produced.
+The normal build keeps the original file extents and lengths for fixed resources and streamed media. Authorized dialogue banks that outgrow their original capacity may expand into the blank Form 1 donor region at the end of Track 1 (LBAs 298369 to 298498, up to 130 sectors), updating only their ISO directory extents and authenticated overlay loaders. The writer modifies the relevant user-data bytes in a copy of the data track, regenerates EDC/ECC for the changed Form 1 sectors and verifies the result. Streamed media LBAs and the separate audio track are retained unchanged. The [build system](BUILD_SYSTEM.md) describes how the verified image and companion BPS patch archive are produced.
 
 ## Implementation references
 

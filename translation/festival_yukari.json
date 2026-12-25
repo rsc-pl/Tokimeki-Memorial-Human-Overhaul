@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -29,7 +29,7 @@
         {
           "offset": "0xa0",
           "original": "あ、急用を思い出しました。",
-          "text": "I recalled an urgent errand!"
+          "text": "Oh, I just remembered\nan urgent errand!"
         },
         {
           "offset": "0xc0",
@@ -124,7 +124,7 @@
         {
           "offset": "0x3cc",
           "original": "あれ、{G}がいない。\nショーの最中は\nいたんだけどなぁ…。",
-          "text": "Huh, no sign of {G}\nShe was here\nduring the show..."
+          "text": "Huh, no sign of {G}.\nShe was here\nduring the show..."
         },
         {
           "offset": "0x408",
@@ -659,7 +659,7 @@
         {
           "offset": "0x1830",
           "original": "そうですね。\n少しだけ時間が\nありますから…。",
-          "text": "Let me see.\nI have a little\ntime..."
+          "text": "Let me see.\nI have\na little time..."
         },
         {
           "offset": "0x1864",
@@ -674,7 +674,7 @@
         {
           "offset": "0x18c8",
           "original": "そうなんですか。\nそれでは、\nそろそろ失礼いたします。",
-          "text": "Is that so.\nWell then,\nI shall take my leave."
+          "text": "Is that so?\nWell then,\nI shall take my leave."
         },
         {
           "offset": "0x190c",
@@ -689,7 +689,7 @@
         {
           "offset": "0x1954",
           "original": "そうなんですか。\nそれでは、そろそろ…。",
-          "text": "Is that so.\nWell then, I should..."
+          "text": "Is that so?\nWell then, I should..."
         },
         {
           "offset": "0x1988",
@@ -809,7 +809,7 @@
         {
           "offset": "0x1d08",
           "original": "そうなんですか。\nそれでは、\nそろそろ失礼いたします。",
-          "text": "Is that so.\nWell then,\nI shall take my leave."
+          "text": "Is that so?\nWell then,\nI shall take my leave."
         },
         {
           "offset": "0x1d4c",
@@ -824,7 +824,7 @@
         {
           "offset": "0x1dbc",
           "original": "そうなんですか。\nそれでは、そろそろ…。",
-          "text": "Is that so.\nWell then, I should..."
+          "text": "Is that so?\nWell then, I should..."
         },
         {
           "offset": "0x1df0",
@@ -839,7 +839,7 @@
         {
           "offset": "0x1e48",
           "original": "そうなんですか。\nでは、そろそろ…。",
-          "text": "Is that so.\nWell, I should..."
+          "text": "Is that so?\nWell, I should..."
         },
         {
           "offset": "0x1e78",
@@ -934,17 +934,17 @@
         {
           "offset": "0x21e8",
           "original": "そうなんですか。\nそれでは、\nそろそろ失礼いたします。",
-          "text": "Is that so.\nWell then,\nI shall take my leave."
+          "text": "Is that so?\nWell then,\nI shall take my leave."
         },
         {
           "offset": "0x2224",
           "original": "そうなんですか。\nそれでは、そろそろ…。",
-          "text": "Is that so.\nWell then, I should..."
+          "text": "Is that so?\nWell then, I should..."
         },
         {
           "offset": "0x2250",
           "original": "そうなんですか。\nでは、そろそろ…。",
-          "text": "Is that so.\nWell, I should..."
+          "text": "Is that so?\nWell, I should..."
         },
         {
           "offset": "0x2278",
@@ -1329,7 +1329,7 @@
         {
           "offset": "0x2fd0",
           "original": "ボーッと見るものねぇ…。",
-          "text": "Gaze at in a daze..."
+          "text": "Things to look at\nwhile zoning out, huh..."
         },
         {
           "offset": "0x2fec",
@@ -1631,7 +1631,7 @@
         {
           "offset": "0x1a4",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x1bc",
@@ -1651,7 +1651,7 @@
         {
           "offset": "0x23c",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x254",
@@ -1671,7 +1671,7 @@
         {
           "offset": "0x2c8",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x2e0",
@@ -1691,7 +1691,7 @@
         {
           "offset": "0x344",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x35c",
@@ -1723,7 +1723,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は終了した。",
-          "text": "With that, the\nfestival was over."
+          "text": "With that, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -2783,7 +2783,7 @@
         {
           "offset": "0x25bc",
           "original": "そうなんですか。\nそういう結果でしたか。",
-          "text": "Is that so.\nSo that's the result."
+          "text": "Is that so?\nSo that's the result."
         },
         {
           "offset": "0x25e4",
@@ -3008,7 +3008,7 @@
         {
           "offset": "0x2e04",
           "original": "御尋ねしますけれども、\nハッキングというのは\nどういう事なのでしょう？",
-          "text": "If I may ask,\nwhat exactly is\nhacking?"
+          "text": "If I may ask,\nwhat exactly\nis hacking?"
         },
         {
           "offset": "0x2e4c",
@@ -3023,7 +3023,7 @@
         {
           "offset": "0x2ebc",
           "original": "それは、そうなんだけど。\n（本当にわかってるとは、\n思えないんだけど…。）",
-          "text": "Well, yes, but...\n(I doubt she really\nunderstands...)"
+          "text": "Well, yes, but...\n(I doubt she\nreally understands...)"
         },
         {
           "offset": "0x2f08",
@@ -3178,7 +3178,7 @@
         {
           "offset": "0x3450",
           "original": "わざわざよろしいですよ。\nそんなに大切なものじゃ\nありませんから。",
-          "text": "No need to bother.\nIt's not that\nimportant."
+          "text": "No need to bother.\nIt's not\nthat important."
         },
         {
           "offset": "0x3494",
@@ -3548,7 +3548,7 @@
         {
           "offset": "0x41c0",
           "original": "そうでしたか。\nそれを聴いたことは\nないと思います。",
-          "text": "Is that so.\nThen I don't think\nI've heard it."
+          "text": "Is that so?\nThen I don't think\nI've heard it."
         },
         {
           "offset": "0x41f4",

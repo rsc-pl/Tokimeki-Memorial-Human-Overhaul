@@ -715,6 +715,10 @@ func fullEnglishContentProof(source fullISOReader, english, combined map[string]
 }
 
 func fullSectorDeltas(source fullISOReader, modified map[string][]byte) ([]sectorDelta, error) {
+	relocated, err := PlanDialogueRelocations(source.iso, modified)
+	if err != nil {
+		return nil, err
+	}
 	used := map[int64]string{}
 	out := []sectorDelta{}
 	paths := make([]string, 0, len(modified))
@@ -724,8 +728,12 @@ func fullSectorDeltas(source fullISOReader, modified map[string][]byte) ([]secto
 	sort.Strings(paths)
 	for _, p := range paths {
 		e, ok := source.iso.Entries[p]
-		if !ok || e.IsDir || e.Size != int64(len(modified[p])) {
+		if !ok || e.IsDir {
 			return nil, fmt.Errorf("unexpected ISO extent %s", p)
+		}
+		if e.Size != int64(len(modified[p])) {
+			// Size changes were checked by PlanDialogueRelocations above.
+			continue
 		}
 		count := (e.Size + ps1.DataSize - 1) / ps1.DataSize
 		for _, other := range source.iso.Entries {
@@ -778,6 +786,13 @@ func fullSectorDeltas(source fullISOReader, modified map[string][]byte) ([]secto
 			}
 			out = append(out, sectorDelta{LBA: lba, Before: raw, After: next, Files: []string{p}})
 		}
+	}
+	for _, c := range relocated {
+		if who, ok := used[c.LBA]; ok {
+			return nil, fmt.Errorf("dialogue allocation overlaps %s", who)
+		}
+		used[c.LBA] = "dialogue extent"
+		out = append(out, sectorDelta{LBA: c.LBA, Before: c.Before, After: c.After, Files: []string{"dialogue extent"}})
 	}
 	sort.Slice(out, func(i, j int) bool { return out[i].LBA < out[j].LBA })
 	return out, nil

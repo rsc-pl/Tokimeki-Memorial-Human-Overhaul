@@ -19,7 +19,7 @@
         {
           "offset": "0x50",
           "original": "はぁ…。",
-          "text": "Sigh..."
+          "text": "Haaah..."
         },
         {
           "offset": "0x5c",
@@ -139,7 +139,7 @@
         {
           "offset": "0x7e8",
           "original": "ひ、{G}。\nこのスコアは何？",
-          "text": "Y-{G}.\nWhat is this score?"
+          "text": "W-wait, {G}.\nWhat is this score?"
         },
         {
           "offset": "0x804",
@@ -219,7 +219,7 @@
         {
           "offset": "0xc30",
           "original": "ひ、{G}。\nどうしたの？\nこのコインの山は…。",
-          "text": "Y-{G}.\nWhat's going on?\nWhat's this pile of coins?"
+          "text": "W-wait, {G}.\nWhat's going on?\nWhat's this pile of coins?"
         },
         {
           "offset": "0xc5c",
@@ -424,7 +424,7 @@
         {
           "offset": "0x18c0",
           "original": "ひ、{G}。\nどうしたの？",
-          "text": "Y-{G}.\nWhat's going on?"
+          "text": "W-wait, {G}.\nWhat's going on?"
         },
         {
           "offset": "0x18d8",
@@ -484,7 +484,7 @@
         {
           "offset": "0x1b08",
           "original": "ひ、{G}…。",
-          "text": "Y-{G}..."
+          "text": "W-wait, {G}..."
         },
         {
           "offset": "0x1cd8",

@@ -121,27 +121,39 @@ type imageCompositionPolicyResult struct {
 }
 
 type imageCompositionReport struct {
-	Schema              int                            `json:"schema"`
-	Status              string                         `json:"status"`
-	SafeToPatch         bool                           `json:"safe_to_patch"`
-	RuntimePass         bool                           `json:"runtime_pass"`
-	ImageBuilt          bool                           `json:"image_built"`
-	SourceCUE           string                         `json:"source_cue"`
-	CorpusJSONs         int                            `json:"corpus_jsons"`
-	CorpusSHA256        string                         `json:"corpus_sha256"`
-	CorpusStrings       int                            `json:"corpus_strings"`
-	CorpusDialogue      int                            `json:"corpus_dialogue"`
-	DeferredLongNames   int                            `json:"n10_deferred_long_names"`
-	EndingShadowOffset  int                            `json:"ending_shadow_offset_px,omitempty"`
-	EndingShadowOffsets [][2]int                       `json:"ending_shadow_offsets"`
-	NameEntryLabels     string                         `json:"name_entry_labels"`
-	AlignmentPads       int                            `json:"alignment_pads,omitempty"`
-	RendererInstalled   bool                           `json:"renderer_installed"`
-	SourceFallbackUsed  bool                           `json:"n10_source_fallback_used"`
-	EditorialWarning    string                         `json:"editorial_warning"`
-	GekoDecision        string                         `json:"geko_policy_decision"`
-	RuntimeBlocker      string                         `json:"runtime_blocker"`
-	Policies            []imageCompositionPolicyResult `json:"policies"`
+	DialogueLayouts           []DialogueLayout               `json:"dialogue_layouts,omitempty"`
+	Schema                    int                            `json:"schema"`
+	Status                    string                         `json:"status"`
+	SafeToPatch               bool                           `json:"safe_to_patch"`
+	RuntimePass               bool                           `json:"runtime_pass"`
+	ImageBuilt                bool                           `json:"image_built"`
+	SourceCUE                 string                         `json:"source_cue"`
+	CorpusJSONs               int                            `json:"corpus_jsons"`
+	CorpusSHA256              string                         `json:"corpus_sha256"`
+	CorpusStrings             int                            `json:"corpus_strings"`
+	CorpusDialogue            int                            `json:"corpus_dialogue"`
+	NamedExtendedDialogue     int                            `json:"named_extended_dialogue"`
+	ExtendedDialogue          int                            `json:"extended_dialogue"`
+	ScrolledDialogue          int                            `json:"scrolled_dialogue"`
+	DateExtendedDialogue      int                            `json:"date_extended_dialogue"`
+	CompactDialogue           int                            `json:"compact_dialogue"`
+	RecoveredDialogueBanks    int                            `json:"recovered_dialogue_banks"`
+	StorageCompactDialogue    int                            `json:"storage_compact_dialogue"`
+	RecoveredDialogueBytes    int                            `json:"recovered_dialogue_bytes"`
+	SharedDialogueSuffixBytes int                            `json:"shared_dialogue_suffix_bytes"`
+	AutoWrappedDialogue       int                            `json:"auto_wrapped_dialogue"`
+	DeferredLongNames         int                            `json:"n10_deferred_long_names"`
+	EndingShadowOffset        int                            `json:"ending_shadow_offset_px,omitempty"`
+	EndingShadowOffsets       [][2]int                       `json:"ending_shadow_offsets"`
+	NameEntryLabels           string                         `json:"name_entry_labels"`
+	AlignmentPads             int                            `json:"alignment_pads,omitempty"`
+	CustomGraphics            []CustomGraphicSummary         `json:"custom_graphics,omitempty"`
+	RendererInstalled         bool                           `json:"renderer_installed"`
+	SourceFallbackUsed        bool                           `json:"n10_source_fallback_used"`
+	EditorialWarning          string                         `json:"editorial_warning"`
+	GekoDecision              string                         `json:"geko_policy_decision"`
+	RuntimeBlocker            string                         `json:"runtime_blocker"`
+	Policies                  []imageCompositionPolicyResult `json:"policies"`
 }
 
 // composeFullEnglishPlan validates both name-layout policies and provides the
@@ -215,6 +227,14 @@ func composeFullEnglishSource(root string, source fullISOReader, paths []string,
 		report.RuntimeBlocker = err.Error()
 		return out()
 	}
+	return composeLoadedEnglishSource(root, source, paths, digest, report, w, selected, batch, shadowOffsets)
+}
+
+// The loaded batch is composed independently of file decoding. The caller
+// keeps the original corpus identity for the final frozen-input recheck.
+func composeLoadedEnglishSource(root string, source fullISOReader, paths []string, digest string, report imageCompositionReport, w io.Writer, selected *map[string][]byte, batch patchplan.Batch, shadowOffsets [][2]int) error {
+	out := func() error { return json.NewEncoder(w).Encode(report) }
+	var err error
 	report.CorpusStrings = len(batch.Strings)
 	report.CorpusDialogue = len(batch.Dialogue)
 	// Name-entry labels are loaded from translation/ only, with no hidden
@@ -256,8 +276,42 @@ func composeFullEnglishSource(root string, source fullISOReader, paths []string,
 	}
 	deferredNames = append(deferredNames, dialogueNames...)
 	report.DeferredLongNames = len(deferredNames)
+	nameBatch, report.AutoWrappedDialogue, err = autoWrapDialogueBatch(nameBatch)
+	if err != nil {
+		report.Status = "CORPUS_BLOCKED"
+		report.RuntimeBlocker = err.Error()
+		return out()
+	}
+	var dateReplyWrapped, bunkaAlignPads int
+	nameBatch, compactSame, compactGrown, compactRows, err := prepareReportedDialogueWithMode2(source, nameBatch, deferredNames, &dateReplyWrapped, &report.DialogueLayouts, &report.ExtendedDialogue, &report.NamedExtendedDialogue, &report.ScrolledDialogue, &report.DateExtendedDialogue, &report.RecoveredDialogueBanks, &report.StorageCompactDialogue, &report.RecoveredDialogueBytes, &report.SharedDialogueSuffixBytes, &bunkaAlignPads)
+	if err != nil {
+		report.Status = "CORPUS_BLOCKED"
+		report.RuntimeBlocker = err.Error()
+		return out()
+	}
+	report.AutoWrappedDialogue += dateReplyWrapped
+	report.CompactDialogue = compactRows
+	nameBatch, expandedDialogue, err := separateExpandedDialogue(source, nameBatch)
+	if err != nil {
+		report.Status = "CORPUS_BLOCKED"
+		report.RuntimeBlocker = err.Error()
+		return out()
+	}
+	for path, data := range compactGrown {
+		if _, exists := expandedDialogue[path]; exists {
+			report.Status = "CORPUS_BLOCKED"
+			report.RuntimeBlocker = "duplicate larger dialogue bank"
+			return out()
+		}
+		expandedDialogue[path] = data
+	}
 	engReport, english, err := patchplan.PlanBytes(source, nameBatch)
 	if err != nil {
+		report.Status = "CORPUS_BLOCKED"
+		report.RuntimeBlocker = err.Error()
+		return out()
+	}
+	if _, err = composeTelephoneReflow(source, nameBatch, english); err != nil {
 		report.Status = "CORPUS_BLOCKED"
 		report.RuntimeBlocker = err.Error()
 		return out()
@@ -268,6 +322,14 @@ func composeFullEnglishSource(root string, source fullISOReader, paths []string,
 		report.RuntimeBlocker = err.Error()
 		return out()
 	}
+	report.AlignmentPads += bunkaAlignPads
+	customGfx, err := composeCustomGraphics(root, source, english)
+	if err != nil {
+		report.Status = "CORPUS_BLOCKED"
+		report.RuntimeBlocker = err.Error()
+		return out()
+	}
+	report.CustomGraphics = customGfx
 	report.RendererInstalled = engReport.RendererInstalled
 	if !report.RendererInstalled {
 		report.Status = "CORPUS_BLOCKED"
@@ -557,7 +619,7 @@ func composeFullEnglishSource(root string, source fullISOReader, paths []string,
 			continue
 		}
 		festivalPath := "CDROM/EXEDIR/BUNKASAI.EXN"
-		if physical[festivalPath], e = n.PlanFestivalActivitySurname(overlays, physical[festivalPath]); e != nil {
+		if physical[festivalPath], e = n.PlanFestivalActivitySurnameWithNickname(overlays, physical[festivalPath]); e != nil {
 			item.Blocker = "festival activity surname integration: " + e.Error()
 			results = append(results, item)
 			continue
@@ -605,7 +667,7 @@ func composeFullEnglishSource(root string, source fullISOReader, paths []string,
 			results = append(results, item)
 			continue
 		}
-		if physical[tripPath], e = n.PlanSchoolTripNarratorGeometry(exe, physical["SLPM_86.053"], overlays["SHUGAKU.EXN"], physical[tripPath]); e != nil {
+		if physical[tripPath], e = n.PlanSchoolTripNarratorGeometryWithNickname(exe, physical["SLPM_86.053"], overlays["SHUGAKU.EXN"], physical[tripPath]); e != nil {
 			item.Blocker = "school trip narrator geometry integration: " + e.Error()
 			results = append(results, item)
 			continue
@@ -656,13 +718,77 @@ func composeFullEnglishSource(root string, source fullISOReader, paths []string,
 			results = append(results, item)
 			continue
 		}
+		if physical[entryPath], e = n.PlanPrologueSurnamePresentation(exe, physical["SLPM_86.053"], overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
+			item.Blocker = "prologue surname presentation integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if physical[entryPath], e = n.PlanNameEntryGeometry(exe, overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
+			item.Blocker = "keyboard geometry integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if physical[entryPath], e = n.PlanLoadScreenNameLayout(exe, overlays["NAME_ENT.EXN"], physical[entryPath]); e != nil {
+			item.Blocker = "load screen name layout integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
 		if physical["SLPM_86.053"], e = n.PlanEndingShadowLayers(exe, physical["SLPM_86.053"], shadowOffsets); e != nil {
 			item.Blocker = "ending shadow integration: " + e.Error()
 			results = append(results, item)
 			continue
 		}
+		if e = composeFullNameSeparator(exe, overlays, physical); e != nil {
+			item.Blocker = "full name separator integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if e = composeOrdinaryDialogueNickname(overlays, physical); e != nil {
+			item.Blocker = "dialogue nickname carrier integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if physical["SLPM_86.053"], e = n.PlanProtagonistLabelClearance(exe, physical["SLPM_86.053"]); e != nil {
+			item.Blocker = "protagonist label clearance integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if report.AlignmentPads > 0 {
+			if physical["SLPM_86.053"], e = n.PlanOddPrefixMarkerSpacing(exe, physical["SLPM_86.053"]); e != nil {
+				item.Blocker = "odd-prefix marker spacing integration: " + e.Error()
+				results = append(results, item)
+				continue
+			}
+		}
+		if physical["SLPM_86.053"], e = n.PlanOddMarkerTrailingSpace(exe, physical["SLPM_86.053"]); e != nil {
+			item.Blocker = "odd-marker trailing space integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if physical[answeringPath], e = n.PlanTELScrollLineClearance(exe, overlays["TEL.EXN"], physical[answeringPath]); e != nil {
+			item.Blocker = "TEL scroll line clearance integration: " + e.Error()
+			results = append(results, item)
+			continue
+		}
 		item.NPCLabelGeometry = "npc_frame_inset_runtime_not_proven"
 		item.NPCFormatterScratch = "npc_scratch_formatted_length_load_delay_runtime_not_proven"
+		if report.NamedExtendedDialogue > 0 {
+			if e = verifyNamedDialogueBudget(physical["SLPM_86.053"]); e != nil {
+				item.Blocker = e.Error()
+				results = append(results, item)
+				continue
+			}
+		}
+		if e = installCompactDialogue(physical, compactSame, compactRows); e != nil {
+			item.Blocker = "compact dialogue: " + e.Error()
+			results = append(results, item)
+			continue
+		}
+		if e = installExpandedDialogue(source, physical, expandedDialogue); e != nil {
+			item.Blocker = "dialogue allocation: " + e.Error()
+			results = append(results, item)
+			continue
+		}
 		files, edited, e := fullEnglishContentProof(source, english, physical)
 		if e != nil {
 			item.Status = "ENGLISH_CONTENT_BLOCKED"
@@ -732,6 +858,31 @@ func composeParkSuffix(retail []byte, originals, physical map[string][]byte) err
 	out, err := n.PlanParkSuffixJoin(retail, physical["SLPM_86.053"], overlays)
 	if err != nil {
 		return err
+	}
+	physical["SLPM_86.053"] = out
+	return nil
+}
+
+// Validate the composed overlay set before changing the resident name join.
+func composeFullNameSeparator(retail []byte, originals, physical map[string][]byte) error {
+	overlays := make(map[string][]byte, len(n.OverlaySHA))
+	for name, expected := range n.OverlaySHA {
+		original, present := originals[name]
+		if !present || fullHash(original) != expected {
+			return fmt.Errorf("full name separator: original overlay identity %s", name)
+		}
+		data, ok := physical["CDROM/EXEDIR/"+name]
+		if !ok {
+			data = original
+		}
+		if len(data) != len(original) {
+			return fmt.Errorf("full name separator: overlay size %s", name)
+		}
+		overlays[name] = data
+	}
+	out, e := n.PlanFullNameSeparator(retail, physical["SLPM_86.053"], overlays)
+	if e != nil {
+		return e
 	}
 	physical["SLPM_86.053"] = out
 	return nil

@@ -394,7 +394,7 @@
         {
           "offset": "0xa70",
           "original": "大丈夫かなぁ…。",
-          "text": "Will she be okay..."
+          "text": "Will she be okay...?"
         },
         {
           "offset": "0xa98",
@@ -419,7 +419,7 @@
         {
           "offset": "0xb00",
           "original": "大丈夫かなぁ…。",
-          "text": "Will she be okay..."
+          "text": "Will she be okay...?"
         },
         {
           "offset": "0xb28",
@@ -819,7 +819,7 @@
         {
           "offset": "0x2368",
           "original": "そうね…。\n私は、泳ぎにでも\n行こうかな。",
-          "text": "Let's see...\nMaybe I'll go\nswimming."
+          "text": "Let's see...\nMaybe I'll\ngo swimming."
         },
         {
           "offset": "0x2394",
@@ -2109,7 +2109,7 @@
         {
           "offset": "0x6f20",
           "original": "‥‥‥‥。\n（何だか、\nよくわかんない…。）",
-          "text": "‥‥‥‥。\n(I don't really\nget it...)"
+          "text": "......\n(I don't really\nget it...)"
         },
         {
           "offset": "0x6f5c",
@@ -2209,7 +2209,7 @@
         {
           "offset": "0x71cc",
           "original": "そ、そうだね。\n{G}もてるから。",
-          "text": "Y-yeah.\nYou're popular, {G}"
+          "text": "Y-yeah.\nYou're popular, {G}."
         },
         {
           "offset": "0x71ec",
@@ -2229,7 +2229,7 @@
         {
           "offset": "0x7274",
           "original": "そ、そうだね。\n{G}もてるから。",
-          "text": "Y-yeah.\nYou're popular, {G}"
+          "text": "Y-yeah.\nYou're popular, {G}."
         },
         {
           "offset": "0x7294",
@@ -2579,7 +2579,7 @@
         {
           "offset": "0x8ab0",
           "original": "あれ？\nもうすぐ{G}の\n誕生日だよね。",
-          "text": "Say,\n{G}, your\nbirthday's coming up?"
+          "text": "Say,\n{G}, isn't your\nbirthday soon?"
         },
         {
           "offset": "0x8ad4",
@@ -3019,7 +3019,7 @@
         {
           "offset": "0xa53c",
           "original": "あれ？\nもうすぐ{G}の\n誕生日だよね。",
-          "text": "Say,\n{G}, your\nbirthday's coming up?"
+          "text": "Say,\n{G}, isn't your\nbirthday soon?"
         },
         {
           "offset": "0xa560",
@@ -3829,7 +3829,7 @@
         {
           "offset": "0xd4ec",
           "original": "あれ？\nもうすぐ{G}の\n誕生日だよね。",
-          "text": "Say,\n{G}, your\nbirthday's coming up?"
+          "text": "Say,\n{G}, isn't your\nbirthday soon?"
         },
         {
           "offset": "0xd510",
@@ -3844,7 +3844,7 @@
         {
           "offset": "0xd544",
           "original": "‥‥‥‥。\n嬉しいです…。",
-          "text": "‥‥‥‥。\nI'm so happy..."
+          "text": "......\nI'm so happy..."
         },
         {
           "offset": "0xd570",
@@ -3964,7 +3964,7 @@
         {
           "offset": "0xd854",
           "original": "あ、あの…。\n会えなく\nなっちゃいますね。",
-          "text": "U-um...\nWe won't get to\nsee each other."
+          "text": "U-um...\nWe won't get to see\neach other anymore."
         },
         {
           "offset": "0xd880",
@@ -4289,7 +4289,7 @@
         {
           "offset": "0xef28",
           "original": "あれ？\nもうすぐ{G}の\n誕生日だよね。",
-          "text": "Say,\n{G}, your\nbirthday's coming up?"
+          "text": "Say,\n{G}, isn't your\nbirthday soon?"
         },
         {
           "offset": "0xef4c",

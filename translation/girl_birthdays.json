@@ -4557,12 +4557,12 @@
         {
           "offset": "0x12b8",
           "original": "‥‥‥‥。\n何か、御用？",
-          "text": "‥‥‥‥。\nDo you need something?"
+          "text": "......\nDo you need something?"
         },
         {
           "offset": "0x12d0",
           "original": "うっ、詩織のやつ。\n何だか\n怒ってるみたいだぞ。",
-          "text": "Yikes, Shiori\nsounds kind of\nangry."
+          "text": "Yikes,\nShiori sounds\nkind of angry."
         },
         {
           "offset": "0x1300",
@@ -4682,7 +4682,7 @@
         {
           "offset": "0x212c",
           "original": "‥‥‥‥。\n何？",
-          "text": "‥‥‥‥。\nWhat?"
+          "text": "......\nWhat?"
         },
         {
           "offset": "0x2140",
@@ -4692,7 +4692,7 @@
         {
           "offset": "0x215c",
           "original": "‥‥‥‥。\n開けても、いいわよね？",
-          "text": "‥‥‥‥。\nI may open it, yes?"
+          "text": "......\nI may open it, yes?"
         },
         {
           "offset": "0x2180",
@@ -4722,7 +4722,7 @@
         {
           "offset": "0x2268",
           "original": "‥‥。\nがらくたね…。\n研究の足しにもならないわ。",
-          "text": "‥‥。\nJunk...\nUseless even for research."
+          "text": "...\nJunk...\nUseless even for research."
         },
         {
           "offset": "0x22a0",
@@ -4917,12 +4917,12 @@
         {
           "offset": "0x2880",
           "original": "‥‥‥‥。\nこの私に、何か用？",
-          "text": "‥‥‥‥。\nYou have business with ME?"
+          "text": "......\nYou have business with ME?"
         },
         {
           "offset": "0x28a0",
           "original": "うっ、{G}。\n何だか\n怒ってるみたいだぞ。",
-          "text": "Gulp. {G}\nsounds kind of\nangry."
+          "text": "Uh-oh... {G}\nsounds kind of\nangry."
         },
         {
           "offset": "0x28c8",
@@ -5382,7 +5382,7 @@
         {
           "offset": "0x4afc",
           "original": "‥‥。\nあ、ありがとう\nございました…。",
-          "text": "‥‥。\nTh-thank you\nvery much..."
+          "text": "...\nTh-thank you\nvery much..."
         },
         {
           "offset": "0x4b28",
@@ -5472,7 +5472,7 @@
         {
           "offset": "0x5240",
           "original": "‥‥あっ。\n今日は、私のお誕生日でした。\n開けてもよろしいですか？",
-          "text": "‥‥Oh.\nIt's my birthday today.\nMay I open it?"
+          "text": "...Oh.\nIt's my birthday today.\nMay I open it?"
         },
         {
           "offset": "0x5284",
@@ -5662,7 +5662,7 @@
         {
           "offset": "0x5d14",
           "original": "‥‥‥‥。\n何だよ？",
-          "text": "‥‥‥‥。\nWhat?"
+          "text": "......\nWhat?"
         },
         {
           "offset": "0x5d2c",
@@ -5912,7 +5912,7 @@
         {
           "offset": "0x647c",
           "original": "うっ、{G}。\n何だか\n怒ってるみたいだぞ。",
-          "text": "Gulp. {G}\nsounds kind of\nangry."
+          "text": "Uh-oh... {G}\nsounds kind of\nangry."
         },
         {
           "offset": "0x64a4",
@@ -6032,7 +6032,7 @@
         {
           "offset": "0x731c",
           "original": "‥‥‥‥。\n何だよ？",
-          "text": "‥‥‥‥。\nWhat?"
+          "text": "......\nWhat?"
         },
         {
           "offset": "0x7334",
@@ -6282,7 +6282,7 @@
         {
           "offset": "0x7a90",
           "original": "うっ、{G}。\n何だか\n怒ってるみたいだぞ。",
-          "text": "Gulp. {G}\nsounds kind of\nangry."
+          "text": "Uh-oh... {G}\nsounds kind of\nangry."
         },
         {
           "offset": "0x7ab8",
@@ -6347,7 +6347,7 @@
         {
           "offset": "0x8798",
           "original": "‥‥‥‥。\nあ、ありがとうございます。\n開けても、いいですか？",
-          "text": "‥‥‥‥。\nTh-thank you very much.\nMay I open it?"
+          "text": "......\nTh-thank you very much.\nMay I open it?"
         },
         {
           "offset": "0x87d8",
@@ -6437,7 +6437,7 @@
         {
           "offset": "0x8ab4",
           "original": "‥‥‥‥。\nありがとうございました。",
-          "text": "‥‥‥‥。\nThank you very much."
+          "text": "......\nThank you very much."
         },
         {
           "offset": "0x8adc",
@@ -6847,7 +6847,7 @@
         {
           "offset": "0xa60c",
           "original": "‥‥。\n開けてもいいですか？",
-          "text": "‥‥。\nCan I open it?"
+          "text": "...\nCan I open it?"
         },
         {
           "offset": "0xa628",
@@ -6927,7 +6927,7 @@
         {
           "offset": "0xac1c",
           "original": "{G}。",
-          "text": "Hi, {G}"
+          "text": "Hi, {G}."
         },
         {
           "offset": "0xac20",

@@ -319,7 +319,7 @@
         {
           "offset": "0xa68",
           "original": "あっ、{P}。",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0xa78",
@@ -409,7 +409,7 @@
         {
           "offset": "0xce0",
           "original": "あっ、{P}。",
-          "text": "Oh, {P}"
+          "text": "Oh, {P}."
         },
         {
           "offset": "0xcf0",
@@ -724,7 +724,7 @@
         {
           "offset": "0x1550",
           "original": "へ、変だよね、\nあんなに頑張ったのにね。",
-          "text": "I-it's weird, isn't it.\nYou tried so hard."
+          "text": "I-it's weird, isn't it?\nYou tried so hard."
         },
         {
           "offset": "0x1578",
@@ -754,7 +754,7 @@
         {
           "offset": "0x1600",
           "original": "あら、そうなんですか？\nでも、きっと大丈夫ですね。",
-          "text": "Oh, is that so?\nBut I'm sure you'll win."
+          "text": "Oh, really?\nBut I'm sure you'll win."
         },
         {
           "offset": "0x1634",
@@ -1224,7 +1224,7 @@
         {
           "offset": "0x2284",
           "original": "ありがとう。\n{G}のお守り、\n効いたね。",
-          "text": "Thanks.\nYour charm, {G}\nreally worked."
+          "text": "Thanks.\nYour charm, {G},\nreally worked."
         },
         {
           "offset": "0x22a8",
@@ -1509,7 +1509,7 @@
         {
           "offset": "0x537c",
           "original": "に、{G}？",
-          "text": "N-{G}?"
+          "text": "{G}?"
         },
         {
           "offset": "0x5384",

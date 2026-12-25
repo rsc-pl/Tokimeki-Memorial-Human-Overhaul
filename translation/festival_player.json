@@ -29,7 +29,7 @@
         {
           "offset": "0x90",
           "original": "あっ、丁度いいところに、\n{G}が現れたぞ。",
-          "text": "Oh, perfect timing!\n{G} just showed up!"
+          "text": "Oh, perfect timing!\n{G}'s here!"
         },
         {
           "offset": "0xb8",
@@ -119,17 +119,17 @@
         {
           "offset": "0x314",
           "original": "文芸部は、詩集の展示だ。\n早く、準備しなきゃ。",
-          "text": "Literature: poetry.\nBetter get ready."
+          "text": "It's the Literature Club's\npoetry exhibit.\nI'd better get ready."
         },
         {
           "offset": "0x348",
           "original": "文芸部は、文集の展示だ。\n早く、準備しなきゃ。",
-          "text": "Literature: essays.\nBetter get ready."
+          "text": "It's the Literature Club's\nessay exhibit.\nI'd better get ready."
         },
         {
           "offset": "0x37c",
           "original": "文芸部は、体育館で\n弁論大会だ。\n早く、準備しなきゃ。",
-          "text": "Literature: speech\ncontest in the gym.\nBetter get ready."
+          "text": "Lit Club's speech\ncontest is in the gym.\nBetter get ready."
         },
         {
           "offset": "0x3b8",
@@ -439,7 +439,7 @@
         {
           "offset": "0x10d8",
           "original": "そうだろう、そうだろう。\nやっぱり俺達ゃ、\n友達だな。",
-          "text": "Right, right.\nWe really are\nbuddies."
+          "text": "Right, right.\nWe really\nare buddies."
         },
         {
           "offset": "0x1110",
@@ -509,7 +509,7 @@
         {
           "offset": "0x12d8",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         }
       ]
     },
@@ -731,7 +731,7 @@
         {
           "offset": "0x5f0",
           "original": "‥‥。\nと、とりあえず、\n貰っておくわね…。",
-          "text": "‥‥。\nW-well, for now,\nI'll take it..."
+          "text": "...\nW-well, for now,\nI'll take it..."
         },
         {
           "offset": "0x620",
@@ -791,7 +791,7 @@
         {
           "offset": "0x7f0",
           "original": "あっ、\nちょっと待ってよ、{G}。",
-          "text": "Oh,\nwait a sec, {G}."
+          "text": "Oh, wait a sec,\n{G}."
         },
         {
           "offset": "0x810",
@@ -811,12 +811,12 @@
         {
           "offset": "0x898",
           "original": "今度こそ本当に、\n文化祭が終了した。",
-          "text": "And this time, the\nfestival really ended."
+          "text": "And this time, the cultural\nfestival really ended."
         },
         {
           "offset": "0x8c0",
           "original": "\n　　　　　　　そして…",
-          "text": "\n　　　　　　　And then..."
+          "text": "\n              And then..."
         },
         {
           "offset": "0x8dc",
@@ -831,7 +831,7 @@
         {
           "offset": "0x93c",
           "original": "今日は{G}の誕生日だ。\nプレゼントを用意して\nおいたんだ。",
-          "text": "It's {G}'s birthday\nI made sure\nto bring a present."
+          "text": "It's {G}'s birthday.\nI made sure\nto bring a present."
         },
         {
           "offset": "0x978",
@@ -851,12 +851,12 @@
         {
           "offset": "0x9f8",
           "original": "{G}、どうしたの？",
-          "text": "{G}, what's wrong?"
+          "text": "What's wrong,\n{G}?"
         },
         {
           "offset": "0x1484",
           "original": "{G}。",
-          "text": "{G}"
+          "text": "{G}."
         },
         {
           "offset": "0x1488",
@@ -866,7 +866,7 @@
         {
           "offset": "0x1490",
           "original": "{P}。",
-          "text": "{P}"
+          "text": "{P}."
         }
       ]
     },

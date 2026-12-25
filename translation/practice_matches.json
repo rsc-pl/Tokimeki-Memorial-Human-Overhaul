@@ -929,7 +929,7 @@
         {
           "offset": "0x1838",
           "original": "あぁ、そうかよ。\nじゃあな、{G}。",
-          "text": "Oh, is that so?\nSee ya, {G}."
+          "text": "Oh, yeah?\nSee ya, {G}."
         },
         {
           "offset": "0x1858",
@@ -959,7 +959,7 @@
         {
           "offset": "0x3454",
           "original": "{P}。",
-          "text": "{P}"
+          "text": "{P}."
         }
       ]
     }

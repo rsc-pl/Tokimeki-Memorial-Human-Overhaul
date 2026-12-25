@@ -669,7 +669,7 @@
         {
           "offset": "0x2430",
           "original": "い、いや。\n何てこと無いよ。\n（{G}の頼みだもん。）",
-          "text": "N-no.\nIt was nothing.\n(Anything for {G})"
+          "text": "N-no.\nIt was nothing.\n(Anything for {G}.)"
         },
         {
           "offset": "0x2758",
@@ -734,7 +734,7 @@
         {
           "offset": "0x295c",
           "original": "{G}の部屋に行ってみよう。{q}もう少し待つ",
-          "text": "Go to {G}'s room.{q}Wait a little longer"
+          "text": "Go to {G}'s room.{q}Wait a little longer."
         },
         {
           "offset": "0x2990",
@@ -749,7 +749,7 @@
         {
           "offset": "0x29cc",
           "original": "に、{G}大丈夫？",
-          "text": "N-{G}, are you okay?"
+          "text": "Hey, {G}, you okay?"
         },
         {
           "offset": "0x29dc",
@@ -839,7 +839,7 @@
         {
           "offset": "0x301c",
           "original": "{G}。",
-          "text": "Um, {G}"
+          "text": "Um, {G}."
         },
         {
           "offset": "0x3020",

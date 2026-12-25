@@ -887,6 +887,9 @@ func usage() {
 	fmt.Println("  tokimemo emulator [CUE]      Launch DuckStation")
 	fmt.Println("  tokimemo emulator-built      Launch verified English build in DuckStation")
 	fmt.Println("  tokimemo legacy SCRIPT.py    Run inherited tooling")
+	fmt.Println("  tokimemo export-readme       Export README as raw-link Markdown and forum BBCode")
+	fmt.Println("  tokimemo export-graphics     Export editable game graphic PNGs and PS1 guides")
+	fmt.Println("  tokimemo preview-graphics    Convert edited PNG to PS1 CLUT and write preview")
 	fmt.Println("  tokimemo help                Show this help")
 }
 
@@ -969,6 +972,7 @@ func entry(root, cmd string, args []string) error {
 	case "native-plan":
 		return cmdNativePlan(root, args)
 	case "dialogue-budget":
+		fmt.Fprintln(commandOutput, "Original-slot diagnostic only; use preflight for the authoritative complete-corpus budget check.")
 		return cmdDialogueBudget(root, args)
 	case "native-plan-parity":
 		return cmdNativePlan(root, append([]string{"--compare-python", "--summary"}, args...))
@@ -993,6 +997,12 @@ func entry(root, cmd string, args []string) error {
 		return inspect(p)
 	case "config":
 		return cmdConfig(root, args)
+	case "export-readme":
+		return cmdExportReadme(root, args)
+	case "export-graphics":
+		return cmdExportGraphics(root, args)
+	case "preview-graphics":
+		return cmdPreviewGraphics(root, args)
 	case "build":
 		return cmdBuild(root, args, false)
 	case "build-proof":

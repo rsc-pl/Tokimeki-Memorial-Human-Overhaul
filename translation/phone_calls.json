@@ -585,7 +585,7 @@
         {
           "offset": "0xff80",
           "original": "なんだ、そうなの。",
-          "text": "Oh, is that it."
+          "text": "Oh, is that it?"
         },
         {
           "offset": "0xff94",
@@ -635,7 +635,7 @@
         {
           "offset": "0x10138",
           "original": "もうちょっと、\n早く、誘って下されば\n良かったのに。",
-          "text": "If only you had\nasked me a little\nsooner."
+          "text": "If only you had\nasked me\na little sooner."
         },
         {
           "offset": "0x1016c",
@@ -1100,17 +1100,17 @@
         {
           "offset": "0x1136c",
           "original": "‥‥‥‥。\n何か、御用？",
-          "text": "‥‥‥‥。\nCan I help you?"
+          "text": "......\nCan I help you?"
         },
         {
           "offset": "0x11384",
           "original": "‥‥‥‥。\n何か、御用ですか。",
-          "text": "‥‥‥‥。\nIs there something?"
+          "text": "......\nIs there something?"
         },
         {
           "offset": "0x113a4",
           "original": "‥‥‥‥。\nこの私に、何か用？",
-          "text": "‥‥‥‥。\nWhat do you want with me?"
+          "text": "......\nWhat do you want with me?"
         },
         {
           "offset": "0x113c4",
@@ -1130,7 +1130,7 @@
         {
           "offset": "0x11410",
           "original": "……。\n何か、用かよ。",
-          "text": "……。\nWhat do you want?"
+          "text": "......\nWhat do you want?"
         },
         {
           "offset": "0x11428",
@@ -1145,7 +1145,7 @@
         {
           "offset": "0x114a4",
           "original": "‥‥‥‥。\n御用件は、何でしょう。",
-          "text": "‥‥‥‥。\nWhat is it you need?"
+          "text": "......\nWhat is it you need?"
         },
         {
           "offset": "0x114c8",
@@ -1255,7 +1255,7 @@
         {
           "offset": "0x1192c",
           "original": "‥‥‥‥。\nあの…。",
-          "text": "‥‥‥‥。\nUm..."
+          "text": "......\nUm..."
         },
         {
           "offset": "0x11940",
@@ -1265,12 +1265,12 @@
         {
           "offset": "0x11a34",
           "original": "ふーん。\nそうなの。\nそれじゃ。",
-          "text": "Hmm.\nIs that so.\nBye."
+          "text": "Hmm.\nI see.\nBye."
         },
         {
           "offset": "0x11a54",
           "original": "そうなんですか。\nでは、失礼します。",
-          "text": "Is that so.\nGoodbye, then."
+          "text": "Is that so?\nGoodbye, then."
         },
         {
           "offset": "0x11a78",
@@ -1650,7 +1650,7 @@
         {
           "offset": "0x12d28",
           "original": "………………。\nひどすぎます。",
-          "text": "………………。\nThat's too cruel."
+          "text": "......\nThat's too cruel."
         },
         {
           "offset": "0x12d48",
@@ -1850,7 +1850,7 @@
         {
           "offset": "0x135dc",
           "original": "はぁ、またか…。",
-          "text": "Sigh, again..."
+          "text": "Ugh, again..."
         },
         {
           "offset": "0x135f0",
@@ -1940,7 +1940,7 @@
         {
           "offset": "0x13870",
           "original": "それは、良かった。\nでも、誰に？",
-          "text": "That's nice.\nBut who is it?"
+          "text": "That's nice.\nBut to who?"
         },
         {
           "offset": "0x13890",
@@ -2957,7 +2957,7 @@
         {
           "offset": "0xcd38",
           "original": "俺は、とりあえず\n{G}の機嫌を\nとることにした。）",
-          "text": "So for now, I'd try\nto please {G}\nsomehow.)"
+          "text": "For now, I decided\nto cheer {G} up\nsomehow.)"
         },
         {
           "offset": "0xcd8c",

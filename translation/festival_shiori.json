@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -329,7 +329,7 @@
         {
           "offset": "0xaac",
           "original": "文芸部って、\n文集の展示でしょう？",
-          "text": "Lit Club shows\nanthologies, right?"
+          "text": "The Literature Club shows\nanthologies, right?"
         },
         {
           "offset": "0xad0",
@@ -414,7 +414,7 @@
         {
           "offset": "0xd3c",
           "original": "あっ、{G}。\nはは…。\nど、どうだった？",
-          "text": "Oh, {G}\nHaha...\nH-how was it?"
+          "text": "Oh, {G}!\nHaha...\nH-how was it?"
         },
         {
           "offset": "0xd60",
@@ -439,7 +439,7 @@
         {
           "offset": "0xe04",
           "original": "あっ、{G}。\nはは…。\nど、どうだった？",
-          "text": "Oh, {G}\nHaha...\nH-how was it?"
+          "text": "Oh, {G}!\nHaha...\nH-how was it?"
         },
         {
           "offset": "0xe28",
@@ -494,7 +494,7 @@
         {
           "offset": "0xfbc",
           "original": "あっ、{G}。\nで、感想は？",
-          "text": "Oh, {G}\nSo, what'd you think?"
+          "text": "Oh, {G}!\nSo, what'd you think?"
         },
         {
           "offset": "0xfd4",
@@ -519,7 +519,7 @@
         {
           "offset": "0x108c",
           "original": "あっ、{G}。\nど、どうだった？",
-          "text": "Oh, {G}\nH-how was it?"
+          "text": "Oh, {G}!\nH-how was it?"
         },
         {
           "offset": "0x10a8",
@@ -574,7 +574,7 @@
         {
           "offset": "0x124c",
           "original": "あっ、{G}。\nで、感想は？",
-          "text": "Oh, {G}\nSo, what'd you think?"
+          "text": "Oh, {G}!\nSo, what'd you think?"
         },
         {
           "offset": "0x1264",
@@ -599,7 +599,7 @@
         {
           "offset": "0x1324",
           "original": "あっ、{G}。\nで、感想は？",
-          "text": "Oh, {G}\nSo, what'd you think?"
+          "text": "Oh, {G}!\nSo, what'd you think?"
         },
         {
           "offset": "0x133c",
@@ -654,7 +654,7 @@
         {
           "offset": "0x1530",
           "original": "あっ、{G}。\n感想は？",
-          "text": "Oh, {G}\nThoughts?"
+          "text": "Oh, {G}!\nThoughts?"
         },
         {
           "offset": "0x1544",
@@ -679,7 +679,7 @@
         {
           "offset": "0x15ec",
           "original": "あっ、{G}。\nで、感想は？",
-          "text": "Oh, {G}\nSo, what'd you think?"
+          "text": "Oh, {G}!\nSo, what'd you think?"
         },
         {
           "offset": "0x1604",
@@ -1554,7 +1554,7 @@
         {
           "offset": "0x3100",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x311c",
@@ -1599,7 +1599,7 @@
         {
           "offset": "0x327c",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x3298",
@@ -1644,7 +1644,7 @@
         {
           "offset": "0x3414",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x3430",
@@ -1689,7 +1689,7 @@
         {
           "offset": "0x3568",
           "original": "良かったら、似顔絵どう？",
-          "text": "Want a portrait?"
+          "text": "If you'd like, want me\nto draw your portrait?"
         },
         {
           "offset": "0x3584",
@@ -1994,7 +1994,7 @@
         {
           "offset": "0x3e38",
           "original": "あっ、{G}。\n聴いててくれたんだ。\nどうだった？",
-          "text": "Oh, {G}\nYou listened.\nHow was it?"
+          "text": "Oh, {G}!\nYou listened.\nHow was it?"
         },
         {
           "offset": "0x3e64",
@@ -2014,7 +2014,7 @@
         {
           "offset": "0x3ee4",
           "original": "あっ、{G}。\nで、感想は？",
-          "text": "Oh, {G}\nSo, what'd you think?"
+          "text": "Oh, {G}!\nSo, what'd you think?"
         },
         {
           "offset": "0x3efc",
@@ -2039,7 +2039,7 @@
         {
           "offset": "0x3fa4",
           "original": "あっ、{G}。\nどうだった？",
-          "text": "Oh, {G}\nHow was it?"
+          "text": "Oh, {G}!\nHow was it?"
         },
         {
           "offset": "0x3fbc",
@@ -2119,7 +2119,7 @@
         {
           "offset": "0x4284",
           "original": "あっ、{G}。\n聴いててくれたんだ。\nどうだった？",
-          "text": "Oh, {G}\nYou listened.\nHow was it?"
+          "text": "Oh, {G}!\nYou listened.\nHow was it?"
         },
         {
           "offset": "0x42b0",
@@ -2139,7 +2139,7 @@
         {
           "offset": "0x4348",
           "original": "あっ、{G}。\nで、感想は？",
-          "text": "Oh, {G}\nSo, what'd you think?"
+          "text": "Oh, {G}!\nSo, what'd you think?"
         },
         {
           "offset": "0x4360",
@@ -2164,7 +2164,7 @@
         {
           "offset": "0x441c",
           "original": "あっ、{G}。\nどうだった？",
-          "text": "Oh, {G}\nHow was it?"
+          "text": "Oh, {G}!\nHow was it?"
         },
         {
           "offset": "0x4434",
@@ -2199,7 +2199,7 @@
         {
           "offset": "0x4548",
           "original": "あっ、{G}。\n聴いててくれたんだ。\nどうだった？",
-          "text": "Oh, {G}\nYou listened.\nHow was it?"
+          "text": "Oh, {G}!\nYou listened.\nHow was it?"
         },
         {
           "offset": "0x4574",
@@ -2219,7 +2219,7 @@
         {
           "offset": "0x460c",
           "original": "あっ、{G}。\nで、感想は？",
-          "text": "Oh, {G}\nSo, what'd you think?"
+          "text": "Oh, {G}!\nSo, what'd you think?"
         },
         {
           "offset": "0x4624",
@@ -2244,7 +2244,7 @@
         {
           "offset": "0x46e8",
           "original": "あっ、{G}。\nどうだった？",
-          "text": "Oh, {G}\nHow was it?"
+          "text": "Oh, {G}!\nHow was it?"
         },
         {
           "offset": "0x4700",
@@ -2301,7 +2301,7 @@
         {
           "offset": "0x28",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x4c",
@@ -2651,7 +2651,7 @@
         {
           "offset": "0xc54",
           "original": "誰かさんって誰の事？",
-          "text": "Someone who?"
+          "text": "Who do you mean by\n\"someone\"?"
         },
         {
           "offset": "0xc6c",
@@ -3636,7 +3636,7 @@
         {
           "offset": "0x2f6c",
           "original": "電脳部の人が設計したの？",
-          "text": "Computer Club designed it?"
+          "text": "The Computer Club\ndesigned it?"
         },
         {
           "offset": "0x2f88",
@@ -3681,7 +3681,7 @@
         {
           "offset": "0x3124",
           "original": "電脳部の人が設計したの？",
-          "text": "Computer Club designed it?"
+          "text": "The Computer Club\ndesigned it?"
         },
         {
           "offset": "0x3140",
@@ -3776,7 +3776,7 @@
         {
           "offset": "0x3464",
           "original": "{P}。\n占いのプログラム\n作ってきてくれた？",
-          "text": "{P},\nDid you bring the\nfortune program?"
+          "text": "{P}.\nDid you bring the\nfortune program?"
         },
         {
           "offset": "0x348c",
@@ -3856,7 +3856,7 @@
         {
           "offset": "0x3670",
           "original": "{P}。\n占いのプログラム\nちゃんと作ってきた？",
-          "text": "{P},\nDid you bring the\nfortune program?"
+          "text": "{P}.\nDid you bring the\nfortune program?"
         },
         {
           "offset": "0x369c",
@@ -3881,7 +3881,7 @@
         {
           "offset": "0x370c",
           "original": "試しに、{G}との\n相性を占ってみようか？",
-          "text": "Let's check, {G},\nif we're compatible."
+          "text": "Want to try checking\nour compatibility,\n{G}?"
         },
         {
           "offset": "0x3734",
@@ -3946,7 +3946,7 @@
         {
           "offset": "0x38d8",
           "original": "{P}。\n占いのプログラム\nちゃんと作ってきた？",
-          "text": "{P},\nDid you bring the\nfortune program?"
+          "text": "{P}.\nDid you bring the\nfortune program?"
         },
         {
           "offset": "0x3904",
@@ -3971,7 +3971,7 @@
         {
           "offset": "0x396c",
           "original": "試しに、{G}との\n相性を占ってみようか？",
-          "text": "Let's check, {G},\nif we're compatible."
+          "text": "Want to try checking\nour compatibility,\n{G}?"
         },
         {
           "offset": "0x3994",
@@ -4076,7 +4076,7 @@
         {
           "offset": "0x3c7c",
           "original": "{P}。\n出展するゲーム、\n作ってきてくれた？",
-          "text": "{P},\nDid you bring the\ngame for the show?"
+          "text": "{P}.\nDid you bring the\ngame for the show?"
         },
         {
           "offset": "0x3ca4",
@@ -4146,7 +4146,7 @@
         {
           "offset": "0x3eac",
           "original": "{P}。\n出展するゲーム、\n作ってきてくれた？",
-          "text": "{P},\nDid you bring the\ngame for the show?"
+          "text": "{P}.\nDid you bring the\ngame for the show?"
         },
         {
           "offset": "0x3ed4",
@@ -4216,7 +4216,7 @@
         {
           "offset": "0x40d4",
           "original": "{P}。\n出展するゲーム、\n作ってきてくれた？",
-          "text": "{P},\nDid you bring the\ngame for the show?"
+          "text": "{P}.\nDid you bring the\ngame for the show?"
         },
         {
           "offset": "0x40fc",
@@ -4466,7 +4466,7 @@
         {
           "offset": "0x4958",
           "original": "{G}。\nどうしたの？",
-          "text": "{G},\nWhat's wrong?"
+          "text": "{G}.\nWhat's wrong?"
         },
         {
           "offset": "0x496c",
@@ -4536,7 +4536,7 @@
         {
           "offset": "0x4bb8",
           "original": "はぁ、似顔絵かぁ…。",
-          "text": "Sigh, portraits..."
+          "text": "Haaah, portraits..."
         },
         {
           "offset": "0x4bd0",
@@ -4961,7 +4961,7 @@
         {
           "offset": "0x59e4",
           "original": "{G}は、まだいいよ。\n俺なんて、子供の落書き\nとまで言われたんだぜ。\n",
-          "text": "You're lucky, {G}\nThey called mine\na kid's doodle.\n"
+          "text": "You're lucky, {G}.\nThey called mine\na kid's doodle.\n"
         },
         {
           "offset": "0x5a28",
@@ -4981,7 +4981,7 @@
         {
           "offset": "0x5ab4",
           "original": "{G}は、まだいいよ。\n俺なんて、子供の落書き\nとまで言われたんだぜ。",
-          "text": "You're lucky, {G}\nThey called mine\na kid's doodle."
+          "text": "You're lucky, {G}.\nThey called mine\na kid's doodle."
         },
         {
           "offset": "0x5af4",
@@ -5016,7 +5016,7 @@
         {
           "offset": "0x5c20",
           "original": "{G}は、まだいいよ。\n俺なんて、子供の落書き\nとまで言われたんだぜ。",
-          "text": "You're lucky, {G}\nThey called mine\na kid's doodle."
+          "text": "You're lucky, {G}.\nThey called mine\na kid's doodle."
         },
         {
           "offset": "0x5c60",
@@ -5543,7 +5543,7 @@
         {
           "offset": "0x380",
           "original": "一緒に、見学しないか？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x3a0",
@@ -5603,12 +5603,12 @@
         {
           "offset": "0x59c",
           "original": "一緒に、見学しないか？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x5bc",
           "original": "ごめんなさい。\n私、文芸部だから…。",
-          "text": "Sorry, I'm in\nthe Lit Club..."
+          "text": "Sorry, I'm in\nthe Literature Club..."
         },
         {
           "offset": "0x5e4",
@@ -5653,12 +5653,12 @@
         {
           "offset": "0x700",
           "original": "一緒に、見学しないか？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x720",
           "original": "私、文芸部だから、\n今日は見学できないの。",
-          "text": "I'm in the Lit Club.\nI can't go today."
+          "text": "I'm in the Literature Club.\nI can't go today."
         },
         {
           "offset": "0x750",
@@ -5703,7 +5703,7 @@
         {
           "offset": "0x870",
           "original": "一緒に、見学しないか？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x890",
@@ -5750,7 +5750,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -6750,7 +6750,7 @@
         {
           "offset": "0x2054",
           "original": "爆発したけど、\nあの人大丈夫かなぁ。",
-          "text": "It blew up...\nIs that guy okay?"
+          "text": "It blew up...\nIs the performer okay?"
         },
         {
           "offset": "0x207c",
@@ -7120,7 +7120,7 @@
         {
           "offset": "0x2c6c",
           "original": "占いの結果が出たみたい。",
-          "text": "Here's the result."
+          "text": "Looks like our fortune\nresult is in."
         },
         {
           "offset": "0x2c8c",
@@ -7200,7 +7200,7 @@
         {
           "offset": "0x2f28",
           "original": "占いの結果が出たみたい。",
-          "text": "Here's the result."
+          "text": "Looks like our fortune\nresult is in."
         },
         {
           "offset": "0x2f48",
@@ -7270,7 +7270,7 @@
         {
           "offset": "0x314c",
           "original": "占いの結果が出たみたい。",
-          "text": "Here's the result."
+          "text": "Looks like our fortune\nresult is in."
         },
         {
           "offset": "0x316c",
@@ -7570,7 +7570,7 @@
         {
           "offset": "0x3a38",
           "original": "えっ、\n何をハッキングしてるか\nわからないんじゃ…。",
-          "text": "Huh, you don't\nknow what you're\nhacking...?"
+          "text": "Huh, you don't\nknow what\nyou're hacking...?"
         },
         {
           "offset": "0x3a6c",
@@ -7715,7 +7715,7 @@
         {
           "offset": "0x3f90",
           "original": "て、てめえ。\n{G}。",
-          "text": "Wh-why you,\n{G}"
+          "text": "Wh-why you,\n{G}!"
         },
         {
           "offset": "0x3fa4",
@@ -7825,7 +7825,7 @@
         {
           "offset": "0x4374",
           "original": "て、てめえ。\n{G}。",
-          "text": "Wh-why you,\n{G}"
+          "text": "Wh-why you,\n{G}!"
         },
         {
           "offset": "0x4388",
@@ -7935,7 +7935,7 @@
         {
           "offset": "0x4740",
           "original": "て、てめえ。\n{G}。",
-          "text": "Wh-why you,\n{G}"
+          "text": "Wh-why you,\n{G}!"
         },
         {
           "offset": "0x4754",
@@ -8070,12 +8070,12 @@
         {
           "offset": "0x4bc8",
           "original": "あっ、し、{G}。\n何なのこれ？\n（ちっ、隠されちまったぜ。）",
-          "text": "Oh, Sh-Sh-{G}\nWhat is this?\n(Darn, she covered up.)"
+          "text": "Oh, uh, {G}!\nWhat is this?\n(Darn, she covered up.)"
         },
         {
           "offset": "0x4c04",
           "original": "あっ、し、{G}。\n何なのこれ？\n（この部だったんだ。）",
-          "text": "Oh, Sh-Sh-{G}\nWhat is this?\n(So this is her club.)"
+          "text": "Oh, uh, {G}!\nWhat is this?\n(So this is her club.)"
         },
         {
           "offset": "0x4c3c",
@@ -8205,7 +8205,7 @@
         {
           "offset": "0x510c",
           "original": "そうだろう、そうだろう。\nやっぱり俺達ゃ、\n友達だな。",
-          "text": "Right, right.\nWe really are\nbuddies."
+          "text": "Right, right.\nWe really\nare buddies."
         },
         {
           "offset": "0x5144",
@@ -8777,7 +8777,7 @@
         {
           "offset": "0x120",
           "original": "一緒に、見学しないか？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x138",
@@ -8797,7 +8797,7 @@
         {
           "offset": "0x18c",
           "original": "一緒に、見学しないか？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x1a4",
@@ -8812,7 +8812,7 @@
         {
           "offset": "0x1e8",
           "original": "一緒に、見学しないか？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x200",
@@ -8844,12 +8844,12 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は終了した。",
-          "text": "With that, the\nfestival was over."
+          "text": "With that, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
           "original": "文芸部は、詩の展示を\nやってるみたい。",
-          "text": "Lit Club has\na poetry exhibit."
+          "text": "The Literature Club has\na poetry exhibit."
         },
         {
           "offset": "0x4c",
@@ -8919,7 +8919,7 @@
         {
           "offset": "0x224",
           "original": "文芸部は、詩の展示を\nやってるみたい。",
-          "text": "Lit Club has\na poetry exhibit."
+          "text": "The Literature Club has\na poetry exhibit."
         },
         {
           "offset": "0x24c",
@@ -8974,7 +8974,7 @@
         {
           "offset": "0x39c",
           "original": "文芸部は、\n詩の展示みたいね。",
-          "text": "Lit Club has\na poetry exhibit."
+          "text": "The Literature Club has\na poetry exhibit."
         },
         {
           "offset": "0x3bc",
@@ -9044,7 +9044,7 @@
         {
           "offset": "0x580",
           "original": "文芸部は、文集の展示を\nやってるみたい。",
-          "text": "Lit Club's showing\nanthologies."
+          "text": "The Literature Club's\nshowing anthologies."
         },
         {
           "offset": "0x5a8",
@@ -9094,7 +9094,7 @@
         {
           "offset": "0x720",
           "original": "文芸部は、文集の展示を\nやってるみたい。",
-          "text": "Lit Club's showing\nanthologies."
+          "text": "The Literature Club's\nshowing anthologies."
         },
         {
           "offset": "0x748",
@@ -9139,7 +9139,7 @@
         {
           "offset": "0x8a4",
           "original": "文芸部は、\n文集の展示みたいね。",
-          "text": "Lit Club's showing\nanthologies."
+          "text": "The Literature Club's\nshowing anthologies."
         },
         {
           "offset": "0x8c4",
@@ -9524,17 +9524,17 @@
         {
           "offset": "0x133c",
           "original": "爆発したみたいだけど、\nあの人大丈夫よね…？",
-          "text": "Something blew up.\nAre they okay?"
+          "text": "Something blew up.\nIs the performer okay?"
         },
         {
           "offset": "0x1368",
           "original": "見た感じ、\n大丈夫みたいだったけど。",
-          "text": "They seemed\nall right to me."
+          "text": "Seemed all right\nto me, at least."
         },
         {
           "offset": "0x138c",
           "original": "そ、そうよね。\n大丈夫よね。",
-          "text": "R-right.\nThey'll be okay."
+          "text": "R-right.\nShould be okay."
         },
         {
           "offset": "0x13a8",
@@ -9554,12 +9554,12 @@
         {
           "offset": "0x142c",
           "original": "爆発したみたいだけど、\nあの人大丈夫かなぁ…。",
-          "text": "Something blew up.\nAre they okay?"
+          "text": "Something blew up.\nIs the performer okay?"
         },
         {
           "offset": "0x145c",
           "original": "見た感じ、\n大丈夫みたいだったけど。",
-          "text": "They seemed\nall right to me."
+          "text": "Seemed all right\nto me, at least."
         },
         {
           "offset": "0x1480",
@@ -9574,12 +9574,12 @@
         {
           "offset": "0x14d0",
           "original": "爆発したみたいだけど、\nあの人大丈夫かなぁ…。",
-          "text": "Something blew up.\nAre they okay?"
+          "text": "Something blew up.\nIs the performer okay?"
         },
         {
           "offset": "0x1500",
           "original": "見た感じ、\n大丈夫みたいだったけど。",
-          "text": "They seemed\nall right to me."
+          "text": "Seemed all right\nto me, at least."
         },
         {
           "offset": "0x1524",
@@ -9589,7 +9589,7 @@
         {
           "offset": "0x1544",
           "original": "大丈夫だよ。\nもう帰ろう。",
-          "text": "They're fine.\nLet's go."
+          "text": "Should be fine.\nLet's go."
         },
         {
           "offset": "0x1560",
@@ -9979,7 +9979,7 @@
         {
           "offset": "0x1ff4",
           "original": "もうやらないの？",
-          "text": "Done playing?"
+          "text": "Aren't you going\nto play anymore?"
         },
         {
           "offset": "0x2008",
@@ -10289,7 +10289,7 @@
         {
           "offset": "0x293c",
           "original": "うん…。\nでも、やっぱり\n恥ずかしいからダメ。",
-          "text": "I know...\nBut it's too\nembarrassing."
+          "text": "I know...\nBut it's\ntoo embarrassing."
         },
         {
           "offset": "0x296c",
@@ -10414,7 +10414,7 @@
         {
           "offset": "0x2d14",
           "original": "えぇ、何にも見てないのに？",
-          "text": "We haven't seen anything!"
+          "text": "Huh? But we haven't\nseen anything yet!"
         },
         {
           "offset": "0x2d30",

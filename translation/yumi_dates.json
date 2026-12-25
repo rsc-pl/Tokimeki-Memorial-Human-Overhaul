@@ -44,12 +44,12 @@
         {
           "offset": "0x170",
           "original": "この野原の絵、奇麗だね。\nどうやって描くんだろう。",
-          "text": "That meadow painting's\nlovely. How'd they do it?"
+          "text": "That meadow painting's\nlovely. How is it done?"
         },
         {
           "offset": "0x1a4",
           "original": "才能が豊かな人なんだよ。{q}誰にでも描けるんじゃない？{q}練習あるのみだよ。",
-          "text": "They're really talented.{q}Anyone could paint that.{q}It's all about practice."
+          "text": "The artist has real talent.{q}Couldn't anyone paint that?{q}It's all about practice."
         },
         {
           "offset": "0x1f4",
@@ -129,7 +129,7 @@
         {
           "offset": "0x538",
           "original": "うん。\n確かにうまいなぁ。\nでも、優美この人\n知らないよ。{q}この絵の人、\nテレビで見たこと無いけど、\nそんなに有名なんだ。{q}うん。\n優美は、マンガの方が\nいいなー。",
-          "text": "Yeah.\nIt really is good.\nBut Yumi doesn't\nknow who painted it.{q}Yumi hasn't seen\nthis artist on TV.\nAre they that famous?{q}Nope.\nYumi likes manga\nbetter."
+          "text": "Yeah.\nIt really is good.\nBut Yumi doesn't\nknow who painted it.{q}Yumi's never seen\nthis painter on TV.\nReally that famous?{q}Nope.\nYumi likes manga\nbetter."
         },
         {
           "offset": "0x5d8",
@@ -234,12 +234,12 @@
         {
           "offset": "0xfa4",
           "original": "ほら、\n{G}、\nこっちこっち。",
-          "text": "Hey,\n{G}\nover here."
+          "text": "Hey,\n{G},\nover here."
         },
         {
           "offset": "0xfc8",
           "original": "コンサート、良かったね？{q}コンサート、つまらなかったね？{q}コンサート、まあまあだったね？",
-          "text": "Lovely concert, wasn't it?{q}Boring concert, wasn't it?{q}Decent concert, wasn't it?"
+          "text": "Great concert, wasn't it?{q}Boring concert, wasn't it?{q}Decent concert, wasn't it?"
         },
         {
           "offset": "0x1024",
@@ -304,7 +304,7 @@
         {
           "offset": "0x1458",
           "original": "ううん。\n大丈夫だよ。\n優美は、元気、元気。{q}うー。\nづがれだよーっ。{q}うん。\nまだ平気だよ。",
-          "text": "Nuh-uh.\nI'm okay!\nYumi's full of energy!{q}Ugh.\nI'b so tiiired!{q}Yeah.\nI'm still okay."
+          "text": "Nuh-uh.\nI'm okay!\nYumi's full of energy!{q}Ugh.\nI'm sooo tiiired!{q}Yeah.\nI'm still okay."
         },
         {
           "offset": "0x14b8",
@@ -324,7 +324,7 @@
         {
           "offset": "0x151c",
           "original": "本当。可愛いよね。{q}すげー、可愛くねぇ。{q}でも、目は怖いよ。",
-          "text": "They were so cute!{q}Not cute at all!{q}Their eyes are creepy."
+          "text": "Yeah, so cute!{q}Not cute at all!{q}But their eyes are creepy."
         },
         {
           "offset": "0x1560",
@@ -389,7 +389,7 @@
         {
           "offset": "0x19d8",
           "original": "そ、そう…。",
-          "text": "Oh... I see..."
+          "text": "O-oh, I see..."
         },
         {
           "offset": "0x19f0",
@@ -419,7 +419,7 @@
         {
           "offset": "0x1a8c",
           "original": "そ、そう…。",
-          "text": "Oh... I see..."
+          "text": "O-oh, I see..."
         },
         {
           "offset": "0x1aa4",
@@ -429,7 +429,7 @@
         {
           "offset": "0x1ac0",
           "original": "‥‥‥‥。\n（怒らせちゃったかな…。）",
-          "text": "‥‥‥‥。\n(Did I make her mad...?)"
+          "text": "......\n(Did I make her mad...?)"
         },
         {
           "offset": "0x1af0",
@@ -449,12 +449,12 @@
         {
           "offset": "0x1b70",
           "original": "そ、そうかな？\n（しまった、もうちょっと\nチェックしとくんだった。）",
-          "text": "R-really?\n(I should've checked\nthis place out first.)"
+          "text": "R-really?\n(Shoot, I should've\nchecked more carefully.)"
         },
         {
           "offset": "0x1bc8",
           "original": "そう言えば、\n文化祭でもらった文集、\nやっぱり、\n読めませんでした…。",
-          "text": "By the way,\nthe anthology from the\nfestival... Yumi just\ncouldn't read it..."
+          "text": "By the way, that\ncultural festival\nanthology... Yumi\ncouldn't read it..."
         },
         {
           "offset": "0x1c0c",
@@ -464,7 +464,7 @@
         {
           "offset": "0x1c48",
           "original": "そう言えば、\n文化祭でもらった文集、\nやっぱり、難しいね。",
-          "text": "By the way,\nthe festival anthology\nis just too hard."
+          "text": "By the way, that\ncultural festival\nanthology is too hard."
         },
         {
           "offset": "0x1c84",
@@ -474,7 +474,7 @@
         {
           "offset": "0x1cac",
           "original": "そう言えば、\n文化祭でもらった文集、\nやっぱり、難しいね。",
-          "text": "By the way,\nthe festival anthology\nis just too hard."
+          "text": "By the way, that\ncultural festival\nanthology is too hard."
         },
         {
           "offset": "0x1ce8",
@@ -499,7 +499,7 @@
         {
           "offset": "0x2238",
           "original": "取れたら{G}に\nあげるね。",
-          "text": "If I win, {G},\nyou can have it."
+          "text": "If I win one,\nI'll give it to you,\n{G}."
         },
         {
           "offset": "0x2250",
@@ -524,7 +524,7 @@
         {
           "offset": "0x22ec",
           "original": "わーい、全部優美だー！",
-          "text": "Yay, Yumi gets them all!"
+          "text": "Yay, they're all Yumi!"
         },
         {
           "offset": "0x2308",
@@ -739,7 +739,7 @@
         {
           "offset": "0x30e0",
           "original": "{G}、ごめんね。\nちょっとした手違いで、\n遅くなっちゃった。",
-          "text": "{G}, sorry.\nThere was a mix-up,\nso I'm late."
+          "text": "Sorry, {G}.\nThere was a mix-up,\nso I'm late."
         },
         {
           "offset": "0x3118",
@@ -759,7 +759,7 @@
         {
           "offset": "0x3180",
           "original": "{G}、ごめんね。\nちょっとした手違いで、\n遅くなっちゃった。",
-          "text": "{G}, sorry.\nThere was a mix-up,\nso I'm late."
+          "text": "Sorry, {G}.\nThere was a mix-up,\nso I'm late."
         },
         {
           "offset": "0x31b8",
@@ -774,7 +774,7 @@
         {
           "offset": "0x31f4",
           "original": "{G}、ごめんね。\nちょっとした手違いで、\n遅くなっちゃった。",
-          "text": "{G}, sorry.\nThere was a mix-up,\nso I'm late."
+          "text": "Sorry, {G}.\nThere was a mix-up,\nso I'm late."
         },
         {
           "offset": "0x322c",
@@ -819,7 +819,7 @@
         {
           "offset": "0x3824",
           "original": "上手だったよ。プロみたい。{q}全然駄目、基礎からやり直したら？{q}わりといいんじゃない。",
-          "text": "Great. Like a pro.{q}Awful. Relearn the basics.{q}Pretty good, actually."
+          "text": "You were great! Like a pro.{q}Awful. Relearn the basics.{q}Pretty good, actually."
         },
         {
           "offset": "0x3880",
@@ -1024,7 +1024,7 @@
         {
           "offset": "0x4738",
           "original": "「只今の上映を持ちまして、\n　本日の上映を終了いたします。",
-          "text": "「This concludes all of\n　today's screenings."
+          "text": "\"This concludes all of\ntoday's screenings.\""
         },
         {
           "offset": "0x4778",
@@ -1404,7 +1404,7 @@
         {
           "offset": "0x633c",
           "original": "うん、{G}によく似合うよ。{q}全然、思わない。{q}でも、あれも結構可愛いよ。",
-          "text": "It suits you, {G}.{q}Not really.{q}But that one's cute too."
+          "text": "It suits you, {G}.{q}No, not at all.{q}But that one's cute too."
         },
         {
           "offset": "0x6388",
@@ -1434,7 +1434,7 @@
         {
           "offset": "0x6504",
           "original": "それじゃ、もう帰ろうか？{q}サイバーな感じでかっこいいよ。{q}大丈夫だよ。危なくないから。",
-          "text": "Then shall we go home?{q}It's cyber and cool.{q}Relax, it's not dangerous."
+          "text": "Then shall we go home?{q}It has a cool cyber vibe.{q}Relax, it's not dangerous."
         },
         {
           "offset": "0x6564",
@@ -1499,7 +1499,7 @@
         {
           "offset": "0x6bb4",
           "original": "俺が支えててあげるから。{q}転ろんじゃう。きっと。{q}着替え持ってきてないよ。",
-          "text": "I'll hold you steady.{q}You'll fall, I bet.{q}I didn't bring a change."
+          "text": "I'll hold you steady.{q}You'll fall, I bet.{q}Didn't bring spare clothes."
         },
         {
           "offset": "0x6c08",
@@ -1724,7 +1724,7 @@
         {
           "offset": "0x7b38",
           "original": "イルカってほ乳類なんだよ。{q}イルカって頭良いねぇ。{q}イルカの歯って怖くない？",
-          "text": "Dolphins are mammals, see.{q}Dolphins are so smart.{q}Don't their teeth scare you?"
+          "text": "Dolphins are mammals.{q}Dolphins are so smart.{q}Don't their teeth scare you?"
         },
         {
           "offset": "0x7b8c",
@@ -1789,7 +1789,7 @@
         {
           "offset": "0x8048",
           "original": "マンガはあるかな？{q}この文学書を探してるんだ。{q}いや、特にないよ。",
-          "text": "Is there any manga here?{q}I want this literary book.{q}Nothing in particular."
+          "text": "Is there any manga here?{q}I need this literature book.{q}Nothing in particular."
         },
         {
           "offset": "0x8094",
@@ -1814,7 +1814,7 @@
         {
           "offset": "0x8320",
           "original": "{G}を誘って見に行く。{q}ショーの事は全然無視する。",
-          "text": "Go see it with {G}.{q}Ignore the show."
+          "text": "Ask {G} to go see it.{q}Ignore the show."
         },
         {
           "offset": "0x8358",
@@ -1889,7 +1889,7 @@
         {
           "offset": "0x8644",
           "original": "俺は、ちょっと怖かったよ。{q}あれで？おかしいんじゃない。{q}確かにすごかったね。",
-          "text": "I was a little scared.{q}That? Are you serious?{q}It was amazing, all right."
+          "text": "I was a little scared.{q}That? You're kinda weird.{q}It was amazing, all right."
         },
         {
           "offset": "0x869c",
@@ -1929,7 +1929,7 @@
         {
           "offset": "0x8844",
           "original": "俺がいるから大丈夫だっただろ。{q}あれで？おかしいんじゃない？{q}{G}て、臆病なんだね。",
-          "text": "You were fine with me there.{q}That? Are you serious?{q}Scaredy-cat, {G}."
+          "text": "You were fine with me there.{q}That? You're kinda weird.{q}Scaredy-cat, {G}."
         },
         {
           "offset": "0x889c",
@@ -1969,7 +1969,7 @@
         {
           "offset": "0x8a34",
           "original": "{G}の顔ばかり見てたから…。{q}あーっ、眠かった。{q}うん、いい眺めだったね。",
-          "text": "I saw only you, {G}.{q}Man, I was sleepy.{q}Yeah, it was a great view."
+          "text": "I only saw you, {G}.{q}Man, I was sleepy.{q}Yeah, it was a great view."
         },
         {
           "offset": "0x8a84",
@@ -2064,7 +2064,7 @@
         {
           "offset": "0x8ecc",
           "original": "俺がいるから大丈夫だっただろ。{q}あれで？おかしいんじゃない？{q}{G}て、臆病なんだね。",
-          "text": "You were fine with me there.{q}That? Are you serious?{q}Scaredy-cat, {G}."
+          "text": "You were fine with me there.{q}That? You're kinda weird.{q}Scaredy-cat, {G}."
         },
         {
           "offset": "0x8f24",
@@ -2104,7 +2104,7 @@
         {
           "offset": "0x90bc",
           "original": "{G}の顔ばかり見てたから…。{q}あーっ、眠かった。{q}うん、いい眺めだったね。",
-          "text": "I saw only you, {G}.{q}Man, I was sleepy.{q}Yeah, it was a great view."
+          "text": "I only saw you, {G}.{q}Man, I was sleepy.{q}Yeah, it was a great view."
         },
         {
           "offset": "0x910c",
@@ -2209,7 +2209,7 @@
         {
           "offset": "0x964c",
           "original": "作るほうは大変だね。{q}そうは思わないよ。{q}そう思うよ。",
-          "text": "They must be hard to make.{q}I don't think it is.{q}I think so, too."
+          "text": "It must be hard to make.{q}I don't think it is.{q}I think so, too."
         },
         {
           "offset": "0x968c",
@@ -2234,7 +2234,7 @@
         {
           "offset": "0x978c",
           "original": "{G}の顔ばかり見てたから…。{q}あーっ、眠かった。{q}うん、いい眺めだったね。",
-          "text": "I saw only you, {G}.{q}Man, I was sleepy.{q}Yeah, it was a great view."
+          "text": "I only saw you, {G}.{q}Man, I was sleepy.{q}Yeah, it was a great view."
         },
         {
           "offset": "0x97dc",
@@ -2269,7 +2269,7 @@
         {
           "offset": "0xa754",
           "original": "今日は、\n並木道の方に行こうよ。",
-          "text": "Today let's head\nfor the tree-lined path."
+          "text": "Let's head down the\ntree-lined path today."
         },
         {
           "offset": "0xa774",
@@ -2299,7 +2299,7 @@
         {
           "offset": "0xa8c0",
           "original": "今日は、\n池の方に行こうよ。",
-          "text": "Today let's head\nover to the pond."
+          "text": "Let's head over\nto the pond today."
         },
         {
           "offset": "0xa8dc",
@@ -2314,7 +2314,7 @@
         {
           "offset": "0xa924",
           "original": "あっ、あそこに鯉がいるぞ。{q}ちょっと、休んでいこうよ。{q}幽霊でも出てきそうだよ。",
-          "text": "Look, there's a carp, see?{q}Let's take a little break.{q}A ghost might pop out."
+          "text": "Oh, look, a carp over there!{q}Let's take a little break.{q}A ghost might pop out."
         },
         {
           "offset": "0xa97c",

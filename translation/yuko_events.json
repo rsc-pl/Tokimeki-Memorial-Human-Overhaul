@@ -24,7 +24,7 @@
         {
           "offset": "0x5c",
           "original": "{>先生}おっ、{p}君\n待ってたよ。",
-          "text": "{>Tchr}Ah, {p}\nI've been expecting you."
+          "text": "{>Tchr}Ah, {p},\nI've been expecting you."
         },
         {
           "offset": "0x78",
@@ -94,7 +94,7 @@
         {
           "offset": "0x2a0",
           "original": "はぁ…。\n反省の色が無い…。",
-          "text": "Sigh...\nNo remorse at all..."
+          "text": "Ugh...\nNo remorse at all..."
         },
         {
           "offset": "0x2bc",
@@ -354,7 +354,7 @@
         {
           "offset": "0x1394",
           "original": "えっ？、我慢って何を…",
-          "text": "Patience? For what...?"
+          "text": "Tough out what...?"
         },
         {
           "offset": "0x13b8",

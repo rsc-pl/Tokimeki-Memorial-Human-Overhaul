@@ -29,7 +29,7 @@
         {
           "offset": "0x70",
           "original": "好雄は、\n{G}と\n帰ったのか…。",
-          "text": "So Yoshio went\nhome with {G}\nhuh..."
+          "text": "So Yoshio went\nhome with {G},\nhuh..."
         },
         {
           "offset": "0x8c",
@@ -104,7 +104,7 @@
         {
           "offset": "0x444",
           "original": "実は、俺も\n{G}の事が…。",
-          "text": "Actually…\nMe too, {G}…"
+          "text": "Actually...\nMe too, {G}..."
         },
         {
           "offset": "0x45c",
@@ -249,7 +249,7 @@
         {
           "offset": "0xf8c",
           "original": "ひ、{G}…。",
-          "text": "Y-{G}"
+          "text": "Oh, {G}..."
         },
         {
           "offset": "0xf98",
@@ -259,7 +259,7 @@
         {
           "offset": "0xfdc",
           "original": "ど、どうしたの？\n{G}らしくないよ。",
-          "text": "Wh-what's wrong?\nNot like you, {G}"
+          "text": "Wh-what's wrong?\nNot like you, {G}."
         },
         {
           "offset": "0x1000",
@@ -679,7 +679,7 @@
         {
           "offset": "0x2894",
           "original": "さっき、好きだって\n言ったでしょう。\nそれって実は、\n{G}の事なんだ。",
-          "text": "Earlier I said\nI like them, right?\nWell, actually...\nit's you, {G}"
+          "text": "Earlier I said\nI like them, right?\nWell, actually...\nit's you, {G}."
         },
         {
           "offset": "0x28d8",
@@ -709,7 +709,7 @@
         {
           "offset": "0x2cd0",
           "original": "か、{G}…。",
-          "text": "M-{G}..."
+          "text": "Oh, {G}..."
         },
         {
           "offset": "0x2cdc",
@@ -719,7 +719,7 @@
         {
           "offset": "0x2d08",
           "original": "い、いきなり。\n{G}が謝った…。",
-          "text": "Wh-whoa.\nAn apology from {G}"
+          "text": "Wh-whoa.\n{G} apologized..."
         },
         {
           "offset": "0x2d28",
@@ -859,7 +859,7 @@
         {
           "offset": "0x3688",
           "original": "き、{G}…。",
-          "text": "M-{G}"
+          "text": "Oh, {G}..."
         },
         {
           "offset": "0x3694",
@@ -969,12 +969,12 @@
         {
           "offset": "0x3a70",
           "original": "あっ、危ない。\n{G}。",
-          "text": "Look out!\n{G}"
+          "text": "Look out!\n{G}!"
         },
         {
           "offset": "0x3a84",
           "original": "うふふふふ…\n身体が弱いのも、いいものですね。",
-          "text": "Ufufufu...\nBeing frail has its perks."
+          "text": "Hehehe...\nBeing frail has its perks."
         },
         {
           "offset": "0x3ab4",
@@ -989,7 +989,7 @@
         {
           "offset": "0x3b7c",
           "original": "き、{G}。\nあれ？眼鏡はどうしたの？",
-          "text": "M-{G}\nHuh? Your glasses?"
+          "text": "Oh, {G}.\nHuh? Your glasses?"
         },
         {
           "offset": "0x3ba0",
@@ -1109,12 +1109,12 @@
         {
           "offset": "0x3fec",
           "original": "あっ、危ない。\n{G}。",
-          "text": "Look out!\n{G}"
+          "text": "Look out!\n{G}!"
         },
         {
           "offset": "0x4000",
           "original": "うふふふふ…\n身体が弱いのも、いいものですね。",
-          "text": "Ufufufu...\nBeing frail has its perks."
+          "text": "Hehehe...\nBeing frail has its perks."
         },
         {
           "offset": "0x4030",
@@ -1129,7 +1129,7 @@
         {
           "offset": "0x4774",
           "original": "こ、{G}…。",
-          "text": "Y-{G}"
+          "text": "Oh, {G}..."
         },
         {
           "offset": "0x4780",
@@ -1174,7 +1174,7 @@
         {
           "offset": "0x4a88",
           "original": "う、うん",
-          "text": "O-okay"
+          "text": "O-okay."
         },
         {
           "offset": "0x4a94",
@@ -1184,7 +1184,7 @@
         {
           "offset": "0x4b54",
           "original": "実は、俺も\n{G}の事が…。",
-          "text": "Actually…\nMe too, {G}…"
+          "text": "Actually...\nMe too, {G}..."
         },
         {
           "offset": "0x4b6c",
@@ -1219,7 +1219,7 @@
         {
           "offset": "0x4f30",
           "original": "き、{G}…。",
-          "text": "M-{G}"
+          "text": "Oh, {G}..."
         },
         {
           "offset": "0x4f3c",
@@ -1314,7 +1314,7 @@
         {
           "offset": "0x5390",
           "original": "き、{G}。\n待って。",
-          "text": "N-{G}\nWait."
+          "text": "{G}!\nWait."
         },
         {
           "offset": "0x53a4",
@@ -1334,7 +1334,7 @@
         {
           "offset": "0x5438",
           "original": "俺も、{G}の事が\n好きだって言ったんだよ。",
-          "text": "I love you too, {G}\nThat's what I said."
+          "text": "I love you too, {G}.\nThat's what I said."
         },
         {
           "offset": "0x5460",
@@ -1369,7 +1369,7 @@
         {
           "offset": "0x5590",
           "original": "き、{G}…。",
-          "text": "M-{G}"
+          "text": "Oh, {G}..."
         },
         {
           "offset": "0x559c",
@@ -1459,7 +1459,7 @@
         {
           "offset": "0x59d4",
           "original": "き、{G}。\n待って。",
-          "text": "N-{G}\nWait."
+          "text": "{G}!\nWait."
         },
         {
           "offset": "0x59e8",
@@ -1484,7 +1484,7 @@
         {
           "offset": "0x5a7c",
           "original": "俺も、{G}の事が\n好きだって言ったんだよ。",
-          "text": "I love you too, {G}\nThat's what I said."
+          "text": "I love you too, {G}.\nThat's what I said."
         },
         {
           "offset": "0x5aa4",
@@ -1519,7 +1519,7 @@
         {
           "offset": "0x62f4",
           "original": "み、{G}…。",
-          "text": "M-{G}"
+          "text": "Oh, {G}..."
         },
         {
           "offset": "0x6300",
@@ -1674,7 +1674,7 @@
         {
           "offset": "0x6b84",
           "original": "あなたにとって、迷惑かもしれないけど、\nもう、\nこれ以上自分の心に嘘はつけないから",
-          "text": "This may be a bother,\nbut I can't keep\nlying to myself."
+          "text": "This may be a bother,\nbut I can't keep\nlying to myself,"
         },
         {
           "offset": "0x6bd8",
@@ -1689,7 +1689,7 @@
         {
           "offset": "0x6c34",
           "original": "実はね、\n俺も、虹野さんが…。",
-          "text": "Actually…\nMe too, Nijino-san…"
+          "text": "Actually...\nMe too, Nijino-san..."
         },
         {
           "offset": "0x6c54",
@@ -1734,7 +1734,7 @@
         {
           "offset": "0x7118",
           "original": "ゆ、{G}…。",
-          "text": "Y-{G}..."
+          "text": "Oh, {G}..."
         },
         {
           "offset": "0x7124",
@@ -1784,7 +1784,7 @@
         {
           "offset": "0x73a0",
           "original": "実はね。\n俺も、{G}が…。",
-          "text": "Actually…\nMe too, {G}…"
+          "text": "Actually...\nMe too, {G}..."
         },
         {
           "offset": "0x73b8",

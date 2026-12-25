@@ -48,6 +48,12 @@ The exam overlay `ETC.EXN` has two distinct presentation paths. The ranking tabl
 
 The table adapter at `0x80147BD0` reads the saved family and given fields separately, converts them, joins them with a single encoded space and pads the complete result if necessary. It uses the original caller's 32-byte destination. The caption adapter at `0x80147DB0` retains its family-only selection. Neither adapter changes the saved fields. The ranking and commentary presentation have been checked in gameplay samples.
 
+## Save/load screen and telephone nicknames
+
+The save and load interface in `NAME_ENT.EXN` displays the saved family name, given name and five-kana nickname from memory-card records. A dedicated layout adapter coordinates the horizontal position of the given name and nickname from the actual romanized surname width so longer names remain legible without overflowing the slot summary.
+
+In the telephone overlay (`TEL.EXN`), the local address adapter recognizes both standard family/given honorific forms and exact bare matches against the saved five-kana nickname (`0x800E6364`, up to 14 packed Latin characters), converting the selected form while preserving the native fallback when the input does not match.
+
 ## Surname labels outside dialogue expansion
 
 Some narration paths submit a saved surname directly to a label routine without using the dynamic text parser. The post-date activity display uses a guarded resident adapter and a scene-local conversion path; a gameplay sample confirmed the Latin surname after returning from a date. For the third-year school narration in `ETC.EXN`, the call at `0x8014B4F0` instead reuses the guarded surname presenter at `0x8004BA78`. The surrounding branch, delay slot and subsequent dialogue call retain their original semantics. The latter path has been checked through native instruction execution with the queue modeled.
@@ -64,7 +70,8 @@ The extended NPC-A presentation field at `0x800B35A4` is separate from the playe
 
 - [`internal/playername/playername.go`](../../internal/playername/playername.go) and [`ps1n20_packedtable.go`](../../internal/playername/ps1n20_packedtable.go): kana conversion and packed tables.
 - [`internal/n20arch/reloc.go`](../../internal/n20arch/reloc.go), [`fieldprep.go`](../../internal/n20arch/fieldprep.go) and [`givenkun_field.go`](../../internal/n20arch/givenkun_field.go): working field relocation and preparation.
-- [`dialogue_nickname.go`](../../internal/n20arch/dialogue_nickname.go) and [`shougatu_family_copy.go`](../../internal/n20arch/shougatu_family_copy.go): scene-specific selected-name conversion.
+- [`dialogue_nickname.go`](../../internal/n20arch/dialogue_nickname.go), [`shougatu_family_copy.go`](../../internal/n20arch/shougatu_family_copy.go) and [`tel_p_address.go`](../../internal/n20arch/tel_p_address.go): scene-specific and telephone selected-name conversion.
+- [`load_screen_name_layout.go`](../../internal/n20arch/load_screen_name_layout.go): save/load slot name layout.
 - [`exam_name_hooks.go`](../../internal/n20arch/exam_name_hooks.go): exam presentation.
 - [`date_activity_surname.go`](../../internal/n20arch/date_activity_surname.go) and [`year_three_surname.go`](../../internal/n20arch/year_three_surname.go): surname presentation outside ordinary dialogue expansion.
 - [`internal/namepatch/audit.go`](../../internal/namepatch/audit.go), [`internal/fullenglish/dialogue_name_pool.go`](../../internal/fullenglish/dialogue_name_pool.go) and [`english_name_composition.go`](../../internal/fullenglish/english_name_composition.go): character-name composition.

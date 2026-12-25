@@ -9,7 +9,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は、終了した。",
-          "text": "And so, the\nfestival was over."
+          "text": "And so, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -244,7 +244,7 @@
         {
           "offset": "0x7f8",
           "original": "読んで、感想聞かせてよ。",
-          "text": "Tell me what you think."
+          "text": "Read it and tell me\nwhat you think."
         },
         {
           "offset": "0x814",
@@ -384,12 +384,12 @@
         {
           "offset": "0xc64",
           "original": "ウーンとね、\nすごく、\nかっこ良かったです。",
-          "text": "Ummm,\nit was really\ncool."
+          "text": "Ummm,\nit was\nreally cool."
         },
         {
           "offset": "0xc90",
           "original": "そう、ありがとう。\n（本当に、わかってるのかな\nこの娘？）",
-          "text": "Oh, thanks.\n(Does she really\nunderstand?)"
+          "text": "Oh, thanks.\n(Does she\nreally understand?)"
         },
         {
           "offset": "0xccc",
@@ -424,7 +424,7 @@
         {
           "offset": "0xdd4",
           "original": "そう、ありがとう。\n（本当に、わかってるのかな\nこの娘？）",
-          "text": "Oh, thanks.\n(Does she really\nunderstand?)"
+          "text": "Oh, thanks.\n(Does she\nreally understand?)"
         },
         {
           "offset": "0xe10",
@@ -469,7 +469,7 @@
         {
           "offset": "0xf58",
           "original": "そう、ありがとう。\n（本当に、わかってるのかな\nこの娘？）",
-          "text": "Oh, thanks.\n(Does she really\nunderstand?)"
+          "text": "Oh, thanks.\n(Does she\nreally understand?)"
         },
         {
           "offset": "0xf94",
@@ -589,7 +589,7 @@
         {
           "offset": "0x136c",
           "original": "{G}、話の途中、\n悪いんだけど、これから\nミーティングなんだ。",
-          "text": "{G} sorry to\ncut you off, but\nI have a meeting."
+          "text": "{G}, sorry to\ncut you off, but\nI have a meeting."
         },
         {
           "offset": "0x13a8",
@@ -1099,7 +1099,7 @@
         {
           "offset": "0x25ec",
           "original": "すっごく、奇麗だったよ。\nまるで、不思議の国に\nいたみたい。",
-          "text": "It was super pretty!\nLike being in\nWonderland."
+          "text": "It was super pretty!\nLike being\nin Wonderland."
         },
         {
           "offset": "0x2628",
@@ -1204,7 +1204,7 @@
         {
           "offset": "0x28f0",
           "original": "あれ、{G}がいない。\n好雄の奴、来たのかなぁ。",
-          "text": "Oh hey, {G}'s gone.\nMaybe Yoshio came."
+          "text": "Huh? {G}'s gone.\nMaybe Yoshio came."
         },
         {
           "offset": "0x2920",
@@ -1354,7 +1354,7 @@
         {
           "offset": "0x2d40",
           "original": "今日は、調子悪いんですか？",
-          "text": "Having an off day?"
+          "text": "Are you having\nan off day today?"
         },
         {
           "offset": "0x2d5c",
@@ -2591,7 +2591,7 @@
         {
           "offset": "0x1a8",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x1c0",
@@ -2616,7 +2616,7 @@
         {
           "offset": "0x22c",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x244",
@@ -2641,7 +2641,7 @@
         {
           "offset": "0x2c4",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x2dc",
@@ -2671,7 +2671,7 @@
         {
           "offset": "0x37c",
           "original": "一緒に、見学しない？",
-          "text": "Look around with me?"
+          "text": "Want to look around\nthe festival together?"
         },
         {
           "offset": "0x394",
@@ -2693,7 +2693,7 @@
         {
           "offset": "0x0",
           "original": "こうして、\n文化祭は終了した。",
-          "text": "With that, the\nfestival was over."
+          "text": "With that, the cultural\nfestival was over."
         },
         {
           "offset": "0x24",
@@ -3288,7 +3288,7 @@
         {
           "offset": "0x1368",
           "original": "すっごく、奇麗だったね。\nまるで、不思議の国に\nいたみたい。",
-          "text": "That was super pretty!\nLike being in\nWonderland."
+          "text": "That was super pretty!\nLike being\nin Wonderland."
         },
         {
           "offset": "0x13a4",
@@ -3503,7 +3503,7 @@
         {
           "offset": "0x1a18",
           "original": "コンピュータゲームの\n展示みたいだね。\n{G}やってみたら？",
-          "text": "Looks like a\ncomputer game exhibit.\n{G} want to try?"
+          "text": "Looks like a\ncomputer game exhibit.\n{G}, want to try?"
         },
         {
           "offset": "0x1a50",
@@ -3518,7 +3518,7 @@
         {
           "offset": "0x1a94",
           "original": "コンピュータゲームの\n展示みたいだね。\n{G}やってみたら？",
-          "text": "Looks like a\ncomputer game exhibit.\n{G} want to try?"
+          "text": "Looks like a\ncomputer game exhibit.\n{G}, want to try?"
         },
         {
           "offset": "0x1acc",
@@ -3533,7 +3533,7 @@
         {
           "offset": "0x1b14",
           "original": "コンピュータゲームの\n展示みたいだね。\n{G}やってみたら？",
-          "text": "Looks like a\ncomputer game exhibit.\n{G} want to try?"
+          "text": "Looks like a\ncomputer game exhibit.\n{G}, want to try?"
         },
         {
           "offset": "0x1b4c",
@@ -3598,7 +3598,7 @@
         {
           "offset": "0x1d24",
           "original": "今日は、調子悪いんですか？",
-          "text": "Having an off day?"
+          "text": "Are you having\nan off day today?"
         },
         {
           "offset": "0x1d40",
@@ -4068,7 +4068,7 @@
         {
           "offset": "0x2d54",
           "original": "油絵の展示だね。\n{G}、絵は好き？",
-          "text": "An oil painting exhibit.\n{G} like art?"
+          "text": "An oil painting exhibit.\n{G}, like art?"
         },
         {
           "offset": "0x2d74",
@@ -4088,7 +4088,7 @@
         {
           "offset": "0x2e28",
           "original": "油絵の展示だね。\n{G}、絵は好き？",
-          "text": "An oil painting exhibit.\n{G} like art?"
+          "text": "An oil painting exhibit.\n{G}, like art?"
         },
         {
           "offset": "0x2e48",
@@ -4118,7 +4118,7 @@
         {
           "offset": "0x2f48",
           "original": "油絵の展示だね。\n{G}、絵は好き？",
-          "text": "An oil painting exhibit.\n{G} like art?"
+          "text": "An oil painting exhibit.\n{G}, like art?"
         },
         {
           "offset": "0x2f68",

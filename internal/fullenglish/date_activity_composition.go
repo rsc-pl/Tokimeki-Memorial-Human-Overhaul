@@ -44,3 +44,22 @@ func composeDialogueNickname(originals, physical map[string][]byte) error {
 	}
 	return nil
 }
+
+// Extend the remaining ordinary field preparation modules after the other
+// scene-specific planners have validated their complete preimages.
+func composeOrdinaryDialogueNickname(originals, physical map[string][]byte) error {
+	names := []string{"BUNKAKEN.EXN", "ENDING.EXN", "KANGEI.EXN", "MASTER.EXN", "OMIMAI.EXN", "RENSYU.EXN", "TAIIKU.EXN", "VALEN.EXN", "DATE2.EXN"}
+	staged := make(map[string][]byte, len(names))
+	for _, name := range names {
+		path := "CDROM/EXEDIR/" + name
+		data, err := n.PlanDialogueNickname(name, originals[name], physical[path])
+		if err != nil {
+			return err
+		}
+		staged[path] = data
+	}
+	for path, data := range staged {
+		physical[path] = data
+	}
+	return nil
+}
