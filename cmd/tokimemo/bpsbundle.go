@@ -117,18 +117,39 @@ func buildPatchReadme(cueSum fileChecksums, audioSums []fileChecksums, sum bps.S
 	return b.String()
 }
 
-func appendPatchSection(readme, patchName string, patchBytes []byte) string {
+func appendPatchSection(readme, patchName string, patchBytes []byte, repoURL string) string {
 	s := sha256.Sum256(patchBytes)
 	c := crc32.ChecksumIEEE(patchBytes)
 	var b strings.Builder
 	b.WriteString(readme)
 	b.WriteByte('\n')
 	fmt.Fprintf(&b, "Patch File\n  File:    %s\n  Size:    %d bytes\n  CRC-32:  %08x\n  SHA-256: %s\n\n", patchName, len(patchBytes), c, hex.EncodeToString(s[:]))
+	if repoURL != "" {
+		b.WriteString("Project & Documentation\n")
+		b.WriteString("-----------------------\n")
+		b.WriteString("More information, documentation, updates and issue tracker:\n")
+		fmt.Fprintf(&b, "  %s\n\n", repoURL)
+	}
 	b.WriteString("Distribution note\n")
 	b.WriteString("-----------------\n")
 	b.WriteString("This archive contains only the BPS1 binary delta patch and checksum\n")
 	b.WriteString("documentation. It does not contain original disc data.\n")
 	return b.String()
+}
+
+func projectRepoURL(root string) string {
+	if root == "" {
+		var err error
+		root, err = rootDir()
+		if err != nil {
+			return ""
+		}
+	}
+	slug := detectGitHubRepo(root)
+	if slug == "" {
+		return ""
+	}
+	return "https://github.com/" + slug
 }
 
 func writeZipEntry(zw *zip.Writer, name string, data []byte) error {
@@ -147,6 +168,10 @@ func writeZipEntry(zw *zip.Writer, name string, data []byte) error {
 }
 
 func writeStagedPatchBundle(cue string, info cueInfo, stage, dataTrack string) (string, int64, string, error) {
+	return writeStagedPatchBundleWithRoot("", cue, info, stage, dataTrack)
+}
+
+func writeStagedPatchBundleWithRoot(root, cue string, info cueInfo, stage, dataTrack string) (string, int64, string, error) {
 	patchBytes, sum, err := bps.CreateSameSize(info.Data, dataTrack)
 	if err != nil {
 		return "", 0, "", err
@@ -175,6 +200,7 @@ func writeStagedPatchBundle(cue string, info cueInfo, stage, dataTrack string) (
 		buildPatchReadme(cueSum, audioSums, sum, filepath.Base(info.Data), patchName),
 		patchName,
 		patchBytes,
+		projectRepoURL(root),
 	)
 
 	zipName := patchBundleName(cue)

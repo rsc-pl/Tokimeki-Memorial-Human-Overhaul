@@ -233,7 +233,7 @@ func cmdIntegratedEnglishBuild(root, cue, requested string, force, preflight boo
 	if err != nil {
 		return fmt.Errorf("staged Track 1 SHA-256: %w", err)
 	}
-	patchZipName, patchZipSize, patchZipSHA, err := writeStagedPatchBundle(cue, info, stage, dataTrack)
+	patchZipName, patchZipSize, patchZipSHA, err := writeStagedPatchBundleWithRoot(root, cue, info, stage, dataTrack)
 	if err != nil {
 		return fmt.Errorf("BPS patch archive: %w", err)
 	}

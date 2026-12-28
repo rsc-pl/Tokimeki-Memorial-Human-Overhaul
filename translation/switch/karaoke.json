@@ -1,0 +1,905 @@
+{
+  "schema_version": 1,
+  "description": "Editable Switch karaoke lyrics (ui/karaoke/*.any). Each line has 3 timed segments synced to karaokeLyricsColorChangeFrameDataArray.",
+  "songs": [
+    {
+      "asset": "karaoke_s_end_k_data.any",
+      "title_jp": "二人の時",
+      "title_en": "Futari no Toki (Time Together)",
+      "lines": [
+        {
+          "index": 0,
+          "original": [
+            "キラキラと木漏",
+            "れ日の中で",
+            "　"
+          ],
+          "text": [
+            "In the sparkling ",
+            "dappled sunlight",
+            " "
+          ]
+        },
+        {
+          "index": 1,
+          "original": [
+            "二人",
+            "の時が",
+            "流れてゆくわ"
+          ],
+          "text": [
+            "Our time ",
+            "together ",
+            "drifts gently by"
+          ]
+        },
+        {
+          "index": 2,
+          "original": [
+            "あんなにもあこ",
+            "がれ続けた",
+            "　"
+          ],
+          "text": [
+            "After longing ",
+            "for so very long,",
+            " "
+          ]
+        },
+        {
+          "index": 3,
+          "original": [
+            "笑顔の側に",
+            "私がいる",
+            "　"
+          ],
+          "text": [
+            "Beside your smile, ",
+            "here I am",
+            " "
+          ]
+        },
+        {
+          "index": 4,
+          "original": [
+            "この胸の",
+            "ときめき",
+            "　"
+          ],
+          "text": [
+            "This flutter ",
+            "in my chest",
+            " "
+          ]
+        },
+        {
+          "index": 5,
+          "original": [
+            "溢れる想いを",
+            "　",
+            "　"
+          ],
+          "text": [
+            "These overflowing feelings",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 6,
+          "original": [
+            "感じていたい",
+            "　いつまでも",
+            "　"
+          ],
+          "text": [
+            "I want to feel them",
+            " forevermore",
+            " "
+          ]
+        },
+        {
+          "index": 7,
+          "original": [
+            "あなたと二人きりで",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Just the two of us together",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 8,
+          "original": [
+            "きらめく二人の時",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Our shining time together",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 9,
+          "original": [
+            "　",
+            "　",
+            "　"
+          ],
+          "text": [
+            " ",
+            " ",
+            " "
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "karaoke_s_koi_k_data.any",
+      "title_jp": "恋はほどほどに",
+      "title_en": "Love in Moderation",
+      "lines": [
+        {
+          "index": 0,
+          "original": [
+            "あきらめた…",
+            "あなたには",
+            "お似合いの"
+          ],
+          "text": [
+            "I gave up... ",
+            "You've found ",
+            "a perfect match"
+          ]
+        },
+        {
+          "index": 1,
+          "original": [
+            "付き合ってる",
+            "人がいること",
+            "　"
+          ],
+          "text": [
+            "Someone you're ",
+            "going out with",
+            " "
+          ]
+        },
+        {
+          "index": 2,
+          "original": [
+            "わかってる",
+            "　",
+            "　"
+          ],
+          "text": [
+            "I already know",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 3,
+          "original": [
+            "私より",
+            "かわいいと",
+            "思えない"
+          ],
+          "text": [
+            "I don't think ",
+            "she's cuter ",
+            "than me"
+          ]
+        },
+        {
+          "index": 4,
+          "original": [
+            "あんな娘選ぶ",
+            "センスだから",
+            "　"
+          ],
+          "text": [
+            "With your taste ",
+            "in picking her",
+            " "
+          ]
+        },
+        {
+          "index": 5,
+          "original": [
+            "釣り合わないのよ",
+            "　",
+            "　"
+          ],
+          "text": [
+            "We're just not a match",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 6,
+          "original": [
+            "落ち込ん",
+            "でたとき",
+            "不意に"
+          ],
+          "text": [
+            "When I was ",
+            "feeling down, ",
+            "out of nowhere"
+          ]
+        },
+        {
+          "index": 7,
+          "original": [
+            "優しい言葉かけられ",
+            "　",
+            "　"
+          ],
+          "text": [
+            "You spoke such gentle words",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 8,
+          "original": [
+            "芝居じみてて",
+            "わざと",
+            "らしいけど"
+          ],
+          "text": [
+            "So theatrical, ",
+            "so put-on, ",
+            "and yet"
+          ]
+        },
+        {
+          "index": 9,
+          "original": [
+            "ひかれた私",
+            "　",
+            "　"
+          ],
+          "text": [
+            "I still fell for you",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 10,
+          "original": [
+            "たまたまそばにいたら",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Just by being near you",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 11,
+          "original": [
+            "だんだん目が慣れて",
+            "　",
+            "　"
+          ],
+          "text": [
+            "My eyes slowly got used to you",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 12,
+          "original": [
+            "じわじわ好きになる",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Bit by bit I'm falling for you",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 13,
+          "original": [
+            "もともとタイプじゃない",
+            "　",
+            "　"
+          ],
+          "text": [
+            "You weren't even my type",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 14,
+          "original": [
+            "ぜんぜん理想じゃない",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Not my ideal at all",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 15,
+          "original": [
+            "さんざんわかってる",
+            "　",
+            "　"
+          ],
+          "text": [
+            "I know that all too well",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 16,
+          "original": [
+            "　",
+            "　",
+            "　"
+          ],
+          "text": [
+            " ",
+            " ",
+            " "
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "karaoke_s_meme_k_data.any",
+      "title_jp": "女々しい野郎どもの詩",
+      "title_en": "Ballad of Wimpy Men",
+      "lines": [
+        {
+          "index": 0,
+          "original": [
+            "窓に",
+            "映る",
+            "景色は"
+          ],
+          "text": [
+            "What my ",
+            "window ",
+            "reflects"
+          ]
+        },
+        {
+          "index": 1,
+          "original": [
+            "いつ",
+            "わりに",
+            "溢れて"
+          ],
+          "text": [
+            "over",
+            "flows ",
+            "with lies."
+          ]
+        },
+        {
+          "index": 2,
+          "original": [
+            "僕の",
+            "胸を",
+            "冷たい"
+          ],
+          "text": [
+            "A ",
+            "cold ",
+            "darkness"
+          ]
+        },
+        {
+          "index": 3,
+          "original": [
+            "暗",
+            "闇が",
+            "閉ざすよ"
+          ],
+          "text": [
+            "shuts ",
+            "my heart ",
+            "away."
+          ]
+        },
+        {
+          "index": 4,
+          "original": [
+            "Ａｈ君が",
+            "いるならば",
+            "　"
+          ],
+          "text": [
+            "Ah, if you ",
+            "were here,",
+            " "
+          ]
+        },
+        {
+          "index": 5,
+          "original": [
+            "抱き",
+            "しめたい",
+            "のに"
+          ],
+          "text": [
+            "I'd ",
+            "hold you ",
+            "close..."
+          ]
+        },
+        {
+          "index": 6,
+          "original": [
+            "Ａｈ時を",
+            "戻せるならば",
+            "　"
+          ],
+          "text": [
+            "Ah, if I ",
+            "could rewind",
+            " "
+          ]
+        },
+        {
+          "index": 7,
+          "original": [
+            "帰りたい",
+            "今すぐ",
+            "　"
+          ],
+          "text": [
+            "I'd go back ",
+            "right now.",
+            " "
+          ]
+        },
+        {
+          "index": 8,
+          "original": [
+            "Ａｈ夢で",
+            "会えるなら",
+            "　"
+          ],
+          "text": [
+            "Ah, if we ",
+            "met in dreams,",
+            " "
+          ]
+        },
+        {
+          "index": 9,
+          "original": [
+            "それだけでもいい",
+            "　",
+            "　"
+          ],
+          "text": [
+            "that would be enough.",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 10,
+          "original": [
+            "Ａｈいつも",
+            "見つめていたい",
+            "　"
+          ],
+          "text": [
+            "Ah, to watch ",
+            "you always",
+            " "
+          ]
+        },
+        {
+          "index": 11,
+          "original": [
+            "女々しいと",
+            "知っても",
+            "　"
+          ],
+          "text": [
+            "even if ",
+            "it's pathetic.",
+            " "
+          ]
+        },
+        {
+          "index": 12,
+          "original": [
+            "　",
+            "　",
+            "　"
+          ],
+          "text": [
+            " ",
+            " ",
+            " "
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "karaoke_s_open_k_data.any",
+      "title_jp": "ときめき",
+      "title_en": "Tokimeki",
+      "lines": [
+        {
+          "index": 0,
+          "original": [
+            "好きとか",
+            "　嫌いとか",
+            "　"
+          ],
+          "text": [
+            "Love you, ",
+            "or hate you...",
+            " "
+          ]
+        },
+        {
+          "index": 1,
+          "original": [
+            "最初に",
+            "言い出したのは",
+            "　"
+          ],
+          "text": [
+            "The one who ",
+            "first said it...",
+            " "
+          ]
+        },
+        {
+          "index": 2,
+          "original": [
+            "誰なのかしら",
+            "　",
+            "　"
+          ],
+          "text": [
+            "I wonder who it was?",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 3,
+          "original": [
+            "駆け抜けてゆく",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Racing swiftly on by",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 4,
+          "original": [
+            "私の",
+            "メモリアル",
+            "　"
+          ],
+          "text": [
+            "My very own ",
+            "Memorial",
+            " "
+          ]
+        },
+        {
+          "index": 5,
+          "original": [
+            "　",
+            "　",
+            "　"
+          ],
+          "text": [
+            " ",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 6,
+          "original": [
+            "　",
+            "　",
+            "　"
+          ],
+          "text": [
+            " ",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 7,
+          "original": [
+            "　",
+            "　",
+            "　"
+          ],
+          "text": [
+            " ",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 8,
+          "original": [
+            "今日も鏡の",
+            "まえで",
+            "髪をとかして"
+          ],
+          "text": [
+            "Brushing my hair ",
+            "before ",
+            "the mirror again"
+          ]
+        },
+        {
+          "index": 9,
+          "original": [
+            "ピンクのリップは　",
+            "　",
+            "　"
+          ],
+          "text": [
+            "A touch of pink lip gloss",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 10,
+          "original": [
+            "Ｓｗｅｅｔ",
+            "　Ｍａｇｉｃ",
+            "　"
+          ],
+          "text": [
+            "Sweet",
+            " Magic",
+            " "
+          ]
+        },
+        {
+          "index": 11,
+          "original": [
+            "とっておきの",
+            "コロン",
+            "　"
+          ],
+          "text": [
+            "My favorite ",
+            "cologne",
+            " "
+          ]
+        },
+        {
+          "index": 12,
+          "original": [
+            "さ・さ・や・き",
+            "　キ・ラ・メ・キ",
+            "　"
+          ],
+          "text": [
+            "Whispers, ",
+            "and sparkles",
+            " "
+          ]
+        },
+        {
+          "index": 13,
+          "original": [
+            "ド・キ・ド・キ",
+            "　大好き",
+            "　"
+          ],
+          "text": [
+            "Heart pounding, ",
+            "I love you",
+            " "
+          ]
+        },
+        {
+          "index": 14,
+          "original": [
+            "あなただけに",
+            "見つめてほしい",
+            "　"
+          ],
+          "text": [
+            "I only want ",
+            "your eyes on me",
+            " "
+          ]
+        },
+        {
+          "index": 15,
+          "original": [
+            "Ｔａｋｅ　ｔｈｅ　Ｃｈａｎｃｅ",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Take the Chance",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 16,
+          "original": [
+            "仕上げは上出来",
+            "　",
+            "　"
+          ],
+          "text": [
+            "The finishing touch is great",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 17,
+          "original": [
+            "Ｔｅｌｌ　Ｙｏｕｒ　Ｈｅａｒｔ",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Tell Your Heart",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 18,
+          "original": [
+            "準備はＯＫ",
+            "　",
+            "　"
+          ],
+          "text": [
+            "All ready to go",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 19,
+          "original": [
+            "素敵な予感　",
+            "そよ風に乗せ",
+            "　"
+          ],
+          "text": [
+            "Sending a sweet feeling ",
+            "on the breeze",
+            " "
+          ]
+        },
+        {
+          "index": 20,
+          "original": [
+            "Ｔｒｙ　Ｙｏｕｒ　ＬＵＣＫ",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Try Your LUCK",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 21,
+          "original": [
+            "制服のリボン",
+            "　",
+            "　"
+          ],
+          "text": [
+            "My uniform ribbon",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 22,
+          "original": [
+            "Ｔｅｌｌ　Ｙｏｕｒ　Ｌｏｖｅ",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Tell Your Love",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 23,
+          "original": [
+            "結び直したら",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Once I tie it neatly again",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 24,
+          "original": [
+            "今日こそ言えそう",
+            "　",
+            "　"
+          ],
+          "text": [
+            "Today I think I can say it",
+            " ",
+            " "
+          ]
+        },
+        {
+          "index": 25,
+          "original": [
+            "Ｌｏｖｅ　ｍｅ",
+            "　ｐｌｅａｓｅ…",
+            "　"
+          ],
+          "text": [
+            "Love me",
+            " please...",
+            " "
+          ]
+        },
+        {
+          "index": 26,
+          "original": [
+            "　",
+            "　",
+            "　"
+          ],
+          "text": [
+            " ",
+            " ",
+            " "
+          ]
+        }
+      ]
+    }
+  ]
+}

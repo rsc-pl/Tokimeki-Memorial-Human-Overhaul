@@ -1,5 +1,5 @@
 {
- "description": "Town News headline banners (the eight 中央公園紹介 … プラネタリウム特集 strips in MAINROM.NBN chunks 2 and 7, drawn by EXE frames 126-133; game-internals 7), redrawn big and bold in each headline's own colours by tools/redraw_labels.py; the tails the frames take from elsewhere are cleared.",
+ "description": "Town News (Memorial Spot) graphics in MAINROM.NBN: headline strips (chunks 2 and 7), issue/season headers and date separator (chunk 11, 0x16000), and stadium sport labels (chunk 12, 0x18000).",
  "images": [
   {
    "file": "CDROM/FUKUTEST/MAINROM.NBN",
@@ -112,6 +112,24 @@
    "y": 0,
    "rects": [
     [
+     112,
+     0,
+     16,
+     32
+    ],
+    [
+     0,
+     40,
+     112,
+     32
+    ],
+    [
+     119,
+     72,
+     9,
+     16
+    ],
+    [
      3,
      106,
      35,
@@ -124,7 +142,25 @@
      14
     ]
    ],
-   "original_crc32": "0x8576e450",
+   "original_crc32": "0x53b40b24",
+   "bpp": 4
+  },
+  {
+   "file": "CDROM/FUKUTEST/MAINROM.NBN",
+   "png": "graphics/news_chunk12_18000.png",
+   "pixels": "0x18000",
+   "stride": 64,
+   "x": 0,
+   "y": 0,
+   "rects": [
+    [
+     0,
+     64,
+     64,
+     16
+    ]
+   ],
+   "original_crc32": "0x9f44cce7",
    "bpp": 4
   }
  ]

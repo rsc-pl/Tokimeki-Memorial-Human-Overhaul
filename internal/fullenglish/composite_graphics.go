@@ -28,7 +28,7 @@ type CustomGraphicSummary struct {
 }
 
 // CustomGraphicInputPaths returns existing public custom-graphic PNG paths
-// that participate in the integrated build.
+// (and version.txt if present) that participate in the integrated build.
 func CustomGraphicInputPaths(root string) []string {
 	var paths []string
 	for _, spec := range graphics.BuiltinCompositeSpecs() {
@@ -36,6 +36,10 @@ func CustomGraphicInputPaths(root string) []string {
 		if info, err := os.Stat(p); err == nil && !info.IsDir() {
 			paths = append(paths, p)
 		}
+	}
+	vp := filepath.Join(root, "version.txt")
+	if info, err := os.Stat(vp); err == nil && !info.IsDir() {
+		paths = append(paths, vp)
 	}
 	return paths
 }
@@ -118,6 +122,38 @@ func composeCustomGraphics(root string, source fullISOReader, english map[string
 			MaxDeltaE:           stats.Quantize.MaxDeltaE,
 			ClippedOpaquePixels: stats.ClippedOpaquePixels,
 		})
+	}
+	if ver, ok, err := graphics.ReadProjectVersion(root); err != nil {
+		return nil, fmt.Errorf("reading version.txt: %w", err)
+	} else if ok {
+		label := graphics.FormatVersionBadge(ver)
+		current, exists := english[graphics.PS1TitleNBNFile]
+		if !exists {
+			orig, err := source.ReadFile(graphics.PS1TitleNBNFile)
+			if err != nil {
+				return nil, fmt.Errorf("title version badge: read %s: %w", graphics.PS1TitleNBNFile, err)
+			}
+			current = append([]byte(nil), orig...)
+		}
+		updated, changed, err := graphics.ApplyPS1TitleVersionBadge(current, label)
+		if err != nil {
+			return nil, fmt.Errorf("title version badge: %w", err)
+		}
+		if changed > 0 {
+			if len(updated) >= 4 && updated[len(updated)-2] == 0x12 && updated[len(updated)-1] == 0x10 {
+				if err := ps1.FixTailChecksum(updated); err != nil {
+					return nil, fmt.Errorf("title version badge: checksum: %w", err)
+				}
+			}
+			english[graphics.PS1TitleNBNFile] = updated
+			summaries = append(summaries, CustomGraphicSummary{
+				ID:            "title-version-badge",
+				File:          graphics.PS1TitleNBNFile,
+				SourcePath:    "version.txt",
+				Applied:       true,
+				ChangedPixels: changed,
+			})
+		}
 	}
 	return summaries, nil
 }

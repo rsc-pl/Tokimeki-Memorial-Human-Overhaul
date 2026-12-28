@@ -52,7 +52,7 @@ The pair-font joins also remove redundant blanks before punctuation, suffixes or
 
 For dialogue storage and line counts, verified ordinary dialogue (`mode 0/1`) supports up to six rows (with scrolling and compact-pair fallback) in the 23 regular event and date banks, 3-option date replies support multi-line wrapping per option, and all 46 cultural festival banks (`CDROM/BUNKA/*.BIN`) plus 26 authenticated auxiliary banks (16 `SERIFU` banks covering group dates, school trips, walk-home, training camp, New Year, meetings, holidays and birthdays; all 8 `CDROM/MASTER/*.BIN` contest banks; `CDROM/SHIAI/SIAI_TX.BIN`; and `CDROM/TAIIKU/F_DANCE.BIN`) support up to three native rows without scrolling, along with whole-word auto-wrap. Banks that exceed their original sector size can use lossless suffix sharing, compact recovery or bounded relocation into the blank Form 1 donor region at the end of Track 1.
 
-The main title screen logo in `CDROM/FUKUTEST/TITLE.NBN` can also be edited as a single `320x240` PNG (`graphics/title_logo.png`) and converted natively by the Go builder into the game's original PlayStation CLUT with white-matte anti-aliasing and sprite-bounds verification. See [Graphics and bitmap replacements](GRAPHICS.md).
+The main title screen logo in `CDROM/FUKUTEST/TITLE.NBN` can also be edited as a single `320x240` PNG (`graphics/title_logo.png`) and converted natively by the Go builder into the game's original PlayStation CLUT with white-matte anti-aliasing and sprite-bounds verification, accompanied by a version badge rendered from `version.txt`. Additional PlayStation graphics and minigame resources have also been translated: *Memorial Spot* issue/season headers and stadium sport labels (`CDROM/FUKUTEST/MAINROM.NBN`), all four Karaoke Box songs (`CDROM/TARA_OBJ/KARAKASI.BIN`), Summer Festival Shooting Gallery and Goldfish Scooping instruction and result cards (`CDROM/EN_GAME/SHATEKI.BIN`, `KINGYO.NBN`, `KINGYO.BIN`), and *Force Gear* tutorial and control pages (`CDROM/TACO/TACOTEX.NBN`). See [Graphics and bitmap replacements](GRAPHICS.md).
 
 A targeted alignment correction covers 41 cultural festival cells in 12 banks, and a resident separator normalizer handles odd-prefix blanks before dynamic names. Additional punctuation adjustments handle both resident parser branches and the lowercase surname token in the Yoshio telephone introduction. Native dialogue controls, branch selection and record structure are retained.
 
@@ -67,6 +67,17 @@ The heroine's pink text also has a configurable black outline. The supplied sett
 The lyrics displayed during the bad ending use a separate fixed-string table. The translated lines fit the original slots and use the native centering and display logic. Automatic confession subtitles, the four-direction outline and the English bad-ending lyrics are verified in gameplay.
 
 See [Ending subtitles](ENDING_SUBTITLES.md) and [Text rendering](TEXT_RENDERING.md).
+
+## Nintendo Switch edition
+
+The toolchain also builds a LayeredFS and ExeFS `.pchtxt` English patch for *Tokimeki Memorial: Forever with You Emotional* (`01005F201D534000`, v1.1.0). Rather than duplicating the script, the Switch builder resolves EVSC4.00 event lines directly from the shared PlayStation `translation/*.json` corpus, supplemented by Switch-only templates, delta entries, karaoke lyrics, legal notices, minigame/magazine splashes and the 12-page in-game manual under `translation/switch/`.
+
+Switch-specific engine and asset adjustments include:
+
+- **Variable-width English typography**: adjusted glyph advances for Classic `PSFont`, halfwidth-remapped Latin glyphs in HD `DF-HeiSeiMaruGothic-W4`, and zeroed `UITextLetterSpacing` on UI prefabs.
+- **Speaker labels and dialogue framing**: `CharNameText` is left-aligned with clear padding inside `CharNameMask`, tinted warm gold (`#FFE878`) in both Classic and HD modes, and suffixed with `:` via a runtime hook on `UIMessageWindowUtility.replaceTalkNameDispStr`.
+- **8-character name entry and display**: ExeFS patches (`patches/switch/v1.1.0.pchtxt`) expand surname, given name and nickname capacity to `8/8/8`, widen input cursors and text fields, add an ASCII keyboard page alongside kana, speed up typewriter pacing for English text, and format names as `Family First` or `Family F.` across profiles, phone book, exam results and birthday prompts.
+- **Classic and HD graphics**: Tegra block-linear texture patching covers both HD and Classic title logos, HUD panels, date/weekday bars, name-entry/save-file UI, RPG battle commands, *Memorial Spot* magazine headers, minigame splashes and the startup warning screen.
 
 ## Building the translated game
 

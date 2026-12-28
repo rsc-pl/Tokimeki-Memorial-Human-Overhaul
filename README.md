@@ -1,7 +1,7 @@
 ![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-004.jpg)
 # Tokimeki Memorial: Human Overhaul
 
-An English fan translation and technical restoration of the Japanese PlayStation game **Tokimeki Memorial: Forever with You**.
+An English fan translation and technical restoration of **Tokimeki Memorial: Forever with You** for PlayStation and **Tokimeki Memorial: Forever with You Emotional** for Nintendo Switch.
 
 | | |
 |-|-|
@@ -13,7 +13,7 @@ An English fan translation and technical restoration of the Japanese PlayStation
 
 Konami released the first *Tokimeki Memorial* for the PC Engine on May 27, 1994. The PlayStation version, subtitled *Forever with You*, followed on October 13, 1995. It became one of the best-known dating simulations of the 1990s and the starting point of a series that grew to include sequels, spin-offs, character songs and anime. In 2025, more than thirty years after the original game, Konami released *Tokimeki Memorial: Forever with You Emotional* for Nintendo Switch.
 
-The PlayStation game takes place at Kirameki High School from April 1995 to March 1998. You begin by entering your name, nickname, birthday and blood type, and then start your first year of high school. Fujisaki Shiori, your childhood friend and next-door neighbor, is attending the same school. She is popular, intelligent and good at sports, and quite a few of the boys at school have their eyes on her.
+The game takes place at Kirameki High School from April 1995 to March 1998. You begin by entering your name, nickname, birthday and blood type, and then start your first year of high school. Fujisaki Shiori, your childhood friend and next-door neighbor, is attending the same school. She is popular, intelligent and good at sports, and quite a few of the boys at school have their eyes on her.
 
 There is an old tree on the school grounds. According to the school's legend, a couple brought together by a girl's confession beneath that tree on graduation day will be happy forever.
 
@@ -32,22 +32,24 @@ For more about the original game and the series, see Konami's Tokimeki Memorial 
 
 This project grew out of gothamor's English patch (<https://github.com/gothamor/tokimeki-memorial-english-patch>). That patch laid the groundwork for playing the PlayStation game in English, including an English font, repacked dialogue and translated graphics. It also provided a starting point for the translation itself.
 
-There was still a great deal of work left on both the English script and the game code. Some text was overly literal, some lines needed to be translated again, and the original game's name system had been simplified to fit the available space. The player still entered Japanese kana, those names remained Japanese in the English dialogue, and many character surnames were replaced with given names. The native *-chan* and *-san* suffixes were removed from the relevant character-name strings. The voiced confessions and ending song also needed attention.
+There was still a great deal of work left on both the English script and the game code. Some text was overly literal, some lines needed to be translated again, and the original game's name system had been simplified to fit the available space. The player still entered Japanese kana, those names remained Japanese in the English dialogue, and many character surnames were replaced with given names. The native *-chan* and *-san* suffixes were removed from the relevant character-name strings. The voiced confessions, karaoke lyrics and several minigame screens also needed attention.
 
-Human Overhaul brings the English script closer to the Japanese while extending the game itself to accommodate the translation. Much of the work has gone into restoring the original name and relationship system and making room for the English text. The standard builder includes these executable changes.
+Human Overhaul brings the English script closer to the Japanese while extending both the PlayStation and Nintendo Switch editions to accommodate the translation cleanly. Both editions share the same English script, naming conventions, character voices and editorial guidelines, with platform-specific technical work tailored to each engine.
 
 | | |
 |-|-|
 |![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-025.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-022.jpg)|
 |![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-021.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-020.jpg)|
 
-## The English translation
+## The English translation (shared across PlayStation and Switch)
 
-The Japanese script is the basis for the translation. A great deal of the earlier English needed revision, from stiff literal phrasing to lines that changed the meaning of the original. Existing lines that already read naturally and convey the Japanese have been retained. Names follow Japanese order, with the surname before the given name, and the English keeps the cultural references and forms of address used in the original.
+The Japanese script is the basis for the translation on both platforms. Because *Tokimeki Memorial: Forever with You Emotional* preserves nearly the entire PlayStation script verbatim, almost all dialogue, narration, event text, karaoke lyrics, minigame rules and character profiles are shared directly between the PlayStation and Nintendo Switch builds. A small Switch-specific layer adds only the lines, menus and documentation unique to the 2025 release.
+
+A great deal of the earlier English needed revision, from stiff literal phrasing to lines that changed the meaning of the original. Existing lines that already read naturally and convey the Japanese have been retained. Names follow Japanese order, with the surname before the given name (such as Fujisaki Shiori and Saotome Yoshio), and the English keeps the cultural references and forms of address used in the original.
 
 Tokimeki Memorial is particularly dependent on the way people address one another. A surname, a given name and a nickname can have quite different implications. The game itself selects different forms according to the character and the relationship, and the English text retains those distinctions. Yumi, for example, has her own familiar way of addressing her older brother.
 
-English dialogue still has tight screen limits to work with. An ordinary line fits about 28 Latin characters, including spaces, punctuation and room for names inserted by the game at runtime. Although the patch adds extra lines and storage room for many event, date, festival, holiday, school-trip and club scenes, a long name can still take up almost half a line, which is why some English lines stay deliberately concise.
+On PlayStation, English dialogue still has tight screen limits to work with. An ordinary line fits about 28 Latin characters, including spaces, punctuation and room for names inserted by the game at runtime. Although the patch adds extra lines and storage room for many event, date, festival, holiday, school-trip and club scenes, a long name can still take up almost half a line, which is why some English lines stay deliberately concise.
 
 A few examples from the earlier English patch show the kinds of changes made during the review:
 
@@ -65,7 +67,7 @@ The [translation documentation](docs/translation/README.md) covers character voi
 |![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-031.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-012.jpg)|
 |![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-029.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-030.jpg)|
 
-## Technical improvements
+## PlayStation technical improvements
 
 ### Restored character names and honorifics
 
@@ -89,9 +91,16 @@ The name system now has dedicated handling for the player's surname, given name 
 |![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-006.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-007.jpg)|
 |![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-005.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-001.jpg)|
 
-### Dialogue, graphics and screen layout
+### Dialogue, graphics, minigames and karaoke
 
-Longer speaker names and English letter pairs created problems in a number of places that needed their own fixes. These include the scrolling introduction of Fujisaki Shiori, ordinary speaker labels, phone calls, the school trip, double dates, cultural festival dialogue and selected holiday scenes. There are separate corrections for spaces that appeared before a name's honorific or punctuation and for line breaks that were not recognized after a name was inserted. The main title screen logo has also been redrawn in English (*Tokimeki Memorial*) and converted natively to the game's original PlayStation palette during the build.
+Longer speaker names and English letter pairs created problems in a number of places that needed their own fixes. These include the scrolling introduction of Fujisaki Shiori, ordinary speaker labels, phone calls, the school trip, double dates, cultural festival dialogue and selected holiday scenes. There are separate corrections for spaces that appeared before a name's honorific or punctuation and for line breaks that were not recognized after a name was inserted.
+
+Additional PlayStation graphics and minigame resources have also been translated:
+
+- **Title screen**: the main logo has been redrawn in English (*Tokimeki Memorial*) and converted natively to the game's PlayStation palette during the build, with a small version badge rendered from `version.txt`.
+- **Town News (*Memorial Spot*)**: issue headers (`Debut`, `Mar-May`, `Jun-Aug`, `Sep-Nov`, `Dec-Feb`), date separators and stadium sport labels (`Wrstl`, `Bsbl`) complement the translated headline banners.
+- **Summer Festival & *Force Gear* minigames**: translated Shooting Gallery instructions and `FINISH!` banner, Goldfish Scooping instructions and results card, and *Force Gear* tutorial and control screens with PlayStation button terminology.
+- **Karaoke Box lyrics**: all four timed songs (*Futari no Toki*, *Love in Moderation*, *Ballad of Wimpy Men* and *Tokimeki*) are translated using the native pair font.
 
 ### Ending subtitles and song lyrics
 
@@ -103,17 +112,41 @@ A more detailed account of these changes, including their verification, is avail
 |-|-|
 |![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-002.jpg)|![Tokimeki Memorial gameplay screenshot](internal/screens/Tokimeki-Memorial-003.jpg)|
 
+## Nintendo Switch: Forever with You Emotional
+
+Human Overhaul also supports the 2025 Nintendo Switch remaster, **Tokimeki Memorial: Forever with You Emotional** (Title ID `01005F201D534000`, update **v1.1.0**), built as a non-destructive **LayeredFS** RomFS and **ExeFS `.pchtxt`** patch.
+
+### What is shared with PlayStation
+
+- **Script and dialogue**: over 60,500 event lines are resolved directly from the PlayStation English translation corpus, keeping both versions synchronized as the script improves.
+- **Names, honorifics and tone**: the same Japanese name order (`Family Given`), restored surnames and honorifics (`-san`, `-chan`, `-kun`), character voices and cultural references apply throughout.
+- **Karaoke and minigames**: the four Karaoke Box songs, Sports Day cards, Summer Festival cards, *Force Gear* screens and *Memorial Spot* magazine headers match the PlayStation translation while adapting button prompts to Nintendo Switch controls (`A`, `B`, `L`, `ZL`, `R`, `ZR`).
+
+### What is specific to the Switch edition
+
+- **Dual Classic and HD modes**: both visual styles are translated, including HD and Classic title logos (with a version badge rendered from `version.txt`), HUD stat panels, weekday labels, save/load cards, name-entry UI and RPG battle labels.
+- **Proportional English fonts**: the Classic bitmap font (`PSFont`) uses adjusted variable-width glyph advances, and the HD TrueType font (`DF-HeiSeiMaruGothic-W4`) remaps fullwidth Latin glyphs to crisp halfwidth metrics so English dialogue reads cleanly without wide gaps.
+- **Switch-exclusive text and in-game manual**: Switch-only event lines, templates, system menus, option descriptions, Deluxe Edition bonus labels, legal notices, the startup warning screen and all 12 pages of the in-game digital manual are translated from editable JSON files under `translation/switch/`.
+- **Native 8-character Latin name entry**: an ExeFS `.pchtxt` patch expands player surname, given name and nickname limits from `3/3/5` to `8/8/8` characters, adds an English ASCII keyboard page alongside Kana, and works with the Switch software keyboard.
+- **Dialogue presentation and pacing**: speaker names are styled in warm gold (`#FFE878`) with an automatic `:` separator (`Fujisaki:`, `Tatebayashi:` and dynamic player surnames) so speaker labels stand out cleanly from dialogue text, typewriter speeds are tuned for English text length, and profile/phone/exam names use proper `Family First` or `Family F.` spacing.
+- **EVS (Emotional Voice System)**: the Japanese EVS pronunciation tables are left untouched so the voice synthesis system remains intact for Japanese input, while Latin player names display cleanly across dialogue and menus.
+
+| | | |
+|-|-|-|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-001.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-002.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-003.jpg)|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-004.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-005.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-006.jpg)|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-007.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-008.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-009.jpg)|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-010.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-011.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-012.jpg)|
+
 ## Current state
 
-The project is still in active development, but the PlayStation patch is playable for testing. The translation continues to be refined and improved alongside ongoing technical work. Name entry, exam results, selected telephone and date dialogue, and automatic ending subtitles have all been checked in gameplay. Because Tokimeki Memorial is large and contains many random and conditional events, some less common scenes, name combinations or screen elements may still show occasional Japanese words or layout issues. If you run into one, a screenshot with the in-game date and event is particularly useful.
-
-### Nintendo Switch
-
-An English translation of *Tokimeki Memorial: Forever with You Emotional* for Nintendo Switch is also planned. I want to finish the PlayStation version first so the Switch translation can start with an established English script. Working on both versions now would mean making many of the same corrections twice. The Switch translation is not included in the current patch.
+The project is still in active development, and both the PlayStation and Nintendo Switch patches are playable for testing. The translation continues to be refined and improved alongside ongoing technical work. Core gameplay paths, name entry, exam results, telephone and date dialogue, minigames, karaoke lyrics and endings have been verified in gameplay. Because Tokimeki Memorial is large and contains many random and conditional events, some less common scenes, name combinations or screen elements may still show occasional Japanese text or layout issues. If you run into one, a screenshot with the platform, in-game date and event is particularly useful.
 
 ## Building the game
 
-The supported input is the Japanese **PlayStation the Best** release of *Tokimeki Memorial: Forever with You*, serial **SLPM-86053**, in two-track BIN/CUE format. This patch targets that disc only; it is not compatible with the original 1995 PlayStation pressing or the Switch edition.
+### PlayStation (`SLPM-86053`)
+
+The supported input is the Japanese **PlayStation the Best** release of *Tokimeki Memorial: Forever with You*, serial **SLPM-86053**, in two-track BIN/CUE format. This patch targets that disc only; it is not compatible with the original 1995 PlayStation pressing.
 
 The builder is written in Go. It reads the original disc and the English translation, integrates the executable changes and produces a separate English disc image alongside a distributable BPS patch archive (`.zip` with `README.txt` and SHA-256 checksums for applying the patch to Track 1). The original image is left untouched, and the audio track is carried over unchanged. Changes to the data track are checked before the completed image is published.
 
@@ -123,9 +156,18 @@ From the project directory on Linux, open the terminal interface with:
 ./tokimemo
 ```
 
-The launcher requires Go and recompiles the builder when the source changes. Select your original CUE file in the interface and build an English copy, then open the resulting CUE in your PlayStation emulator. The build system documentation below also explains where the builder looks for disc images automatically. The original Japanese-style controls use Circle to confirm and Cross to cancel.
+The launcher requires Go and recompiles the builder when the source changes. Select your original CUE file in the interface and build an English copy, then open the resulting CUE in your PlayStation emulator. The original Japanese-style controls use Circle to confirm and Cross to cancel.
 
-See the [build system documentation](docs/technical/BUILD_SYSTEM.md) for the input format, composition and verification process.
+### Nintendo Switch (`01005F201D534000`, v1.1.0)
+
+The Switch builder targets an extracted RomFS of *Tokimeki Memorial: Forever with You Emotional* updated to **v1.1.0** (matching NSO build ID `C6F93A0524E9705C2C26612A4B743064`). It combines the shared PlayStation script with `translation/switch/`, `graphics/switch/` and `patches/switch/v1.1.0.pchtxt` to output a ready-to-use LayeredFS `romfs/` and `exefs/` directory tree:
+
+```bash
+./tokimemo switch-validate
+./tokimemo switch-build --verify=true
+```
+
+See the [build system documentation](docs/technical/BUILD_SYSTEM.md) for input paths, composition, verification and packaging options for both platforms.
 
 ## Documentation
 
@@ -141,4 +183,4 @@ See the [build system documentation](docs/technical/BUILD_SYSTEM.md) for the inp
 - **tetracorp**: Exploring Tokimeki Memorial (<https://tetracorp.github.io/tokimeki-memorial/>), a reverse-engineering reference for the PlayStation game.
 - **Konami**: the original game and the Tokimeki Memorial series.
 
-This is an unofficial fan project and is not affiliated with Konami. The repository provides translation data and tools; a copy of the supported original game is required to build the English image.
+This is an unofficial fan project and is not affiliated with Konami. The repository provides translation data and tools; a copy of the supported original game is required to build either English version.

@@ -229,7 +229,7 @@
         {
           "offset": "0x828",
           "original": "サンキュー、ありがとう。\n楽しみだわ。",
-          "text": "Thank you, arigatou.\nI can't wait."
+          "text": "Thank you! Arigato!\nI can't wait."
         },
         {
           "offset": "0x850",
@@ -259,7 +259,7 @@
         {
           "offset": "0x93c",
           "original": "サンキュー、ありがとう。\n読ませてもらうわ。",
-          "text": "Thank you, arigatou.\nI'll read it."
+          "text": "Thank you! Arigato!\nI'll read it."
         },
         {
           "offset": "0x968",
@@ -10599,7 +10599,7 @@
         {
           "offset": "0x1478",
           "original": "サンキュー\n誉めてくれて。",
-          "text": "Thanks for\nsaying that."
+          "text": "Thank you for\nsaying that."
         },
         {
           "offset": "0x1494",
@@ -10669,7 +10669,7 @@
         {
           "offset": "0x1684",
           "original": "帰るのね。\nサンキュー、見に来てくれて\nありがとう。",
-          "text": "You're leaving?\nThanks for coming!\nArigatou!"
+          "text": "You're leaving?\nThank you for coming!\nArigato!"
         },
         {
           "offset": "0x16d4",
@@ -10779,7 +10779,7 @@
         {
           "offset": "0x19c8",
           "original": "サンキュー、ありがとう。\n良かった、気に入って\nもらえたみたいで。",
-          "text": "Thanks! Arigatou!\nI'm glad you\nseem to like it."
+          "text": "Thank you! Arigato!\nI'm glad you\nseem to like it."
         },
         {
           "offset": "0x1a0c",
@@ -10839,7 +10839,7 @@
         {
           "offset": "0x1be4",
           "original": "帰るのね。\nサンキュー、見に来てくれて、\nありがとう。",
-          "text": "You're going?\nThanks for coming!\nArigatou!"
+          "text": "You're going?\nThank you for coming!\nArigato!"
         },
         {
           "offset": "0x1c44",
@@ -10959,7 +10959,7 @@
         {
           "offset": "0x2038",
           "original": "帰るのね。\nサンキュー、見に来てくれて、\nありがとう。",
-          "text": "You're going?\nThanks for coming!\nArigatou!"
+          "text": "You're going?\nThank you for coming!\nArigato!"
         },
         {
           "offset": "0x2090",
@@ -11019,7 +11019,7 @@
         {
           "offset": "0x222c",
           "original": "サンキュー、ありがとう。",
-          "text": "Thanks, arigatou!"
+          "text": "Thank you! Arigato!"
         },
         {
           "offset": "0x2248",
@@ -11069,7 +11069,7 @@
         {
           "offset": "0x2410",
           "original": "帰るのね。\nサンキュー、見に来てくれて\nありがとう。",
-          "text": "You're going?\nThanks for coming!\nArigatou!"
+          "text": "You're going?\nThank you for coming!\nArigato!"
         },
         {
           "offset": "0x2464",

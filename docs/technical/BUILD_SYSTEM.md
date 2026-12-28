@@ -23,13 +23,14 @@ The packages have the following responsibilities:
 | `cmd/tokimemo` | Command entry points, terminal interface and staged image building |
 | `internal/patchplan` | Loading translation definitions and planning file edits |
 | `internal/script` | Encoding text and placing strings and dialogue |
-| `internal/graphics` | Graphics replacements and pair-font renderer |
+| `internal/graphics` | Graphics replacements, title version badge and pair-font renderer |
 | `internal/mips` | Assembling MIPS code used in executable modifications |
 | `internal/namepatch`, `internal/playername` | Name table changes and display-name conversion |
 | `internal/n20arch` | Resident and overlay code integration, with source checks |
 | `internal/fullenglish` | Composing the translation with the executable, dialogue storage and name modifications |
 | `internal/ps1` | ISO9660 access, sector integrity and disc writing |
 | `internal/bps` | Generating verified BPS1 patches for Track 1 distribution |
+| `internal/switchpatch` | Nintendo Switch UnityFS, EVSC, MessagePack, metadata, font, UI prefab, splash, manual, karaoke and `.pchtxt` patching |
 
 The composer checks both layouts for the relevant `GEKO.EXN` name data: the bare-name variant and the variant with `-san`. The current builder returns the bare-name variant only after both pass the offline checks. The build rechecks the CUE, tracks, translation JSON and referenced PNG snapshots after composition. The display configuration is validated separately when the composer reads it.
 
@@ -57,14 +58,25 @@ The sector writer replaces the planned file bytes and writes any relocated dialo
 
 A completed build is replaced only after explicit authorization and validation of the prior image. The verified staging directory is published as a unit. If composition, writing or verification fails, the previous completed output is preserved. The builder also checks the input files again after writing, before publication.
 
+## Nintendo Switch LayeredFS and ExeFS build
+
+The Go toolchain also builds a LayeredFS RomFS and ExeFS `.pchtxt` patch for *Tokimeki Memorial: Forever with You Emotional* (Title ID `01005F201D534000`, update `v1.1.0`) without external dependencies:
+
+- `tokimemo switch-validate` checks `translation/switch/templates.json`, `delta.json`, `manual.json`, `minigame_splashes.json`, `karaoke.json` and `legal.json` without needing game files.
+- `tokimemo switch-build` reads an extracted v1.1.0 RomFS (by default `.local/switch/work/romfs`), links EVSC4.00 scripts directly against the PlayStation `translation/*.json` corpus plus Switch templates and delta overrides, adjusts `PSFont` and `DF-HeiSeiMaruGothic-W4` glyph metrics, patches UI prefabs and MessagePack/metadata tables, encodes Tegra block-linear textures (UI assets, title logos, version badge from `version.txt`, 12-page manual and minigame/magazine/warning splashes), patches karaoke lyrics and legal notices, and copies `patches/switch/v1.1.0.pchtxt` into the output `exefs/` directory.
+- `tokimemo switch-export-graphics` and `tokimemo switch-preview-manual` export editable Switch textures and render local manual page previews.
+
+The Switch output is written into `.local/build/switch-english/` in emulator layout (`romfs/` + `exefs/`) or Atmosphere layout (`--layout=atmosphere`), leaving the extracted source RomFS read-only.
+
 See [Technical validation](VALIDATION.md) for the distinction between file-level checks and gameplay verification.
 
 ## Implementation references
 
 - [`tokimemo`](../../tokimemo): launcher, compilation cache and concurrent-launch lock.
-- [`cmd/tokimemo/integratedbuild.go`](../../cmd/tokimemo/integratedbuild.go): integrated image build and verification.
+- [`cmd/tokimemo/integratedbuild.go`](../../cmd/tokimemo/integratedbuild.go): integrated PlayStation image build and verification.
+- [`cmd/tokimemo/switchbuild.go`](../../cmd/tokimemo/switchbuild.go) and [`internal/switchpatch/builder.go`](../../internal/switchpatch/builder.go): Nintendo Switch LayeredFS/ExeFS build pipeline.
 - [`cmd/tokimemo/bpsbundle.go`](../../cmd/tokimemo/bpsbundle.go) and [`internal/bps/bps.go`](../../internal/bps/bps.go): BPS1 patch creation and ZIP packaging.
 - [`cmd/tokimemo/customgraphics.go`](../../cmd/tokimemo/customgraphics.go) and [`cmd/tokimemo/exportreadme.go`](../../cmd/tokimemo/exportreadme.go): composite graphic export/preview and README export commands.
-- [`internal/fullenglish/public_compose.go`](../../internal/fullenglish/public_compose.go): normal composition entry point.
+- [`internal/fullenglish/public_compose.go`](../../internal/fullenglish/public_compose.go): normal PlayStation composition entry point.
 - [`internal/patchplan/loader.go`](../../internal/patchplan/loader.go): translation input loading.
 - [`internal/ps1/write.go`](../../internal/ps1/write.go): verified data-track writing.

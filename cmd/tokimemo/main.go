@@ -890,6 +890,10 @@ func usage() {
 	fmt.Println("  tokimemo export-readme       Export README as raw-link Markdown and forum BBCode")
 	fmt.Println("  tokimemo export-graphics     Export editable game graphic PNGs and PS1 guides")
 	fmt.Println("  tokimemo preview-graphics    Convert edited PNG to PS1 CLUT and write preview")
+	fmt.Println("  tokimemo switch-validate     Validate Switch templates, delta, and manual JSON files")
+	fmt.Println("  tokimemo switch-build        Build Nintendo Switch LayeredFS patch")
+	fmt.Println("  tokimemo switch-export-graphics  Export editable Switch HD and classic graphics")
+	fmt.Println("  tokimemo switch-preview-manual   Render English Switch manual previews for inspection")
 	fmt.Println("  tokimemo help                Show this help")
 }
 
@@ -1003,6 +1007,14 @@ func entry(root, cmd string, args []string) error {
 		return cmdExportGraphics(root, args)
 	case "preview-graphics":
 		return cmdPreviewGraphics(root, args)
+	case "switch-validate":
+		return cmdSwitchValidate(root, args)
+	case "switch-build":
+		return cmdSwitchBuild(root, args)
+	case "switch-export-graphics":
+		return cmdSwitchExportGraphics(root, args)
+	case "switch-preview-manual":
+		return cmdSwitchPreviewManual(root, args)
 	case "build":
 		return cmdBuild(root, args, false)
 	case "build-proof":

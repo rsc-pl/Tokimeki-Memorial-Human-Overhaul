@@ -1,0 +1,77 @@
+{
+ "description": "Force Gear (Stardust Symphony EX) tutorial and HUD label graphics in CDROM/TACO/TACOTEX.NBN (4bpp pages 0x00000, 0x06000, 0x08000), preserving the ASCII HUD font, L1/L2/R1/R2 row, and PlayStation button icons.",
+ "images": [
+  {
+   "file": "CDROM/TACO/TACOTEX.NBN",
+   "png": "graphics/force_gear_00000.png",
+   "pixels": "0x0",
+   "stride": 64,
+   "x": 0,
+   "y": 0,
+   "rects": [
+    [
+     0,
+     64,
+     128,
+     16
+    ],
+    [
+     0,
+     80,
+     32,
+     16
+    ],
+    [
+     0,
+     96,
+     128,
+     32
+    ]
+   ],
+   "original_crc32": "0xea3a7811",
+   "bpp": 4
+  },
+  {
+   "file": "CDROM/TACO/TACOTEX.NBN",
+   "png": "graphics/force_gear_06000.png",
+   "pixels": "0x6000",
+   "stride": 64,
+   "x": 0,
+   "y": 0,
+   "rects": [
+    [
+     0,
+     0,
+     128,
+     128
+    ]
+   ],
+   "original_crc32": "0xa63b6c0a",
+   "bpp": 4
+  },
+  {
+   "file": "CDROM/TACO/TACOTEX.NBN",
+   "png": "graphics/force_gear_08000.png",
+   "pixels": "0x8000",
+   "stride": 64,
+   "x": 0,
+   "y": 0,
+   "rects": [
+    [
+     0,
+     0,
+     128,
+     80
+    ],
+    [
+     0,
+     96,
+     128,
+     32
+    ]
+   ],
+   "original_crc32": "0x010dd342",
+   "bpp": 4
+  }
+ ]
+}

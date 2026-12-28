@@ -179,7 +179,7 @@
         {
           "offset": "0xb84",
           "original": "オーッサンキュー、\nありがとう。\n頑張ってみるわね。{q}それって、ちょっと失礼よね。{q}そうね。\n何とかなるわよね。",
-          "text": "Oh, thanks!\nArigato!\nI'll give it a try.{q}That's a little rude.{q}Right.\nI'll manage somehow."
+          "text": "Oh, thank you!\nArigato!\nI'll give it a try.{q}That's a little rude.{q}Right.\nI'll manage somehow."
         },
         {
           "offset": "0xbf4",
@@ -424,7 +424,7 @@
         {
           "offset": "0x1abc",
           "original": "今日は、\n付き合ってくれて、\nサンキュー、ありがとう。",
-          "text": "Thanks for spending\nthe day with me!\nArigato!"
+          "text": "Thank you for spending\nthe day with me!\nArigato!"
         },
         {
           "offset": "0x1af4",
@@ -539,7 +539,7 @@
         {
           "offset": "0x240c",
           "original": "オーサンキュー、ありがとう。\n嬉しいわ。",
-          "text": "Oh, thanks! Arigato!\nI'm so happy."
+          "text": "Oh, thank you! Arigato!\nI'm so happy."
         },
         {
           "offset": "0x2438",
@@ -899,7 +899,7 @@
         {
           "offset": "0x3c44",
           "original": "サンキュー、ありがとう。\nそれじゃ、この曲お願いね。{q}そうよ。\n当然でしょう。\n歌いに来たんだから。{q}サンクス。",
-          "text": "Thanks! Arigato!\nCould you put this on?{q}Of course!\nI came here\nto sing.{q}Thanks."
+          "text": "Thank you! Arigato!\nCould you put this on?{q}Of course!\nI came here\nto sing.{q}Thanks."
         },
         {
           "offset": "0x3e2c",
@@ -1289,7 +1289,7 @@
         {
           "offset": "0x5c08",
           "original": "サンキュー、ありがとう。\n頼りにしてるわよ。{q}えーっ、アンビリーバブル。\n私、水が苦手なのに。{q}ＯＫ、いいわよー。",
-          "text": "Thanks! Arigato!\nI'm counting on you.{q}Whaaat? Unbelievable.\nI'm no good with water.{q}OK, sounds good!"
+          "text": "Thank you! Arigato!\nI'm counting on you.{q}Whaaat? Unbelievable.\nI'm no good with water.{q}OK, sounds good!"
         },
         {
           "offset": "0x5c7c",
@@ -1389,7 +1389,7 @@
         {
           "offset": "0x63f4",
           "original": "サンキューありがとう。\n嬉しいわ。{q}そう。\nじゃあ、いいわ。{q}サンクス。\nありがとう。",
-          "text": "Thanks! Arigato!\nI'm so happy.{q}I see.\nThen never mind.{q}Thanks!\nArigato!"
+          "text": "Thank you! Arigato!\nI'm so happy.{q}I see.\nThen never mind.{q}Thanks!\nArigato!"
         },
         {
           "offset": "0x644c",
@@ -1404,7 +1404,7 @@
         {
           "offset": "0x64cc",
           "original": "サンキューありがとう。\nそう言ってくれると\n思ってたわ。{q}そう？\n別にいいじゃない。{q}アイムソータイアード。\nちょっと、疲れちゃったわね。",
-          "text": "Thanks! Arigato!\nI knew you'd\nsay that.{q}Oh?\nWhat's wrong with it?{q}I'm so tired.\nI'm kind of worn out."
+          "text": "Thank you! Arigato!\nI knew you'd\nsay that.{q}Oh?\nWhat's wrong with it?{q}I'm so tired.\nI'm kind of worn out."
         },
         {
           "offset": "0x6558",
@@ -1419,7 +1419,7 @@
         {
           "offset": "0x65c4",
           "original": "サンキュー、ありがとう。\nすごく嬉しいわ。{q}そう？\nわりといいじゃない。{q}それもいいわね。\nどっちがいいかな？",
-          "text": "Thanks! Arigato!\nI'm so happy.{q}No?\nI think it's nice.{q}That's nice too.\nWhich one's better?"
+          "text": "Thank you! Arigato!\nI'm so happy.{q}No?\nI think it's nice.{q}That's nice too.\nWhich one's better?"
         },
         {
           "offset": "0x6634",
@@ -1514,7 +1514,7 @@
         {
           "offset": "0x6de8",
           "original": "サンキュー、ありがとう。\n助かるわ。{q}アンビリーバブル。\nそんなプレッシャー\nかけないで。{q}それは、そうなんだけど。",
-          "text": "Thanks! Arigato!\nThat really helps.{q}Unbelievable.\nDon't pressure\nme like that.{q}Well, that's true."
+          "text": "Thank you! Arigato!\nThat really helps.{q}Unbelievable.\nDon't pressure\nme like that.{q}Well, that's true."
         },
         {
           "offset": "0x6fd4",
@@ -1714,7 +1714,7 @@
         {
           "offset": "0x7db4",
           "original": "サンキュー、ありがとう。\nそうしてくれる。{q}あまり、\n気が進まないわね。{q}大声で、緊張は\nほぐれるけどね。\nみんなが見てるわよ。",
-          "text": "Thanks! Arigato!\nLet's do that.{q}I'm not\nreally in the mood.{q}Shouting eases\nthe tension, but\neveryone's staring."
+          "text": "Thank you! Arigato!\nLet's do that.{q}I'm not\nreally in the mood.{q}Shouting eases\nthe tension, but\neveryone's staring."
         },
         {
           "offset": "0x7e34",
@@ -1739,7 +1739,7 @@
         {
           "offset": "0x7ef8",
           "original": "サンキュー、ありがとう。\nそうしてくれる。{q}あまり、\n気が進まないわね。{q}大声で、緊張は\nほぐれるけどね。\nみんなが見てるわよ。",
-          "text": "Thanks! Arigato!\nLet's do that.{q}I'm not\nreally in the mood.{q}Shouting eases\nthe tension, but\neveryone's staring."
+          "text": "Thank you! Arigato!\nLet's do that.{q}I'm not\nreally in the mood.{q}Shouting eases\nthe tension, but\neveryone's staring."
         },
         {
           "offset": "0x80f0",
@@ -1924,7 +1924,7 @@
         {
           "offset": "0x8a8c",
           "original": "サンキュー、ありがとう。\nそんなに怖いとも\n思えなかったけどね。{q}それは、おおげさね。\nそんな訳無いじゃない。{q}なかなか、\n神経が太いのね。",
-          "text": "Thanks! Arigato!\nI didn't think it\nwas that scary, though.{q}That's an exaggeration.\nNo way.{q}You've got\nnerves of steel."
+          "text": "Thank you! Arigato!\nI didn't think it\nwas that scary, though.{q}That's an exaggeration.\nNo way.{q}You've got\nnerves of steel."
         },
         {
           "offset": "0x8b18",
@@ -2044,7 +2044,7 @@
         {
           "offset": "0x91d4",
           "original": "サンキュー、ありがとう。\nそんなに怖いとも\n思えなかったけどね。{q}それは、おおげさね。\nそんな訳無いじゃない。{q}なかなか、\n神経が太いのね。",
-          "text": "Thanks! Arigato!\nI didn't think it\nwas that scary, though.{q}That's an exaggeration.\nNo way.{q}You've got\nnerves of steel."
+          "text": "Thank you! Arigato!\nI didn't think it\nwas that scary, though.{q}That's an exaggeration.\nNo way.{q}You've got\nnerves of steel."
         },
         {
           "offset": "0x9260",
@@ -2164,7 +2164,7 @@
         {
           "offset": "0x98d0",
           "original": "サンキュー、ありがとう。\nそんなに怖いとも\n思えなかったけどね。{q}それは、おおげさね。\nそんな訳無いじゃない。{q}なかなか、\n神経が太いのね。",
-          "text": "Thanks! Arigato!\nI didn't think it\nwas that scary, though.{q}That's an exaggeration.\nNo way.{q}You've got\nnerves of steel."
+          "text": "Thank you! Arigato!\nI didn't think it\nwas that scary, though.{q}That's an exaggeration.\nNo way.{q}You've got\nnerves of steel."
         },
         {
           "offset": "0xa638",

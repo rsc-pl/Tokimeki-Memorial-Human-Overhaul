@@ -26,6 +26,9 @@ type action struct{ title, subtitle, cmd string }
 
 var mainActions = []action{
 	{"Build English patch", "Validate, copy tracks and apply edits", "build"},
+	{"Build Switch LayeredFS", "Build Switch Atmosphere romfs overlay (v1.1.0)", "switch-build"},
+	{"Export Switch UI PNGs", "Export editable Switch logos, menu & HUD PNGs", "switch-export-graphics"},
+	{"Validate Switch corpus", "Check translation/switch templates and delta", "switch-validate"},
 	{"Export README (MD/BBCode)", "Write raw-link Markdown and forum BBCode copies", "export-readme"},
 	{"Export title logo PNG", "Export graphics/title_logo.png and PS1 guides", "export-graphics"},
 	{"Preview title logo (PS1)", "Convert edited PNG to PS1 palette and preview", "preview-graphics"},

@@ -1,0 +1,1052 @@
+{
+  "schema_version": 1,
+  "description": "Editable English text and layout mapping for Nintendo Switch minigame instruction splashes, RPG Battle commands, Memorial Spot magazine headers, and the startup warning screen. Rendered onto graphics/switch/minigame/*_base.png (or transparent RGBA canvases) at build time by `tokimemo switch-build`.",
+  "font": {
+    "regular": "FiraSans-Medium.ttf",
+    "bold": "FiraSans-Bold.ttf"
+  },
+  "pages": [
+    {
+      "id": "scavenger_race",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/0215934bb09827341ac8d6e2633904caecf542dfe039c00662ccc62a75362816.assetbundle",
+      "tex_name": "tk_scr00.srn",
+      "base_png": "graphics/switch/minigame/scavenger_race_base.png",
+      "boxes": [
+        {
+          "id": "title",
+          "original": "借り物競走説明",
+          "text": "Scavenger Race",
+          "x": 58,
+          "y": 38,
+          "w": 204,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#2A2A2A",
+          "outline_width": 1.5,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "body",
+          "original": "封筒に書かれている女の子を方向ボタンの上下左右で探して、ゴールまで連れていってね。連れていく女の子は、Aボタンで選べるのよ。走る時は、Aボタン連打よ。",
+          "text": "Use the {#D82828}D-pad{/} to find the {#D82828}girl{/} named in the envelope and bring her to the finish!\n\nPress {#D82828}A Button{/} to pick the {#D82828}girl{/}, then mash {#D82828}A Button{/} to sprint!",
+          "x": 58,
+          "y": 72,
+          "w": 204,
+          "h": 116,
+          "font_size": 12.5,
+          "bold": false,
+          "color": "#262626",
+          "align": "left",
+          "valign": "top",
+          "line_height": 16
+        }
+      ]
+    },
+    {
+      "id": "ball_rolling",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/7d8e4e0db1a4eb251aea31a2fed56b53b7c41efbab75e0e8cbe247e9c140d8a6.assetbundle",
+      "tex_name": "tt_scr00",
+      "base_png": "graphics/switch/minigame/ball_rolling_base.png",
+      "boxes": [
+        {
+          "id": "title",
+          "original": "玉転がし説明",
+          "text": "Giant Ball Rolling",
+          "x": 58,
+          "y": 38,
+          "w": 204,
+          "h": 24,
+          "font_size": 16.5,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#2A2A2A",
+          "outline_width": 1.5,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "body",
+          "original": "最初にパートナーの女の子を選んでね。ゲーム中は、方向ボタンで前後左右に動いて、Aボタンでボールを押すのよ。左右バランスよく押してね。",
+          "text": "First, pick a {#D82828}girl{/} as your partner.\n\nMove with the {#D82828}D-pad{/} and press\n{#D82828}A Button{/} to push the ball. Push evenly from {#D82828}left and right{/}!",
+          "x": 58,
+          "y": 72,
+          "w": 204,
+          "h": 116,
+          "font_size": 12.5,
+          "bold": false,
+          "color": "#262626",
+          "align": "left",
+          "valign": "top",
+          "line_height": 16
+        }
+      ]
+    },
+    {
+      "id": "three_legged_casual",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/f4460ece7933d030dbe0db3a6ae6b2bc88391eda6c8260f1992b555e4555f42e.assetbundle",
+      "tex_name": "tn_scr01",
+      "base_png": "graphics/switch/minigame/three_legged_casual_base.png",
+      "boxes": [
+        {
+          "id": "title",
+          "original": "二人三脚説明",
+          "text": "Three-Legged Race",
+          "x": 58,
+          "y": 30,
+          "w": 204,
+          "h": 22,
+          "font_size": 16,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#2A2A2A",
+          "outline_width": 1.5,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "body",
+          "original": "私の声に合わせてタイミング良くLRボタンを押してね。ボタンを間違えると転んでしまうから、気を付けて。最初は左(L)ボタンからよ。準備はいい？",
+          "text": "Press the {#D82828}L and R Buttons{/} in rhythm with {#D82828}my voice{/}! Hit the wrong button and we'll trip, so be careful.\n\n{#D82828}Start with Left (L){/}. Ready?",
+          "x": 58,
+          "y": 60,
+          "w": 204,
+          "h": 112,
+          "font_size": 12,
+          "bold": false,
+          "color": "#262626",
+          "align": "left",
+          "valign": "top",
+          "line_height": 15.5
+        }
+      ]
+    },
+    {
+      "id": "three_legged_polite",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/f4460ece7933d030dbe0db3a6ae6b2bc88391eda6c8260f1992b555e4555f42e.assetbundle",
+      "tex_name": "tn_scr02",
+      "base_png": "graphics/switch/minigame/three_legged_polite_base.png",
+      "boxes": [
+        {
+          "id": "title",
+          "original": "二人三脚説明",
+          "text": "Three-Legged Race",
+          "x": 58,
+          "y": 30,
+          "w": 204,
+          "h": 22,
+          "font_size": 16,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#2A2A2A",
+          "outline_width": 1.5,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "body",
+          "original": "私の声に合わせてタイミング良くLRボタンを押して下さい。ボタンを間違えると転んでしまいますよ。最初は左(L)ボタンからです。準備はいいですか？",
+          "text": "Please press the {#D82828}L and R Buttons{/} in time with {#D82828}my voice{/}. If you miss a step, we will fall!\n\n{#D82828}Start with Left (L){/}. Are you ready?",
+          "x": 58,
+          "y": 60,
+          "w": 204,
+          "h": 112,
+          "font_size": 12,
+          "bold": false,
+          "color": "#262626",
+          "align": "left",
+          "valign": "top",
+          "line_height": 15.5
+        }
+      ]
+    },
+    {
+      "id": "spoon_relay",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/9b08c55c031cb2e0e68c9fce7c031c9837a76bdb9bdf2b8387d05771a950f2d3.assetbundle",
+      "tex_name": "SpoonRelayInstruction",
+      "base_png": "graphics/switch/minigame/spoon_relay_base.png",
+      "boxes": [
+        {
+          "id": "title",
+          "original": "スプーンリレー説明",
+          "text": "Spoon Relay",
+          "x": 58,
+          "y": 38,
+          "w": 204,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#2A2A2A",
+          "outline_width": 1.5,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "body",
+          "original": "ボールが左に動いてる時はLボタン、右に動いてる時はRボタンで、落ちないようにバランスをとってね。Aボタン連打で、走れるのよ。",
+          "text": "Press {#D82828}L Button{/} when the ball rolls {#D82828}left{/}, and {#D82828}R Button{/} when it rolls {#D82828}right{/} to keep it balanced!\n\nMash {#D82828}A Button{/} to run!",
+          "x": 58,
+          "y": 72,
+          "w": 204,
+          "h": 116,
+          "font_size": 12.5,
+          "bold": false,
+          "color": "#262626",
+          "align": "left",
+          "valign": "top",
+          "line_height": 16
+        }
+      ]
+    },
+    {
+      "id": "shooting_gallery",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/0f13f70f43f0dc137203969d507ec7e2663a18a60ade982e8d8e591a17472894.assetbundle",
+      "tex_name": "ShootingGalleryInstruction",
+      "base_png": "graphics/switch/minigame/shooting_gallery_base.png",
+      "boxes": [
+        {
+          "id": "title",
+          "original": "射的説明",
+          "text": "Shooting Gallery",
+          "x": 40,
+          "y": 24,
+          "w": 240,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#E83858",
+          "outline_color": "#1A1A1A",
+          "outline_width": 1.2,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "body",
+          "original": "方向ボタンの上下左右で狙いをつけます。Aボタンを押すことで、弾を放ちます。弾は、全部で5発あります。弾がなくなったらゲーム終了です。",
+          "text": "Aim using the D-pad.\n\n{#D82828}Press A Button{/} to fire a cork.\n\nYou have {#1050E0}5 shots{/} in total.\nThe game ends when you run out.",
+          "x": 38,
+          "y": 64,
+          "w": 244,
+          "h": 134,
+          "font_size": 13.5,
+          "bold": true,
+          "color": "#1E1E1E",
+          "align": "center",
+          "valign": "middle",
+          "line_height": 18
+        }
+      ]
+    },
+    {
+      "id": "shooting_gallery_finish",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/0f13f70f43f0dc137203969d507ec7e2663a18a60ade982e8d8e591a17472894.assetbundle",
+      "tex_name": "shot_p00.opd.035.SYATEKI_23",
+      "width": 144,
+      "height": 80,
+      "boxes": [
+        {
+          "id": "banner",
+          "original": "終了",
+          "text": "FINISH!",
+          "x": 4,
+          "y": 14,
+          "w": 136,
+          "h": 52,
+          "font_size": 36,
+          "bold": true,
+          "color": "#DCE2F8",
+          "outline_color": "#384088",
+          "outline_width": 3.0,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "goldfish_scooping",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/a5f708014de54030767e577251f19f21a935bb2a4e0ce3f8062fe05788b11fc2.assetbundle",
+      "tex_name": "GoldfishScoopingInstruction",
+      "base_png": "graphics/switch/minigame/goldfish_scooping_base.png",
+      "boxes": [
+        {
+          "id": "title",
+          "original": "金魚すくい説明",
+          "text": "Goldfish Scooping",
+          "x": 40,
+          "y": 24,
+          "w": 240,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#F06030",
+          "outline_color": "#1A1A1A",
+          "outline_width": 1.2,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "body",
+          "original": "方向ボタンの上下左右でアミが移動します。Aボタンを押すことで、アミは水の中に入ります。Aボタンを離すと水の中からすくい上げます。",
+          "text": "Use the D-pad to {#D82828}move{/} the net.\n\n{#D82828}Hold A Button{/} to {#1050E0}dip the net{/}\ninto the water.\n\n{#D82828}Release A Button{/} to {#1050E0}scoop it up{/}!",
+          "x": 36,
+          "y": 64,
+          "w": 248,
+          "h": 134,
+          "font_size": 13,
+          "bold": true,
+          "color": "#1E1E1E",
+          "align": "center",
+          "valign": "middle",
+          "line_height": 17
+        }
+      ]
+    },
+    {
+      "id": "goldfish_results",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/a5f708014de54030767e577251f19f21a935bb2a4e0ce3f8062fe05788b11fc2.assetbundle",
+      "tex_name": "obj_king.opd.045.ATOSETU",
+      "base_png": "graphics/switch/minigame/goldfish_results_base.png",
+      "boxes": [
+        {
+          "id": "title",
+          "original": "本日の結果",
+          "text": "Today's Results",
+          "x": 16,
+          "y": 14,
+          "w": 144,
+          "h": 22,
+          "font_size": 15,
+          "bold": true,
+          "color": "#E82850",
+          "outline_color": "#4A0A1A",
+          "outline_width": 1.0,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "unit_fish",
+          "original": "匹",
+          "text": "fish",
+          "x": 106,
+          "y": 46,
+          "w": 46,
+          "h": 20,
+          "font_size": 13,
+          "bold": true,
+          "color": "#E82850",
+          "outline_color": "#4A0A1A",
+          "outline_width": 0.75,
+          "align": "left",
+          "valign": "middle"
+        },
+        {
+          "id": "unit_turtle",
+          "original": "匹",
+          "text": "caught",
+          "x": 106,
+          "y": 78,
+          "w": 50,
+          "h": 20,
+          "font_size": 12.5,
+          "bold": true,
+          "color": "#E82850",
+          "outline_color": "#4A0A1A",
+          "outline_width": 0.75,
+          "align": "left",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "force_gear_intro",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/2e5f93aac87e93dce57ea8c12dc87b4ce9557c0673e146f496c7c8fa93561c3f.assetbundle",
+      "tex_name": "moji_poo.opd.001.setumei_00",
+      "width": 320,
+      "height": 184,
+      "boxes": [
+        {
+          "id": "body",
+          "original": "このゲームについてを説明するね。\nゲームの目的は、衛星から発進し\n規定時間内に、敵艦に襲われている\n惑星を救出し、敵母艦を撃破することよ。\n遅れないでついてきてね。",
+          "text": "Let me explain how this game works!\n\nLaunch from the satellite and rescue the planet under attack within the time limit, then destroy the enemy mothership!\n\nDon't fall behind!",
+          "x": 16,
+          "y": 14,
+          "w": 288,
+          "h": 156,
+          "font_size": 14,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#C82080",
+          "outline_width": 1.3,
+          "align": "left",
+          "valign": "middle",
+          "line_height": 20
+        }
+      ]
+    },
+    {
+      "id": "force_gear_controls",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/2e5f93aac87e93dce57ea8c12dc87b4ce9557c0673e146f496c7c8fa93561c3f.assetbundle",
+      "tex_name": "moji_poo.opd.002.setumei_01",
+      "width": 320,
+      "height": 224,
+      "boxes": [
+        {
+          "id": "title",
+          "original": "自機の操作方法",
+          "text": "Ship Controls",
+          "x": 20,
+          "y": 10,
+          "w": 280,
+          "h": 22,
+          "font_size": 16,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#C82080",
+          "outline_width": 1.3,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "keys_left",
+          "original": "方向ボタンの左右\n方向ボタンの上下\nL / ZL\nR / ZR\nA\nB",
+          "text": "D-pad Left / Right\nD-pad Up / Down\nL / ZL\nR / ZR\nA Button\nB Button",
+          "x": 18,
+          "y": 42,
+          "w": 134,
+          "h": 138,
+          "font_size": 13,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#C82080",
+          "outline_width": 1.2,
+          "align": "center",
+          "valign": "top",
+          "line_height": 22
+        },
+        {
+          "id": "keys_right",
+          "original": "自機の左右移動\n機首の上げ下げ\n右ローリング\n左ローリング\nショット\nボム",
+          "text": "Move Left / Right\nPitch Up / Down\nBarrel Roll Right\nBarrel Roll Left\nFire Shot\nLaunch Bomb",
+          "x": 164,
+          "y": 42,
+          "w": 140,
+          "h": 138,
+          "font_size": 13,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#C82080",
+          "outline_width": 1.2,
+          "align": "left",
+          "valign": "top",
+          "line_height": 22
+        },
+        {
+          "id": "footer",
+          "original": "それでは、れっつご〜",
+          "text": "All right, let's go!",
+          "x": 20,
+          "y": 192,
+          "w": 280,
+          "h": 22,
+          "font_size": 14,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#C82080",
+          "outline_width": 1.3,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "battle_command",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/minigame/battle/4f538d8c86b4ef2dd6420c5cb6e977af2bee68423b5e6b2b2e838e3fce523b18.assetbundle",
+      "tex_name": "font_command",
+      "base_png": "graphics/switch/minigame/battle_command_base.png",
+      "boxes": [
+        {
+          "id": "attack_off",
+          "original": "攻撃",
+          "text": "Attack",
+          "x": 1,
+          "y": 1,
+          "w": 38,
+          "h": 14,
+          "font_size": 10.5,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#102818",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "defend_off",
+          "original": "防御",
+          "text": "Defend",
+          "x": 1,
+          "y": 17,
+          "w": 38,
+          "h": 14,
+          "font_size": 10,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#102818",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "special_off",
+          "original": "奥義",
+          "text": "Special",
+          "x": 1,
+          "y": 33,
+          "w": 38,
+          "h": 14,
+          "font_size": 10,
+          "bold": true,
+          "color": "#D8F0D8",
+          "outline_color": "#0A2810",
+          "outline_width": 1.0,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "attack_on",
+          "original": "攻撃",
+          "text": "Attack",
+          "x": 41,
+          "y": 1,
+          "w": 38,
+          "h": 14,
+          "font_size": 10.5,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#600000",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "defend_on",
+          "original": "防御",
+          "text": "Defend",
+          "x": 41,
+          "y": 17,
+          "w": 38,
+          "h": 14,
+          "font_size": 10,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#600000",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "special_on",
+          "original": "奥義",
+          "text": "Special",
+          "x": 41,
+          "y": 33,
+          "w": 38,
+          "h": 14,
+          "font_size": 10,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#600000",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "startup_warning",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/9219364ea48a295f75c6d898e9c012def0e428f03a7d8e6177b970a32b77dd01.assetbundle",
+      "tex_name": "warning",
+      "base_png": "graphics/switch/minigame/startup_warning_base.png",
+      "boxes": [
+        {
+          "id": "title",
+          "original": "違法な配信やダウンロードはやめましょう",
+          "text": "Please Do Not Distribute or Download Illegally",
+          "x": 200,
+          "y": 292,
+          "w": 1520,
+          "h": 76,
+          "font_size": 56,
+          "bold": true,
+          "color": "#E60000",
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "body",
+          "original": "ゲームソフトを権利者の許諾なく、インターネットを通じて配信、配布する行為、また、違法なインターネット配信と知りながらダウンロードする行為は法律で固く禁じられております。\nみなさまのご理解とご協力をお願いいたします。",
+          "text": "Uploading or distributing game software over the internet without the rights holder's permission, or knowingly downloading illegally distributed software, is {#E60000}strictly prohibited by law{/}.\n\nThank you for your understanding and cooperation.",
+          "x": 240,
+          "y": 438,
+          "w": 1440,
+          "h": 340,
+          "font_size": 42,
+          "bold": false,
+          "color": "#1E1E1E",
+          "align": "center",
+          "valign": "top",
+          "line_height": 64
+        },
+        {
+          "id": "fan_patch_credit",
+          "original": "非公式ファン翻訳クレジット",
+          "text": "Unofficial English Retranslation — Free Fan Patch\n{#0055AA}https://unburger.dev{/}",
+          "x": 240,
+          "y": 830,
+          "w": 1440,
+          "h": 140,
+          "font_size": 38,
+          "bold": true,
+          "color": "#384252",
+          "align": "center",
+          "valign": "middle",
+          "line_height": 54
+        }
+      ]
+    },
+    {
+      "id": "magazine_stadium",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.120.JYOU_03",
+      "base_png": "graphics/switch/minigame/magazine_stadium_base.png",
+      "boxes": [
+        {
+          "id": "sep_1",
+          "original": "月",
+          "text": ":",
+          "x": 96,
+          "y": 9,
+          "w": 14,
+          "h": 14,
+          "font_size": 11,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#182830",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "sep_2",
+          "original": "月",
+          "text": ":",
+          "x": 96,
+          "y": 24,
+          "w": 14,
+          "h": 14,
+          "font_size": 11,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#182830",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        },
+        {
+          "id": "sep_3",
+          "original": "月",
+          "text": ":",
+          "x": 96,
+          "y": 40,
+          "w": 14,
+          "h": 14,
+          "font_size": 11,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#182830",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_sou",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.121.JYOU_SOU",
+      "width": 32,
+      "height": 16,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "創刊",
+          "text": "Debut",
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "font_size": 10.5,
+          "bold": true,
+          "color": "#FF2068",
+          "outline_color": "#4A0020",
+          "outline_width": 0.8,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_spr",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.122.JYOU_SPR",
+      "width": 56,
+      "height": 16,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "3·4·5月号",
+          "text": "Mar-May",
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 16,
+          "font_size": 12,
+          "bold": true,
+          "color": "#10D060",
+          "outline_color": "#063818",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_sum",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.123.JYOU_SUM",
+      "width": 56,
+      "height": 16,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "6·7·8月号",
+          "text": "Jun-Aug",
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 16,
+          "font_size": 12,
+          "bold": true,
+          "color": "#18A8FF",
+          "outline_color": "#082850",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_aut",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.124.JYOU_AUT",
+      "width": 56,
+      "height": 16,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "9·10·11月号",
+          "text": "Sep-Nov",
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 16,
+          "font_size": 12,
+          "bold": true,
+          "color": "#FF9818",
+          "outline_color": "#4A2000",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_win",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.125.JYOU_WIN",
+      "width": 56,
+      "height": 16,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "12·1·2月号",
+          "text": "Dec-Feb",
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 16,
+          "font_size": 12,
+          "bold": true,
+          "color": "#C088FF",
+          "outline_color": "#301848",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_tyu",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.126.JYOU_TYU",
+      "width": 136,
+      "height": 24,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "中央公園紹介",
+          "text": "Kirameki Park!",
+          "x": 2,
+          "y": 0,
+          "w": 132,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#20E070",
+          "outline_color": "#084820",
+          "outline_width": 1.1,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_bij",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.127.JYOU_BIJ",
+      "width": 120,
+      "height": 24,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "美術館完成",
+          "text": "Art Museum!",
+          "x": 2,
+          "y": 0,
+          "w": 116,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#FF3878",
+          "outline_color": "#4A0820",
+          "outline_width": 1.1,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_sui",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.128.JYOU_SUI",
+      "width": 112,
+      "height": 24,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "水族館特集",
+          "text": "Aquarium!",
+          "x": 2,
+          "y": 0,
+          "w": 108,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#60B8FF",
+          "outline_color": "#0A2858",
+          "outline_width": 1.1,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_sta",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.129.JYOU_STA",
+      "width": 144,
+      "height": 24,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "スタジアム完成",
+          "text": "Stadium Open!",
+          "x": 2,
+          "y": 0,
+          "w": 140,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#FFA020",
+          "outline_color": "#582000",
+          "outline_width": 1.1,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_syo",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.130.JYOU_SYO",
+      "width": 112,
+      "height": 24,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "植物園特集",
+          "text": "The Gardens!",
+          "x": 2,
+          "y": 0,
+          "w": 108,
+          "h": 24,
+          "font_size": 16.5,
+          "bold": true,
+          "color": "#FF68C8",
+          "outline_color": "#580838",
+          "outline_width": 1.1,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_bow",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.131.JYOU_BOW",
+      "width": 144,
+      "height": 24,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "ボーリング特集",
+          "text": "Bowling Alley!",
+          "x": 2,
+          "y": 0,
+          "w": 140,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#FFD020",
+          "outline_color": "#583800",
+          "outline_width": 1.1,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_kar",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.132.JYOU_KAR",
+      "width": 152,
+      "height": 24,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "カラオケBOX完成",
+          "text": "Karaoke Box!",
+          "x": 2,
+          "y": 0,
+          "w": 148,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#FF5078",
+          "outline_color": "#500820",
+          "outline_width": 1.1,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_pla",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.133.JYOU_PLA",
+      "width": 152,
+      "height": 24,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "プラネタリウム特集",
+          "text": "Planetarium!",
+          "x": 2,
+          "y": 0,
+          "w": 148,
+          "h": 24,
+          "font_size": 17,
+          "bold": true,
+          "color": "#9098FF",
+          "outline_color": "#181858",
+          "outline_width": 1.1,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_pro",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.144.JYOU_PRO",
+      "width": 32,
+      "height": 16,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "プロレス",
+          "text": "Wrstl",
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "font_size": 10.5,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#183040",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    },
+    {
+      "id": "mag_bas",
+      "bundle_rel": "Data/StreamingAssets/ab/sw/ui/59ff0eac106c8367a39efaaf9c20b1b1018c1ed4295520ef8c2f848f85074694.assetbundle",
+      "tex_name": "o_main.opd.145.JYOU_BAS",
+      "width": 32,
+      "height": 16,
+      "boxes": [
+        {
+          "id": "label",
+          "original": "野球",
+          "text": "Bsbl",
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 16,
+          "font_size": 11,
+          "bold": true,
+          "color": "#FFFFFF",
+          "outline_color": "#183040",
+          "outline_width": 0.9,
+          "align": "center",
+          "valign": "middle"
+        }
+      ]
+    }
+  ]
+}

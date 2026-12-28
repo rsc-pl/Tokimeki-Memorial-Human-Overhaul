@@ -1,0 +1,775 @@
+{
+  "_about": "Dictionary + repeatable Switch templates (>=3x). Each template expands deterministically via exact dictionary substitution.",
+  "dictionary": {
+    "girls": {
+      "伊集院": "Ijuin",
+      "優美ちゃん": "Yumi-chan",
+      "古式": "Koshiki",
+      "古式さん": "Koshiki-san",
+      "好雄": "Yoshio",
+      "如月": "Kisaragi",
+      "如月さん": "Kisaragi-san",
+      "朝日奈": "Asahina",
+      "朝日奈さん": "Asahina-san",
+      "清川": "Kiyokawa",
+      "清川さん": "Kiyokawa-san",
+      "片桐": "Katagiri",
+      "片桐さん": "Katagiri-san",
+      "紐緒": "Himoo",
+      "紐緒さん": "Himoo-san",
+      "美樹原": "Mikihara",
+      "美樹原さん": "Mikihara-san",
+      "藤崎": "Fujisaki",
+      "虹野": "Nijino",
+      "虹野さん": "Nijino-san",
+      "詩織": "Shiori",
+      "鏡": "Kagami",
+      "鏡さん": "Kagami-san",
+      "館林さん": "Tatebayashi-san"
+    },
+    "places": {
+      "きらめき中央公園": {
+        "name": "Kirameki Park",
+        "at": "at Kirameki Park",
+        "front": "in front of Kirameki Park"
+      },
+      "カラオケ屋": {
+        "name": "Karaoke",
+        "at": "at karaoke",
+        "front": "in front of the karaoke place"
+      },
+      "ゲームセンター": {
+        "name": "Arcade",
+        "at": "at the arcade",
+        "front": "in front of the arcade"
+      },
+      "コンサート会場": {
+        "name": "Concert Hall",
+        "at": "at the concert hall",
+        "front": "in front of the concert hall"
+      },
+      "ショッピング街": {
+        "name": "Shopping Mall",
+        "at": "at the shopping mall",
+        "front": "in front of the shopping mall"
+      },
+      "スキー場": {
+        "name": "Ski Resort",
+        "at": "at the ski resort",
+        "front": "in front of the ski resort"
+      },
+      "スケート場": {
+        "name": "Skating Rink",
+        "at": "at the skating rink",
+        "front": "in front of the skating rink"
+      },
+      "スタジアム": {
+        "name": "Sports Stadium",
+        "at": "at the stadium",
+        "front": "in front of the stadium"
+      },
+      "プラネタリウム": {
+        "name": "Planetarium",
+        "at": "at the planetarium",
+        "front": "in front of the planetarium"
+      },
+      "プール": {
+        "name": "Pool",
+        "at": "at the pool",
+        "front": "in front of the pool"
+      },
+      "ボーリング場": {
+        "name": "Bowling Alley",
+        "at": "at the bowling alley",
+        "front": "in front of the bowling alley"
+      },
+      "動物園": {
+        "name": "City Zoo",
+        "at": "at the zoo",
+        "front": "in front of the zoo"
+      },
+      "図書館": {
+        "name": "City Library",
+        "at": "at the library",
+        "front": "in front of the library"
+      },
+      "映画館": {
+        "name": "Movie Theater",
+        "at": "at the movie theater",
+        "front": "in front of the movie theater"
+      },
+      "植物園": {
+        "name": "Botanical Garden",
+        "at": "at the botanical garden",
+        "front": "in front of the botanical garden"
+      },
+      "水族館": {
+        "name": "Aquarium",
+        "at": "at the aquarium",
+        "front": "in front of the aquarium"
+      },
+      "海": {
+        "name": "Beach",
+        "at": "at the beach",
+        "front": "at the beach"
+      },
+      "神社": {
+        "name": "Shrine",
+        "at": "at the shrine",
+        "front": "in front of the shrine"
+      },
+      "美術館": {
+        "name": "Art Museum",
+        "at": "at the art museum",
+        "front": "in front of the art museum"
+      },
+      "近所の公園": {
+        "name": "Local Park",
+        "at": "at the local park",
+        "front": "in front of the local park"
+      },
+      "遊園地": {
+        "name": "Amusement Park",
+        "at": "at the amusement park",
+        "front": "in front of the amusement park"
+      }
+    },
+    "clubs": {
+      "サッカー部": {
+        "name": "Soccer Club",
+        "with_the": "the Soccer Club"
+      },
+      "テニス部": {
+        "name": "Tennis Club",
+        "with_the": "the Tennis Club"
+      },
+      "バスケ部": {
+        "name": "Basketball Club",
+        "with_the": "the Basketball Club"
+      },
+      "吹奏楽部": {
+        "name": "Band",
+        "with_the": "the Band"
+      },
+      "文芸部": {
+        "name": "Literature Club",
+        "with_the": "the Literature Club"
+      },
+      "水泳部": {
+        "name": "Swimming Club",
+        "with_the": "the Swimming Club"
+      },
+      "演劇部": {
+        "name": "Drama Club",
+        "with_the": "the Drama Club"
+      },
+      "科学部": {
+        "name": "Science Club",
+        "with_the": "the Science Club"
+      },
+      "美術部": {
+        "name": "Art Club",
+        "with_the": "the Art Club"
+      },
+      "野球部": {
+        "name": "Baseball Club",
+        "with_the": "the Baseball Club"
+      },
+      "電脳部": {
+        "name": "Computer Club",
+        "with_the": "the Computer Club"
+      }
+    },
+    "gifts": {
+      "お料理の鉄人ビデオ全４巻": {
+        "ps1_hint": "Iron Chef videos",
+        "item_with_article": "the 4-volume Iron Chef video set"
+      },
+      "かんざし": {
+        "ps1_hint": "Kanzashi pin",
+        "item_with_article": "a kanzashi hair pin"
+      },
+      "くさった卵": {
+        "ps1_hint": "Rotten egg",
+        "item_with_article": "a rotten egg"
+      },
+      "こん棒": {
+        "ps1_hint": "Caveman club",
+        "item_with_article": "a caveman club"
+      },
+      "すごく妖しげな本": {
+        "ps1_hint": "Super shady book",
+        "item_with_article": "a super shady book"
+      },
+      "なまこ": {
+        "ps1_hint": "Sea cucumber",
+        "item_with_article": "a sea cucumber"
+      },
+      "はにわ": {
+        "ps1_hint": "Haniwa figurine",
+        "item_with_article": "a haniwa figurine"
+      },
+      "イヤリング": {
+        "ps1_hint": "Earrings",
+        "item_with_article": "a pair of earrings"
+      },
+      "ウサギの手ぶくろ": {
+        "ps1_hint": "Bunny gloves",
+        "item_with_article": "a pair of bunny gloves"
+      },
+      "オルゴール": {
+        "ps1_hint": "Little music box",
+        "item_with_article": "a music box"
+      },
+      "カスタネット": {
+        "ps1_hint": "Castanet set",
+        "item_with_article": "a pair of castanets"
+      },
+      "ガーギー画集輸入版": {
+        "ps1_hint": "Imported artbook",
+        "item_with_article": "an imported Gargy art book"
+      },
+      "クラシックのＣＤ": {
+        "ps1_hint": "Classical CD",
+        "item_with_article": "a classical CD"
+      },
+      "ゲーテの詩集": {
+        "ps1_hint": "Goethe's poems",
+        "item_with_article": "a volume of Goethe's poems"
+      },
+      "ゲーム雑誌": {
+        "ps1_hint": "Game magazines",
+        "item_with_article": "a game magazine"
+      },
+      "コンパクト": {
+        "ps1_hint": "Makeup compact",
+        "item_with_article": "a makeup compact"
+      },
+      "サンダル": {
+        "ps1_hint": "Summer sandals",
+        "item_with_article": "a pair of sandals"
+      },
+      "シェークスピア全集": {
+        "ps1_hint": "All of Shakespeare",
+        "item_with_article": "the complete works of Shakespeare"
+      },
+      "スカート": {
+        "ps1_hint": "Cute skirt",
+        "item_with_article": "a skirt"
+      },
+      "スッポンの生き血": {
+        "ps1_hint": "Softshell turtle blood",
+        "item_with_article": "some softshell turtle blood"
+      },
+      "ステンレス調理セット": {
+        "ps1_hint": "Steel cookware set",
+        "item_with_article": "a stainless steel cookware set"
+      },
+      "ストッキング": {
+        "ps1_hint": "Silk stockings",
+        "item_with_article": "a pair of stockings"
+      },
+      "スノーボード": {
+        "ps1_hint": "Cool snowboard",
+        "item_with_article": "a snowboard"
+      },
+      "スポーツシューズ": {
+        "ps1_hint": "Sneakers",
+        "item_with_article": "a pair of sneakers"
+      },
+      "チチビンタリカ変身セット": {
+        "ps1_hint": "Chichibinta Rika costume set",
+        "item_with_article": "a Chichibinta Rika costume set"
+      },
+      "チャイナドレス": {
+        "ps1_hint": "Chinese dress",
+        "item_with_article": "a Chinese dress"
+      },
+      "ツインビーのぬいぐるみ": {
+        "ps1_hint": "TwinBee plush doll",
+        "item_with_article": "a TwinBee plush doll"
+      },
+      "ドラムカン": {
+        "ps1_hint": "Oil drum",
+        "item_with_article": "an oil drum"
+      },
+      "ネックレス": {
+        "ps1_hint": "Necklace",
+        "item_with_article": "a necklace"
+      },
+      "ハンカチ": {
+        "ps1_hint": "Handkerchief",
+        "item_with_article": "a handkerchief"
+      },
+      "ハンドクリーム": {
+        "ps1_hint": "Hand cream",
+        "item_with_article": "some hand cream"
+      },
+      "ビー玉": {
+        "ps1_hint": "Bag of marbles",
+        "item_with_article": "a bag of marbles"
+      },
+      "ピアス": {
+        "ps1_hint": "Pierced earrings",
+        "item_with_article": "a pair of pierced earrings"
+      },
+      "プラチナのクロス": {
+        "ps1_hint": "Platinum cross",
+        "item_with_article": "a platinum cross"
+      },
+      "ヘアーバンド": {
+        "ps1_hint": "Hairband",
+        "item_with_article": "a hairband"
+      },
+      "ベレー帽": {
+        "ps1_hint": "Artist's beret",
+        "item_with_article": "a beret"
+      },
+      "ホラー小説": {
+        "ps1_hint": "Horror Bk",
+        "item_with_article": "a horror novel"
+      },
+      "ポシェット": {
+        "ps1_hint": "Pochette",
+        "item_with_article": "a pochette"
+      },
+      "ポップスのＣＤ": {
+        "ps1_hint": "Pop music CD",
+        "item_with_article": "a pop music CD"
+      },
+      "ムチ": {
+        "ps1_hint": "Whip",
+        "item_with_article": "a whip"
+      },
+      "ムンクの叫びの人形": {
+        "ps1_hint": "Munch's Scream figurine",
+        "item_with_article": "a Munch's Scream figurine"
+      },
+      "メリケンサック": {
+        "ps1_hint": "Brass knuckles",
+        "item_with_article": "a pair of brass knuckles"
+      },
+      "ヨーグルトきのこ": {
+        "ps1_hint": "Yogurt mushrooms",
+        "item_with_article": "some yogurt mushrooms"
+      },
+      "リストバンド": {
+        "ps1_hint": "Wristbands",
+        "item_with_article": "a pair of wristbands"
+      },
+      "リップ": {
+        "ps1_hint": "Lipstick",
+        "item_with_article": "some lipstick"
+      },
+      "リボン": {
+        "ps1_hint": "Ribbon",
+        "item_with_article": "a ribbon"
+      },
+      "ロックのＣＤ": {
+        "ps1_hint": "Rock band CD",
+        "item_with_article": "a rock CD"
+      },
+      "ワンピース": {
+        "ps1_hint": "Summer dress",
+        "item_with_article": "a dress"
+      },
+      "人体解剖モデル": {
+        "ps1_hint": "Anatomical model",
+        "item_with_article": "an anatomical model"
+      },
+      "全自動ハボキ": {
+        "ps1_hint": "Fully auto broom",
+        "item_with_article": "a fully automatic broom"
+      },
+      "冷凍ガニ": {
+        "ps1_hint": "Frozen crabs",
+        "item_with_article": "some frozen crab"
+      },
+      "剣山": {
+        "ps1_hint": "Kenzan flower holder",
+        "item_with_article": "a kenzan flower holder"
+      },
+      "力士のぬいぐるみ": {
+        "ps1_hint": "Sumo wrestler doll",
+        "item_with_article": "a sumo wrestler plush"
+      },
+      "受験参考書": {
+        "ps1_hint": "Exam study guide",
+        "item_with_article": "an exam study guide"
+      },
+      "台所掃除セット": {
+        "ps1_hint": "Kitchen cleaners",
+        "item_with_article": "a kitchen cleaning set"
+      },
+      "子猫のぬいぐるみ": {
+        "ps1_hint": "Plush kitten",
+        "item_with_article": "a plush kitten"
+      },
+      "孫の手": {
+        "ps1_hint": "Back scratcher",
+        "item_with_article": "a back scratcher"
+      },
+      "恋愛小説": {
+        "ps1_hint": "Romance book",
+        "item_with_article": "a romance novel"
+      },
+      "拒人の星全集": {
+        "ps1_hint": "Star of Giants set",
+        "item_with_article": "the Star of Giants set"
+      },
+      "携帯テレビ電話": {
+        "ps1_hint": "Portable videophone",
+        "item_with_article": "a portable videophone"
+      },
+      "文芸小説": {
+        "ps1_hint": "Literary novel",
+        "item_with_article": "a literary novel"
+      },
+      "毛糸のパンツ": {
+        "ps1_hint": "Knit wool undies",
+        "item_with_article": "a pair of knit wool undies"
+      },
+      "水中メガネ": {
+        "ps1_hint": "Swim goggles",
+        "item_with_article": "a pair of swim goggles"
+      },
+      "漫画本": {
+        "ps1_hint": "Comic book",
+        "item_with_article": "a comic book"
+      },
+      "白衣": {
+        "ps1_hint": "Lab coat",
+        "item_with_article": "a lab coat"
+      },
+      "目覚し時計": {
+        "ps1_hint": "An alarm clock",
+        "item_with_article": "an alarm clock"
+      },
+      "競泳用ゴーグル": {
+        "ps1_hint": "Racing goggles",
+        "item_with_article": "a pair of racing goggles"
+      },
+      "第６世代コンピュータ理論の本": {
+        "ps1_hint": "6th-gen computer theory",
+        "item_with_article": "a 6th-gen computer theory book"
+      },
+      "精密工具セット": {
+        "ps1_hint": "Precision tool kit",
+        "item_with_article": "a precision tool kit"
+      },
+      "美少年写真集": {
+        "ps1_hint": "Cute boy photobook",
+        "item_with_article": "a pretty boy photobook"
+      },
+      "花束": {
+        "ps1_hint": "Flower bouquet",
+        "item_with_article": "a bouquet of flowers"
+      },
+      "虹野さんの１／８フィギュア": {
+        "ps1_hint": "1/8 Nijino-san figure",
+        "item_with_article": "a 1/8 Nijino-san figure"
+      },
+      "裁縫セット": {
+        "ps1_hint": "Sewing kit",
+        "item_with_article": "a sewing kit"
+      },
+      "観葉植物の鉢植え": {
+        "ps1_hint": "Potted plant",
+        "item_with_article": "a potted plant"
+      },
+      "貧血の薬": {
+        "ps1_hint": "Anemia pills",
+        "item_with_article": "some anemia medicine"
+      },
+      "軍手": {
+        "ps1_hint": "Cotton work gloves",
+        "item_with_article": "a pair of cotton work gloves"
+      },
+      "迷彩服": {
+        "ps1_hint": "Army camo outfit",
+        "item_with_article": "an army camo outfit"
+      },
+      "通信カラオケセット": {
+        "ps1_hint": "Online karaoke set",
+        "item_with_article": "an online karaoke set"
+      },
+      "金の髪飾り": {
+        "ps1_hint": "Gold hair clip",
+        "item_with_article": "a gold hair ornament"
+      },
+      "銀の指輪": {
+        "ps1_hint": "Silver ring",
+        "item_with_article": "a silver ring"
+      },
+      "銅のやかん": {
+        "ps1_hint": "Copper teakettle",
+        "item_with_article": "a copper teakettle"
+      },
+      "闘魂ヒストリー大全": {
+        "ps1_hint": "Pro wrestling saga",
+        "item_with_article": "a pro wrestling history book"
+      },
+      "香水": {
+        "ps1_hint": "Fine perfume",
+        "item_with_article": "a bottle of perfume"
+      },
+      "高速ジオメトリ演算理論の本": {
+        "ps1_hint": "Fast geometry theory book",
+        "item_with_article": "a fast geometry theory book"
+      },
+      "７色の毛糸の玉": {
+        "ps1_hint": "Rainbow yarn",
+        "item_with_article": "a ball of rainbow yarn"
+      },
+      "Ｒ２００００チップ": {
+        "ps1_hint": "An R20000 chip",
+        "item_with_article": "an R20000 chip"
+      },
+      "Ｔシャツ": {
+        "ps1_hint": "Cool T-shirt",
+        "item_with_article": "a T-shirt"
+      },
+      "ＴＶゲーム": {
+        "ps1_hint": "Video game",
+        "item_with_article": "a video game"
+      }
+    }
+  },
+  "templates": [
+    {
+      "id": "tmpl_001",
+      "role": "dialogue",
+      "pattern_jp": "（それじゃ、\n　{PLACE}で、\n　{GIRL}を待つか。）",
+      "expanded_lines": 231,
+      "total_occurrences": 231,
+      "sample_ev": "20/event201100001.evsc",
+      "sample_expanded_jp": [
+        "（それじゃ、\n　きらめき中央公園で、\n　優美ちゃんを待つか。）",
+        "（それじゃ、\n　きらめき中央公園で、\n　古式さんを待つか。）",
+        "（それじゃ、\n　きらめき中央公園で、\n　如月さんを待つか。）"
+      ],
+      "ps1_hint": null,
+      "text_template": "(Guess I'll wait for {GIRL}\n{PLACE_AT}.)"
+    },
+    {
+      "id": "tmpl_002",
+      "role": "dialogue",
+      "pattern_jp": "『よし、\n　{GIFT}を、\n　プレゼントしよう。",
+      "expanded_lines": 88,
+      "total_occurrences": 159,
+      "sample_ev": "61/event610001001.evsc",
+      "sample_expanded_jp": [
+        "『よし、\n　恋愛小説を、\n　プレゼントしよう。",
+        "『よし、\n　イヤリングを、\n　プレゼントしよう。",
+        "『よし、\n　サンダルを、\n　プレゼントしよう。"
+      ],
+      "ps1_hint": null,
+      "text_template": "All right, I'll give her\n{GIFT}."
+    },
+    {
+      "id": "tmpl_003",
+      "role": "dialogue",
+      "pattern_jp": "『{PLACE}の前で\n　いいかな？",
+      "expanded_lines": 15,
+      "total_occurrences": 30,
+      "sample_ev": "21/event210700002.evsc",
+      "sample_expanded_jp": [
+        "『ゲームセンターの前で\n　いいかな？",
+        "『コンサート会場の前で\n　いいかな？",
+        "『スキー場の前で\n　いいかな？"
+      ],
+      "ps1_hint": null,
+      "text_template": "Is {PLACE_FRONT}\nall right?"
+    },
+    {
+      "id": "tmpl_004",
+      "role": "dialogue",
+      "pattern_jp": "『{PLACE}の前で\n　待ち合わせでいい？",
+      "expanded_lines": 15,
+      "total_occurrences": 141,
+      "sample_ev": "21/event210800001.evsc",
+      "sample_expanded_jp": [
+        "『ゲームセンターの前で\n　待ち合わせでいい？",
+        "『コンサート会場の前で\n　待ち合わせでいい？",
+        "『スケート場の前で\n　待ち合わせでいい？"
+      ],
+      "ps1_hint": null,
+      "text_template": "Should we meet\n{PLACE_FRONT}?"
+    },
+    {
+      "id": "tmpl_005",
+      "role": "dialogue",
+      "pattern_jp": "『{GIRL}の\n　ことについて\n　知りたいんだけど。",
+      "expanded_lines": 12,
+      "total_occurrences": 12,
+      "sample_ev": "15/event151400001.evsc",
+      "sample_expanded_jp": [
+        "『伊集院の\n　ことについて\n　知りたいんだけど。",
+        "『優美ちゃんの\n　ことについて\n　知りたいんだけど。",
+        "『古式さんの\n　ことについて\n　知りたいんだけど。"
+      ],
+      "ps1_hint": null,
+      "text_template": "I'd like to know\nabout {GIRL}."
+    },
+    {
+      "id": "tmpl_006",
+      "role": "dialogue",
+      "pattern_jp": "\n　{GIRL}を、",
+      "expanded_lines": 11,
+      "total_occurrences": 11,
+      "sample_ev": "31/event310000002.evsc",
+      "sample_expanded_jp": [
+        "\n　優美ちゃんを、",
+        "\n　古式さんを、",
+        "\n　如月さんを、"
+      ],
+      "ps1_hint": null,
+      "text_template": "\n{GIRL}'s feelings."
+    },
+    {
+      "id": "tmpl_007",
+      "role": "narration",
+      "pattern_jp": "「{CLUB}に入部した。",
+      "expanded_lines": 11,
+      "total_occurrences": 11,
+      "sample_ev": "40/event400900001.evsc",
+      "sample_expanded_jp": [
+        "「サッカー部に入部した。",
+        "「テニス部に入部した。",
+        "「バスケ部に入部した。"
+      ],
+      "ps1_hint": {
+        "similarity": 0.86,
+        "file": "main_events.json",
+        "original": "部に入部した。",
+        "text": " club joined."
+      },
+      "text_template": "I joined {CLUB_THE}."
+    },
+    {
+      "id": "tmpl_008",
+      "role": "dialogue",
+      "pattern_jp": "（{GIRL}も、あんなに\n　そそくさと行っちゃわなくても\n　いいのに…。）",
+      "expanded_lines": 11,
+      "total_occurrences": 11,
+      "sample_ev": "70/event700011001.evsc",
+      "sample_expanded_jp": [
+        "（優美ちゃんも、あんなに\n　そそくさと行っちゃわなくても\n　いいのに…。）",
+        "（古式さんも、あんなに\n　そそくさと行っちゃわなくても\n　いいのに…。）",
+        "（如月さんも、あんなに\n　そそくさと行っちゃわなくても\n　いいのに…。）"
+      ],
+      "ps1_hint": {
+        "similarity": 0.83,
+        "file": "festival_mio.json",
+        "original": "何も、あんなにそそくさと\n行かなくてもいいのに…。",
+        "text": "No need to hurry\noff like that..."
+      },
+      "text_template": "({GIRL} didn't have to hurry off\nlike that...)"
+    },
+    {
+      "id": "tmpl_009",
+      "role": "dialogue",
+      "pattern_jp": "（しまった！！今日は、\n　{GIRL}と\n　デートの約束があったんだ。）",
+      "expanded_lines": 11,
+      "total_occurrences": 11,
+      "sample_ev": "29/event290000004.evsc",
+      "sample_expanded_jp": [
+        "（しまった！！今日は、\n　優美ちゃんと\n　デートの約束があったんだ。）",
+        "（しまった！！今日は、\n　古式さんと\n　デートの約束があったんだ。）",
+        "（しまった！！今日は、\n　如月さんと\n　デートの約束があったんだ。）"
+      ],
+      "ps1_hint": null,
+      "text_template": "(Oh no!! I had a date\nwith {GIRL} today!)"
+    },
+    {
+      "id": "tmpl_010",
+      "role": "dialogue",
+      "pattern_jp": "（そうかっ！\n　{GIRL}は、\n　怒って来なかったのか。）",
+      "expanded_lines": 11,
+      "total_occurrences": 11,
+      "sample_ev": "29/event290000005.evsc",
+      "sample_expanded_jp": [
+        "（そうかっ！\n　優美ちゃんは、\n　怒って来なかったのか。）",
+        "（そうかっ！\n　古式さんは、\n　怒って来なかったのか。）",
+        "（そうかっ！\n　如月さんは、\n　怒って来なかったのか。）"
+      ],
+      "ps1_hint": {
+        "similarity": 0.79,
+        "file": "phone_calls.json",
+        "original": "は、\n怒って来なかったのか。）",
+        "text": " was mad\nand didn't come.)"
+      },
+      "text_template": "(Of course! {GIRL} was mad\nand didn't come.)"
+    },
+    {
+      "id": "tmpl_011",
+      "role": "dialogue",
+      "pattern_jp": "{CLUB}奥義",
+      "expanded_lines": 10,
+      "total_occurrences": 10,
+      "sample_ev": "42/event420600002.evsc",
+      "sample_expanded_jp": [
+        "サッカー部奥義",
+        "テニス部奥義",
+        "バスケ部奥義"
+      ],
+      "ps1_hint": null,
+      "text_template": "{CLUB} secret:"
+    },
+    {
+      "id": "tmpl_012",
+      "role": "dialogue",
+      "pattern_jp": "「{GIRL}、{GIRL}‥‥と。",
+      "expanded_lines": 10,
+      "total_occurrences": 10,
+      "sample_ev": "15/event151400001.evsc",
+      "sample_expanded_jp": [
+        "「古式、古式‥‥と。",
+        "「如月、如月‥‥と。",
+        "「朝日奈、朝日奈‥‥と。"
+      ],
+      "ps1_hint": null,
+      "text_template": "{GIRL}, {GIRL}... Let's see..."
+    },
+    {
+      "id": "tmpl_013",
+      "role": "dialogue",
+      "pattern_jp": "『でも、\n　{GIRL}とは\n　仲良くやっていけそうかな。",
+      "expanded_lines": 10,
+      "total_occurrences": 10,
+      "sample_ev": "76/event763000001.evsc",
+      "sample_expanded_jp": [
+        "『でも、\n　優美ちゃんとは\n　仲良くやっていけそうかな。",
+        "『でも、\n　古式さんとは\n　仲良くやっていけそうかな。",
+        "『でも、\n　如月さんとは\n　仲良くやっていけそうかな。"
+      ],
+      "ps1_hint": {
+        "similarity": 0.91,
+        "file": "etc_words.json",
+        "original": "でも、 Gとは 仲良くやっていけそうかな。",
+        "text": "But I bet\n{G}\nand I'll get along."
+      },
+      "text_template": "Still, I think {GIRL} and I\nwill get along well."
+    },
+    {
+      "id": "tmpl_014",
+      "role": "dialogue",
+      "pattern_jp": "「あっ、｛呼び名[藤崎]｝。\n　{CLUB}はどう？",
+      "expanded_lines": 7,
+      "total_occurrences": 20,
+      "sample_ev": "42/event420201091.evsc",
+      "sample_expanded_jp": [
+        "「あっ、｛呼び名[藤崎]｝。\n　サッカー部はどう？",
+        "「あっ、｛呼び名[藤崎]｝。\n　吹奏楽部はどう？",
+        "「あっ、｛呼び名[藤崎]｝。\n　演劇部はどう？"
+      ],
+      "ps1_hint": {
+        "similarity": 0.82,
+        "file": "festival_yuina.json",
+        "original": "あっ、{G}。\n電脳部の方はどう？",
+        "text": "Oh, hi, {G}.\nHow's Computer Club?"
+      },
+      "text_template": "Oh, ｛呼び名[藤崎]｝.\nHow's {CLUB_THE} going?"
+    }
+  ]
+}
