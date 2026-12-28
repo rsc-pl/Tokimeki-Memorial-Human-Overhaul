@@ -34,7 +34,7 @@ This project grew out of gothamor's English patch (<https://github.com/gothamor/
 
 There was still a great deal of work left on both the English script and the game code. Some text was overly literal, some lines needed to be translated again, and the original game's name system had been simplified to fit the available space. The player still entered Japanese kana, those names remained Japanese in the English dialogue, and many character surnames were replaced with given names. The native *-chan* and *-san* suffixes were removed from the relevant character-name strings. The voiced confessions, karaoke lyrics and several minigame screens also needed attention.
 
-Human Overhaul brings the English script closer to the Japanese while extending both the PlayStation and Nintendo Switch editions to accommodate the translation cleanly. Both editions share the same English script, naming conventions, character voices and editorial guidelines, with platform-specific technical work tailored to each engine.
+This translation brings the English script closer to the Japanese while extending both the PlayStation and Nintendo Switch editions to accommodate the English text cleanly. Both editions share the same English script, naming conventions, character voices and editorial guidelines, with platform-specific technical work tailored to each engine.
 
 | | |
 |-|-|
@@ -114,7 +114,14 @@ A more detailed account of these changes, including their verification, is avail
 
 ## Nintendo Switch: Forever with You Emotional
 
-Human Overhaul also supports the 2025 Nintendo Switch remaster, **Tokimeki Memorial: Forever with You Emotional** (Title ID `01005F201D534000`, update **v1.1.0**), built as a non-destructive **LayeredFS** RomFS and **ExeFS `.pchtxt`** patch.
+This mod also supports the 2025 Nintendo Switch remaster, **Tokimeki Memorial: Forever with You Emotional** (Title ID `01005F201D534000`, update **v1.1.0**), built as a non-destructive **LayeredFS** RomFS and **ExeFS `.pchtxt`** patch.
+
+| | |
+|-|-|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-001.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-002.jpg)|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-003.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-004.jpg)|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-005.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-006.jpg)|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-007.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-008.jpg)|
 
 ### What is shared with PlayStation
 
@@ -131,12 +138,12 @@ Human Overhaul also supports the 2025 Nintendo Switch remaster, **Tokimeki Memor
 - **Dialogue presentation and pacing**: speaker names are styled in warm gold (`#FFE878`) with an automatic `:` separator (`Fujisaki:`, `Tatebayashi:` and dynamic player surnames) so speaker labels stand out cleanly from dialogue text, typewriter speeds are tuned for English text length, and profile/phone/exam names use proper `Family First` or `Family F.` spacing.
 - **EVS (Emotional Voice System)**: the Japanese EVS pronunciation tables are left untouched so the voice synthesis system remains intact for Japanese input, while Latin player names display cleanly across dialogue and menus.
 
-| | | |
-|-|-|-|
-|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-001.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-002.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-003.jpg)|
-|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-004.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-005.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-006.jpg)|
-|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-007.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-008.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-009.jpg)|
-|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-010.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-011.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-012.jpg)|
+| | |
+|-|-|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-009.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-010.jpg)|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-011.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-012.jpg)|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-013.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-014.jpg)|
+|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-015.jpg)|![Tokimeki Memorial Emotional Switch gameplay screenshot](internal/screens/Tokimeki-Memorial-Emotional-Switch-016.jpg)|
 
 ## Current state
 
