@@ -729,7 +729,7 @@
         {
           "offset": "0x3044",
           "original": "これで弟達に、\nいいお土産ができたわ。",
-          "text": "Now, a nice gift\nfor my younger brothers."
+          "text": "Now I have a nice gift\nfor my younger brothers."
         },
         {
           "offset": "0x3070",
@@ -1744,7 +1744,7 @@
         {
           "offset": "0x7c30",
           "original": "そういう事なら、\n納得いくわ。\nほーほほほ。{q}筋肉美？\n美しいという言葉を、\nそんなものに\n使わないで下さる？{q}そう。\n私にはわかりませんわ。",
-          "text": "If that's the case,\nI understand.\nOhohoho.{q}Muscular beauty?\nPlease don't use\nthat word for\nsuch a thing.{q}I see.\nI don't understand."
+          "text": "That makes sense,\nthen.\nOhohoho.{q}Muscular beauty?\nPlease don't use\nthat word for\nsuch a thing.{q}Oh?\nIt's lost on me."
         },
         {
           "offset": "0x7cbc",
@@ -1789,7 +1789,7 @@
         {
           "offset": "0x813c",
           "original": "水の中のアートだね。{q}すごくおいしそうだね。{q}本当、奇麗だね。",
-          "text": "It's like underwater art.{q}They look delicious.{q}Yeah, they're so pretty."
+          "text": "It's like underwater art.{q}They look delicious.{q}Yeah, it's so pretty."
         },
         {
           "offset": "0x8184",

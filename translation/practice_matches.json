@@ -299,7 +299,7 @@
         {
           "offset": "0x790",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0x7a8",
@@ -354,7 +354,7 @@
         {
           "offset": "0x8f0",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0x908",
@@ -409,7 +409,7 @@
         {
           "offset": "0xa68",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0xa80",
@@ -469,7 +469,7 @@
         {
           "offset": "0xc10",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0xc28",
@@ -564,7 +564,7 @@
         {
           "offset": "0xe80",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0xe98",
@@ -619,7 +619,7 @@
         {
           "offset": "0x1030",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0x1048",
@@ -634,7 +634,7 @@
         {
           "offset": "0x10a4",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0x10bc",
@@ -739,7 +739,7 @@
         {
           "offset": "0x1398",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0x13b0",
@@ -794,7 +794,7 @@
         {
           "offset": "0x14e0",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0x14f8",
@@ -854,7 +854,7 @@
         {
           "offset": "0x163c",
           "original": "{G}の応援の\nおかげだよ。",
-          "text": "{G}, thanks!\nI owe you."
+          "text": "It's all thanks to\nyour cheering,\n{G}."
         },
         {
           "offset": "0x1654",

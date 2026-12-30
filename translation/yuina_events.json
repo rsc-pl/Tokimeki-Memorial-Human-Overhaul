@@ -14,7 +14,7 @@
         {
           "offset": "0x20",
           "original": "ん？\nあそこにいるのは、\n{G}じゃないか。",
-          "text": "Hm?\nWho's that over there?\nWhy, it's {G}."
+          "text": "Hm?\nOver there... isn't that\n{G}?"
         },
         {
           "offset": "0x50",

@@ -2396,7 +2396,7 @@
         {
           "offset": "0x368",
           "original": "そう？\nじゃあ私は、\n向こうを手伝ってくるわ。",
-          "text": "Okay?\nThen I'll go help\nover there."
+          "text": "Really?\nThen I'll go help\nover there."
         },
         {
           "offset": "0x398",
@@ -4461,7 +4461,7 @@
         {
           "offset": "0x4948",
           "original": "どうしよう？",
-          "text": "What do we do?"
+          "text": "What should I do?"
         },
         {
           "offset": "0x4958",
@@ -6570,7 +6570,7 @@
         {
           "offset": "0x1aa4",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x1ac4",
@@ -6635,7 +6635,7 @@
         {
           "offset": "0x1cd0",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x1cf0",
@@ -6690,7 +6690,7 @@
         {
           "offset": "0x1e90",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x1eb0",
@@ -6755,7 +6755,7 @@
         {
           "offset": "0x207c",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x209c",
@@ -6780,7 +6780,7 @@
         {
           "offset": "0x2130",
           "original": "すごく、奇麗だね。",
-          "text": "It's so pretty."
+          "text": "It was so pretty."
         },
         {
           "offset": "0x2144",
@@ -6820,7 +6820,7 @@
         {
           "offset": "0x2290",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x22b0",
@@ -6845,7 +6845,7 @@
         {
           "offset": "0x2348",
           "original": "すごく、奇麗だね。",
-          "text": "It's so pretty."
+          "text": "It was so pretty."
         },
         {
           "offset": "0x235c",
@@ -6865,7 +6865,7 @@
         {
           "offset": "0x23f8",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x2418",
@@ -6890,7 +6890,7 @@
         {
           "offset": "0x24b0",
           "original": "すごく、奇麗だね。",
-          "text": "It's so pretty."
+          "text": "It was so pretty."
         },
         {
           "offset": "0x24c4",
@@ -6920,7 +6920,7 @@
         {
           "offset": "0x2580",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x25a0",
@@ -6985,7 +6985,7 @@
         {
           "offset": "0x27c0",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x27e0",
@@ -7050,7 +7050,7 @@
         {
           "offset": "0x2a2c",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x2a4c",
@@ -7105,12 +7105,12 @@
         {
           "offset": "0x2be0",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x2c00",
           "original": "コンピュータ占いを\nやってるの。\nやってみない？",
-          "text": "We do\ncomputer fortune-telling.\nWant to try?"
+          "text": "We're doing computer\nfortune-telling.\nWant to try?"
         },
         {
           "offset": "0x2c30",
@@ -7185,12 +7185,12 @@
         {
           "offset": "0x2e9c",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x2ebc",
           "original": "コンピュータ占いを\nやってるの。\nやってみない？",
-          "text": "We do\ncomputer fortune-telling.\nWant to try?"
+          "text": "We're doing computer\nfortune-telling.\nWant to try?"
         },
         {
           "offset": "0x2eec",
@@ -7255,12 +7255,12 @@
         {
           "offset": "0x30c0",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x30e0",
           "original": "コンピュータ占いを\nやってるの。\nやってみない？",
-          "text": "We do\ncomputer fortune-telling.\nWant to try?"
+          "text": "We're doing computer\nfortune-telling.\nWant to try?"
         },
         {
           "offset": "0x3110",
@@ -7325,7 +7325,7 @@
         {
           "offset": "0x32b4",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x32d4",
@@ -7385,7 +7385,7 @@
         {
           "offset": "0x3490",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x34b0",
@@ -7435,7 +7435,7 @@
         {
           "offset": "0x3610",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x3630",
@@ -7495,7 +7495,7 @@
         {
           "offset": "0x37cc",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x37ec",
@@ -7515,7 +7515,7 @@
         {
           "offset": "0x3870",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x3890",
@@ -7535,7 +7535,7 @@
         {
           "offset": "0x3914",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x3934",
@@ -7690,7 +7690,7 @@
         {
           "offset": "0x3ea4",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x3ec4",
@@ -7800,7 +7800,7 @@
         {
           "offset": "0x4288",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x42a8",
@@ -7910,7 +7910,7 @@
         {
           "offset": "0x4654",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x4674",

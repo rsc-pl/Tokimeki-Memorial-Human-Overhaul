@@ -114,7 +114,7 @@
         {
           "offset": "0x2fc",
           "original": "{G}のおかげだよ。",
-          "text": "Thanks, {G}!"
+          "text": "It's all thanks\nto you,\n{G}!"
         },
         {
           "offset": "0x30c",
@@ -144,7 +144,7 @@
         {
           "offset": "0x3a4",
           "original": "ワンダフル、\nあなたってすごいのね。",
-          "text": "Wonderful,\nyou're amazing."
+          "text": "Wonderful!\nYou're amazing."
         },
         {
           "offset": "0x3d8",

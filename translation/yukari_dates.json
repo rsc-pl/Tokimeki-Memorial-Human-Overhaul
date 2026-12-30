@@ -759,7 +759,7 @@
         {
           "offset": "0x3390",
           "original": "申し訳ございません。\nどうやら、ゆっくり\n歩きすぎたようですね。",
-          "text": "I'm so sorry.\nI guess I walked\na bit too slowly."
+          "text": "I'm terribly sorry.\nIt seems I walked\na bit too slowly."
         },
         {
           "offset": "0x33d0",
@@ -1454,7 +1454,7 @@
         {
           "offset": "0x6684",
           "original": "よろしいですね。\n参りましょう。{q}よろしいですね。\n参りましょう。{q}ジャンク屋さんですか？\n一体、どのような\n所なのでしょうか？",
-          "text": "That would be fine.\nLet us go.{q}That would be fine.\nLet us go.{q}A junk shop?\nWhat sort of\nplace is that?"
+          "text": "How lovely.\nLet us go.{q}How lovely.\nLet us go.{q}A junk shop?\nWhat sort of\nplace is that?"
         },
         {
           "offset": "0x6704",
@@ -1629,7 +1629,7 @@
         {
           "offset": "0x7510",
           "original": "そうだね、\nだいぶうまくなったね。\n（リフトだけだけど…。）",
-          "text": "Yeah,\nyou've gotten much better.\n(At the lift, anyway...)"
+          "text": "Yeah,\nyou've gotten much better.\n(On the lift, anyway...)"
         },
         {
           "offset": "0x754c",

@@ -190,4 +190,8 @@ See the [build system documentation](docs/technical/BUILD_SYSTEM.md) for input p
 - **tetracorp**: Exploring Tokimeki Memorial (<https://tetracorp.github.io/tokimeki-memorial/>), a reverse-engineering reference for the PlayStation game.
 - **Konami**: the original game and the Tokimeki Memorial series.
 
+**Translation:** kyuubo, rsc-pl
+**Check, toolchain, hacking, graphics editing:** rsc-pl
+**Additional TL check:** Mblack
+
 This is an unofficial fan project and is not affiliated with Konami. The repository provides translation data and tools; a copy of the supported original game is required to build either English version.

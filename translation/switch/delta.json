@@ -1097,7 +1097,7 @@
       "category": "game_system_or_news",
       "original": "8月に遊園地でナイトパレード開催\n8月3日に神社で縁日があります",
       "ps1_hint": null,
-      "text": "Night Parade at Amusement Park in Aug.\nFestival Stalls at Shrine on Aug. 3"
+      "text": "Night Parade at Amusement Park in Aug.\nShrine Festival on Aug. 3"
     },
     {
       "id": "meta_01217",
@@ -1106,7 +1106,7 @@
       "category": "game_system_or_news",
       "original": "8月に遊園地でナイトパレード開催\n8月4日に神社で縁日があります\nプールにウォータースライダー完成",
       "ps1_hint": null,
-      "text": "Night Parade at Amusement Park in Aug.\nFestival Stalls at Shrine on Aug. 4\nWater Slide opens at the Pool"
+      "text": "Night Parade at Amusement Park in Aug.\nShrine Festival on Aug. 4\nWater Slide opens at the Pool"
     },
     {
       "id": "meta_01218",
@@ -1115,7 +1115,7 @@
       "category": "game_system_or_news",
       "original": "8月に遊園地でナイトパレード開催\n8月6日に神社で縁日があります",
       "ps1_hint": null,
-      "text": "Night Parade at Amusement Park in Aug.\nFestival Stalls at Shrine on Aug. 6"
+      "text": "Night Parade at Amusement Park in Aug.\nShrine Festival on Aug. 6"
     },
     {
       "id": "meta_14638",
@@ -3432,7 +3432,7 @@
       "sample_ev": "24/event240019001.evsc",
       "original": "縁日",
       "ps1_hint": null,
-      "text": "Festival Stalls"
+      "text": "Shrine Festival"
     },
     {
       "id": "ev_location_0003",

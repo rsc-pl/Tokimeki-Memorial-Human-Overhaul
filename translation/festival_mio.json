@@ -1549,7 +1549,7 @@
         {
           "offset": "0x371c",
           "original": "文芸部の展示会場に\n戻らないと…。",
-          "text": "I have to get back\nto Literature's exhibit..."
+          "text": "I have to get back\nto the Literature\nClub exhibit..."
         },
         {
           "offset": "0x3740",
@@ -1569,7 +1569,7 @@
         {
           "offset": "0x37e0",
           "original": "文芸部の展示会場に\n戻らないと…。",
-          "text": "I have to get back\nto Literature's exhibit..."
+          "text": "I have to get back\nto the Literature\nClub exhibit..."
         },
         {
           "offset": "0x3804",
@@ -1589,7 +1589,7 @@
         {
           "offset": "0x38a8",
           "original": "文芸部の展示会場に\n戻らないと…。",
-          "text": "I have to get back\nto Literature's exhibit..."
+          "text": "I have to get back\nto the Literature\nClub exhibit..."
         },
         {
           "offset": "0x38cc",
@@ -5203,7 +5203,7 @@
         {
           "offset": "0xf5c",
           "original": "大丈夫だって、{G}。\n自分を信じなきゃ。",
-          "text": "You're okay, {G}.\nTrust yourself."
+          "text": "You'll be fine,\n{G}.\nBelieve in yourself."
         },
         {
           "offset": "0xf84",
@@ -5268,7 +5268,7 @@
         {
           "offset": "0x11e0",
           "original": "大丈夫だって、{G}。\n自分を信じなきゃ。",
-          "text": "You're okay, {G}.\nTrust yourself."
+          "text": "You'll be fine,\n{G}.\nBelieve in yourself."
         },
         {
           "offset": "0x1208",
@@ -5333,7 +5333,7 @@
         {
           "offset": "0x1430",
           "original": "大丈夫だって、{G}。\n自分を信じなきゃ。",
-          "text": "You're okay, {G}.\nTrust yourself."
+          "text": "You'll be fine,\n{G}.\nBelieve in yourself."
         },
         {
           "offset": "0x1458",
@@ -5398,7 +5398,7 @@
         {
           "offset": "0x1638",
           "original": "大丈夫だって、{G}。\n自分を信じなきゃ。",
-          "text": "You're okay, {G}.\nTrust yourself."
+          "text": "You'll be fine,\n{G}.\nBelieve in yourself."
         },
         {
           "offset": "0x1660",

@@ -7478,7 +7478,7 @@
         {
           "offset": "0x24d0",
           "original": "何？\n急に笑いだしたりして。",
-          "text": "What?\nWhy laugh all of a sudden?"
+          "text": "What?\nWhy are you laughing\nall of a sudden?"
         },
         {
           "offset": "0x24ec",
@@ -7833,7 +7833,7 @@
         {
           "offset": "0x3158",
           "original": "あー、おかしい…。\nそろそろ、\n美術部に戻らなきゃ。",
-          "text": "Ah, so funny...\nI should get back\nto Art Club."
+          "text": "Haha, that's too funny...\nI should get back\nto Art Club."
         },
         {
           "offset": "0x318c",
@@ -7883,7 +7883,7 @@
         {
           "offset": "0x3308",
           "original": "あー、おかしい…。\nそろそろ、\n美術部に戻らなきゃ。",
-          "text": "Ah, so funny...\nI should get back\nto Art Club."
+          "text": "Haha, that's too funny...\nI should get back\nto Art Club."
         },
         {
           "offset": "0x333c",
@@ -7953,7 +7953,7 @@
         {
           "offset": "0x3598",
           "original": "あー、おかしい…。\nそろそろ\n美術部に戻らなきゃ。",
-          "text": "Ah, so funny...\nI should get back\nto Art Club."
+          "text": "Haha, that's too funny...\nI should get back\nto Art Club."
         },
         {
           "offset": "0x35cc",
@@ -8003,7 +8003,7 @@
         {
           "offset": "0x3784",
           "original": "あー、おかしい…。\nそろそろ、\n美術部に戻らなきゃ。",
-          "text": "Ah, so funny...\nI should get back\nto Art Club."
+          "text": "Haha, that's too funny...\nI should get back\nto Art Club."
         },
         {
           "offset": "0x37b8",
@@ -10034,7 +10034,7 @@
         {
           "offset": "0xb8",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0xd8",
@@ -10134,7 +10134,7 @@
         {
           "offset": "0x444",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x464",
@@ -10234,7 +10234,7 @@
         {
           "offset": "0x7dc",
           "original": "ここは、\n何の展示をしてるの？",
-          "text": "What's on\nshow here?"
+          "text": "What's on\ndisplay here?"
         },
         {
           "offset": "0x7fc",
@@ -10584,7 +10584,7 @@
         {
           "offset": "0x1400",
           "original": "いやぁ、いい絵だよ。\n心が洗われる気がしたね。",
-          "text": "Beautiful paintings.\nThey lifted my spirits."
+          "text": "What a great painting.\nIt lifted my spirits."
         },
         {
           "offset": "0x1430",

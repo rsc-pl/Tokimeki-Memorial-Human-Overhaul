@@ -175,7 +175,7 @@
         {
           "offset": "0xebe0",
           "original": "{P}。\n最近、馴れ馴れしいわね。\n何の用？",
-          "text": "{P}.\nYou're getting way\ntoo friendly. What is it?"
+          "text": "{P}.\nYou've been awfully\nfamiliar. What is it?"
         },
         {
           "offset": "0xec08",
@@ -1940,7 +1940,7 @@
         {
           "offset": "0x13870",
           "original": "それは、良かった。\nでも、誰に？",
-          "text": "That's nice.\nBut to who?"
+          "text": "That's nice.\nWho to?"
         },
         {
           "offset": "0x13890",
@@ -2050,7 +2050,7 @@
         {
           "offset": "0x14148",
           "original": "昨日もらった詩集、\nやっぱり\nつまらなかったわ。",
-          "text": "That poetry book...\nas expected,\nit was dull."
+          "text": "That poetry book...\nI knew it.\nIt was dull."
         },
         {
           "offset": "0x14178",
@@ -2215,7 +2215,7 @@
         {
           "offset": "0x14a60",
           "original": "昨日もらった文集、\nやっぱり\nつまらなかったわ。",
-          "text": "That anthology...\nas expected,\nit was dull."
+          "text": "That anthology...\nI knew it.\nIt was dull."
         },
         {
           "offset": "0x14a90",

@@ -829,7 +829,7 @@
         {
           "offset": "0x1a38",
           "original": "ごめんね。\n一緒にいるのが俺で…。",
-          "text": "Sorry it's\nonly me here..."
+          "text": "Sorry it's\njust me..."
         },
         {
           "offset": "0x1a64",
@@ -2853,7 +2853,7 @@
         {
           "offset": "0x165c",
           "original": "ごめんね。\n一緒にいるのが俺で…。",
-          "text": "Sorry it's\nonly me here..."
+          "text": "Sorry it's\njust me..."
         },
         {
           "offset": "0x1680",
