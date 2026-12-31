@@ -1931,7 +1931,7 @@
         {
           "offset": "0x44",
           "original": "私が御一緒して\nあげてもよくてよ。\nホーホホホホ。",
-          "text": "I could grace you\nwith my company.\nOh-ho-ho-ho-ho!"
+          "text": "I could grace you\nwith my company.\nHo-hohohoho!"
         },
         {
           "offset": "0x78",
@@ -1986,7 +1986,7 @@
         {
           "offset": "0x220",
           "original": "そうねぇ、一緒に行って\nあげてもよくてよ。\nホーホホホホ。",
-          "text": "Well, I might\ngo with you.\nOhohohoho."
+          "text": "Well, I might\ngo with you.\nHo-hohohoho!"
         },
         {
           "offset": "0x25c",
@@ -2006,7 +2006,7 @@
         {
           "offset": "0x2d0",
           "original": "そうねぇ、\n考えてあげてもよくてよ。\nホーホホホホ。",
-          "text": "Well,\nI might consider it.\nOhohohoho."
+          "text": "Well,\nI might consider it.\nHo-hohohoho!"
         },
         {
           "offset": "0x304",
@@ -2338,7 +2338,7 @@
         {
           "offset": "0x888",
           "original": "ほーほほほほほほ…。\n別に私の後ろについて\n来なくてもいいのよ。",
-          "text": "Ohohohohohoho...\nYou needn't trail\nalong behind me."
+          "text": "Ho-hohohohohoho...\nYou needn't trail\nalong behind me."
         },
         {
           "offset": "0x8fc",
@@ -2383,7 +2383,7 @@
         {
           "offset": "0xa5c",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわね。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0xac4",
@@ -2483,7 +2483,7 @@
         {
           "offset": "0xddc",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0xe30",
@@ -2508,7 +2508,7 @@
         {
           "offset": "0xee4",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0xf38",
@@ -2603,7 +2603,7 @@
         {
           "offset": "0x11b8",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x120c",
@@ -2628,7 +2628,7 @@
         {
           "offset": "0x12b8",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x130c",
@@ -2683,7 +2683,7 @@
         {
           "offset": "0x14dc",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x1530",
@@ -2758,7 +2758,7 @@
         {
           "offset": "0x1800",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x1854",
@@ -2783,7 +2783,7 @@
         {
           "offset": "0x18d0",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x1924",
@@ -2918,7 +2918,7 @@
         {
           "offset": "0x1e28",
           "original": "当然すぎて、今更口に出す\n事でもなかったわね。\nほーほほほほほ。",
-          "text": "It's too obvious\nto even mention.\nOhohohohoho."
+          "text": "It's too obvious\nto even mention.\nHo-hohohohoho!"
         },
         {
           "offset": "0x1e68",
@@ -3048,7 +3048,7 @@
         {
           "offset": "0x22bc",
           "original": "そう、それじゃ、次の予定が\nあるから、失礼するわ。\nほーほほほほほ。",
-          "text": "Well then, I have\nother plans. Excuse me.\nOhohohohoho."
+          "text": "Well then, I have\nother plans. Excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x231c",
@@ -3083,7 +3083,7 @@
         {
           "offset": "0x2418",
           "original": "そう、それじゃ、次の予定が\nあるから失礼するわ。\nほーほほほほほ。",
-          "text": "Well then, I have\nother plans. Excuse me.\nOhohohohoho."
+          "text": "Well then, I have\nother plans. Excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x2478",
@@ -3318,7 +3318,7 @@
         {
           "offset": "0x2c5c",
           "original": "私、次の予定があるから、\n失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans,\nso excuse me.\nOhohohohoho."
+          "text": "I have other plans,\nso excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x2ca8",
@@ -3333,7 +3333,7 @@
         {
           "offset": "0x2ce8",
           "original": "だって、私との相性は、\n私が決めることですもの。\nほーほほほほほ。",
-          "text": "I decide whether\nwe're a good match.\nOhohohohoho."
+          "text": "I decide whether\nwe're a good match.\nHo-hohohohoho!"
         },
         {
           "offset": "0x2d2c",
@@ -3343,7 +3343,7 @@
         {
           "offset": "0x2d48",
           "original": "私、次の予定があるから\n失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans,\nso excuse me.\nOhohohohoho."
+          "text": "I have other plans,\nso excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x2d94",
@@ -3808,7 +3808,7 @@
         {
           "offset": "0x3f50",
           "original": "今から予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have plans now.\nSo, excuse me.\nOhohohohoho."
+          "text": "I have plans now.\nSo, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x3fb8",
@@ -3863,7 +3863,7 @@
         {
           "offset": "0x419c",
           "original": "今から予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have plans now.\nSo, excuse me.\nOhohohohoho."
+          "text": "I have plans now.\nSo, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x41fc",
@@ -4298,7 +4298,7 @@
         {
           "offset": "0x5068",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x50c4",
@@ -4328,7 +4328,7 @@
         {
           "offset": "0x519c",
           "original": "そりゃ、\n似合う訳ないわよね。\nほーほほほほほほ。",
-          "text": "Of course,\nit couldn't.\nOhohohohohoho."
+          "text": "Of course,\nit couldn't.\nHo-hohohohohoho!"
         },
         {
           "offset": "0x51d0",
@@ -4338,7 +4338,7 @@
         {
           "offset": "0x51f0",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x5254",
@@ -4408,7 +4408,7 @@
         {
           "offset": "0x5458",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x54b4",
@@ -4488,7 +4488,7 @@
         {
           "offset": "0x572c",
           "original": "この私を誘うのだから、\nこのぐらい当然よね。\nほーほほほほほ。",
-          "text": "Inviting me, this much\nis only natural.\nOhohohohoho."
+          "text": "Inviting me, this much\nis only natural.\nHo-hohohohoho!"
         },
         {
           "offset": "0x576c",
@@ -4498,7 +4498,7 @@
         {
           "offset": "0x5780",
           "original": "私、次の予定があるの。\nそれじゃ、失礼するわ。\nほーほほほほほ。",
-          "text": "I have other plans.\nNow, excuse me.\nOhohohohoho."
+          "text": "I have other plans.\nNow, excuse me.\nHo-hohohohoho!"
         },
         {
           "offset": "0x57d8",
@@ -4528,7 +4528,7 @@
         {
           "offset": "0x5884",
           "original": "それじゃ、次の予定が\nあるから、失礼するわ。\nほーほほほほほ。",
-          "text": "Well then, I have\nother plans. Excuse me.\nOhohohohoho."
+          "text": "Well then, I have\nother plans. Excuse me.\nHo-hohohohoho!"
         }
       ]
     }
